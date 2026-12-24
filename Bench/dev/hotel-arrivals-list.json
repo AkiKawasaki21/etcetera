@@ -1,0 +1,210 @@
+{
+ "id": "hotel-arrivals-list",
+ "title": "Making an arrivals list from hotel booking confirmations",
+ "documents": [
+  {
+   "name": "lantern_booking_SLXNQF.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: SLXNQF\nBooked on: 26 Jul 2026\n\nGuest: Mr Gareth Quintero\nGuests: 3\nRoom: Single\n\nCheck-in:  Sun, 16 Aug 2026 (from 15:00)\nCheck-out: Wed, 19 Aug 2026 (by 11:00)\nNights: 3\n\nRate per night: $124.35\nEstimated total: $373.05\nBreakfast included.\n"
+  },
+  {
+   "name": "lantern_booking_RWEABD.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: RWEABD\nBooked on: 17 Apr 2026\n\nGuest: Ms Ines Nowak\nGuests: 3\nRoom: Garden Suite\n\nCheck-in:  Sat, 6 Jun 2026 (from 15:00)\nCheck-out: Wed, 10 Jun 2026 (by 11:00)\nNights: 4\n\nRate per night: $120.95\nEstimated total: $483.80\nBreakfast included.\n"
+  },
+  {
+   "name": "lantern_booking_L8AVAS.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: L8AVAS\nBooked on: 25 Mar 2026\n\nGuest: Mr Marcus Alvarez\nGuests: 1\nRoom: Garden Suite\n\nCheck-in:  Tue, 12 May 2026 (from 15:00)\nCheck-out: Mon, 18 May 2026 (by 11:00)\nNights: 6\n\nRate per night: $158.55\nEstimated total: $951.30\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_MSVDSY.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: MSVDSY\nBooked on: 17 Jun 2026\n\nGuest: Dr Noor Marsh\nGuests: 3\nRoom: Twin\n\nCheck-in:  Sat, 25 Jul 2026 (from 15:00)\nCheck-out: Thu, 30 Jul 2026 (by 11:00)\nNights: 5\n\nRate per night: $135.30\nEstimated total: $676.50\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_7M3KQG.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: 7M3KQG\nBooked on: 31 Mar 2026\n\nGuest: Dr Noor Marsh\nGuests: 2\nRoom: Garden Suite\n\nCheck-in:  Fri, 15 May 2026 (from 15:00)\nCheck-out: Mon, 18 May 2026 (by 11:00)\nNights: 3\n\nRate per night: $121.70\nEstimated total: $365.10\n"
+  },
+  {
+   "name": "lantern_booking_QGNZ8N.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: QGNZ8N\nBooked on: 30 Mar 2026\n\nGuest: Mr Jonah Whitlock\nGuests: 2\nRoom: Twin\n\nCheck-in:  Tue, 12 May 2026 (from 15:00)\nCheck-out: Sat, 16 May 2026 (by 11:00)\nNights: 4\n\nRate per night: $93.95\nEstimated total: $375.80\nBreakfast included.\n"
+  },
+  {
+   "name": "lantern_booking_TFUYSK.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: TFUYSK\nBooked on: 21 Feb 2026\n\nGuest: Mr Kofi Varga\nGuests: 2\nRoom: Single\n\nCheck-in:  Tue, 3 Mar 2026 (from 15:00)\nCheck-out: Fri, 6 Mar 2026 (by 11:00)\nNights: 3\n\nRate per night: $154.60\nEstimated total: $463.80\nBreakfast included.\nParking: $12 per night.\n"
+  },
+  {
+   "name": "lantern_booking_PLX794.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: PLX794\nBooked on: 22 Jun 2026\n\nGuest: Ms Noor Ferreira\nGuests: 2\nRoom: Garden Suite\n\nCheck-in:  Mon, 29 Jun 2026 (from 15:00)\nCheck-out: Sat, 4 Jul 2026 (by 11:00)\nNights: 5\n\nRate per night: $83.10\nEstimated total: $415.50\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_F6GZR9.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: F6GZR9\nBooked on: 20 Jul 2026\n\nGuest: Mr Amara Rasmussen\nGuests: 1\nRoom: Garden Suite\n\nCheck-in:  Sun, 26 Jul 2026 (from 15:00)\nCheck-out: Thu, 30 Jul 2026 (by 11:00)\nNights: 4\n\nRate per night: $144.00\nEstimated total: $576.00\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_KARN5M.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYOUR BOOKING HAS BEEN CANCELLED\nConfirmation code: KARN5M\nBooked on: 5 Jul 2026\n\nGuest: Ms Tobias Marsh\nGuests: 2\nRoom: Standard Double\n\nCheck-in:  Fri, 17 Jul 2026 (from 15:00)\nCheck-out: Mon, 20 Jul 2026 (by 11:00)\nNights: 3\n\nRate per night: $129.50\nEstimated total: $388.50\nBreakfast included.\n"
+  },
+  {
+   "name": "lantern_booking_WEVWBH.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: WEVWBH\nBooked on: 15 Feb 2026\n\nGuest: Ms Noor Fairbanks\nGuests: 3\nRoom: Standard Double\n\nCheck-in:  Thu, 9 Apr 2026 (from 15:00)\nCheck-out: Thu, 16 Apr 2026 (by 11:00)\nNights: 7\n\nRate per night: $81.20\nEstimated total: $568.40\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_U44ZN6.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: U44ZN6\nBooked on: 17 Jul 2026\n\nGuest: Ms Jonah Whitlock\nGuests: 3\nRoom: Standard Double\n\nCheck-in:  Wed, 26 Aug 2026 (from 15:00)\nCheck-out: Wed, 2 Sep 2026 (by 11:00)\nNights: 7\n\nRate per night: $157.20\nEstimated total: $1,100.40\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_2DDGZZ.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: 2DDGZZ\nBooked on: 20 Jan 2026\n\nGuest: Mr Ravi Lindqvist\nGuests: 1\nRoom: Twin\n\nCheck-in:  Sat, 28 Feb 2026 (from 15:00)\nCheck-out: Fri, 6 Mar 2026 (by 11:00)\nNights: 6\n\nRate per night: $120.55\nEstimated total: $723.30\nBreakfast included.\nParking: $12 per night.\n"
+  },
+  {
+   "name": "lantern_booking_M25GKM.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: M25GKM\nBooked on: 11 Jun 2026\n\nGuest: Dr Samuel Mensah\nGuests: 1\nRoom: Twin\n\nCheck-in:  Thu, 30 Jul 2026 (from 15:00)\nCheck-out: Sun, 2 Aug 2026 (by 11:00)\nNights: 3\n\nRate per night: $194.35\nEstimated total: $583.05\n"
+  },
+  {
+   "name": "lantern_booking_TMVFUC.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking has been changed\nConfirmation code: TMVFUC\nBooked on: 27 Jan 2026\n\nGuest: Mx Mateo Castellano\nGuests: 1\nRoom: Standard Double\n\nORIGINAL DATES\nCheck-in:  Fri, 20 Mar 2026 (from 15:00)\nCheck-out: Sat, 21 Mar 2026 (by 11:00)\nNights: 1\n\nNEW DATES\nCheck-in:  Fri, 27 Mar 2026 (from 15:00)\nCheck-out: Sun, 29 Mar 2026 (by 11:00)\nNights: 2\n\nRate per night: $138.25\nEstimated total: $276.50\n"
+  },
+  {
+   "name": "lantern_booking_534RGT.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: 534RGT\nBooked on: 25 Feb 2026\n\nGuest: Mx Beatriz Varga\nGuests: 3\nRoom: Standard Double\n\nCheck-in:  Thu, 23 Apr 2026 (from 15:00)\nCheck-out: Thu, 30 Apr 2026 (by 11:00)\nNights: 7\n\nRate per night: $145.95\nEstimated total: $1,021.65\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_DNBBNV.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: DNBBNV\nBooked on: 23 Feb 2026\n\nGuest: Ms Owen Mbeki\nGuests: 2\nRoom: Standard Double\n\nCheck-in:  Sun, 12 Apr 2026 (from 15:00)\nCheck-out: Tue, 14 Apr 2026 (by 11:00)\nNights: 2\n\nRate per night: $82.25\nEstimated total: $164.50\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_ZULNPF.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: ZULNPF\nBooked on: 4 Sep 2026\n\nGuest: Mr Yuki Strand\nGuests: 2\nRoom: Twin\n\nCheck-in:  Tue, 29 Sep 2026 (from 15:00)\nCheck-out: Fri, 2 Oct 2026 (by 11:00)\nNights: 3\n\nRate per night: $164.50\nEstimated total: $493.50\n"
+  },
+  {
+   "name": "lantern_booking_MZSYDR.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: MZSYDR\nBooked on: 5 Feb 2026\n\nGuest: Mx Sofia Strand\nGuests: 3\nRoom: Standard Double\n\nCheck-in:  Sun, 1 Mar 2026 (from 15:00)\nCheck-out: Tue, 3 Mar 2026 (by 11:00)\nNights: 2\n\nRate per night: $135.60\nEstimated total: $271.20\nBreakfast included.\nFree cancellation until 48 hours before arrival.\n"
+  },
+  {
+   "name": "lantern_booking_TSJHV5.txt",
+   "text": "The Lantern House Hotel\n12 Harbour Lane\n\nYour booking is confirmed\nConfirmation code: TSJHV5\nBooked on: 25 Feb 2026\n\nGuest: Dr Ines Ito\nGuests: 3\nRoom: Single\n\nCheck-in:  Sun, 15 Mar 2026 (from 15:00)\nCheck-out: Mon, 16 Mar 2026 (by 11:00)\nNights: 1\n\nRate per night: $101.75\nEstimated total: $101.75\nBreakfast included.\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Surname",
+   "values": [
+    "Quintero",
+    "Nowak",
+    "Alvarez",
+    "Marsh",
+    "Marsh",
+    "Whitlock",
+    "Varga",
+    "Ferreira",
+    "Rasmussen",
+    "Marsh",
+    "Fairbanks",
+    "Whitlock",
+    "Lindqvist",
+    "Mensah",
+    "Castellano",
+    "Varga",
+    "Mbeki",
+    "Strand",
+    "Strand",
+    "Ito"
+   ]
+  },
+  {
+   "header": "Arrival",
+   "values": [
+    "2026-08-16",
+    "2026-06-06",
+    "2026-05-12",
+    "2026-07-25",
+    "2026-05-15",
+    "2026-05-12",
+    "2026-03-03",
+    "2026-06-29",
+    "2026-07-26",
+    "2026-07-17",
+    "2026-04-09",
+    "2026-08-26",
+    "2026-02-28",
+    "2026-07-30",
+    "2026-03-27",
+    "2026-04-23",
+    "2026-04-12",
+    "2026-09-29",
+    "2026-03-01",
+    "2026-03-15"
+   ]
+  },
+  {
+   "header": "Nights",
+   "values": [
+    "3",
+    "4",
+    "6",
+    "5",
+    "3",
+    "4",
+    "3",
+    "5",
+    "4",
+    "3",
+    "7",
+    "7",
+    "6",
+    "3",
+    "2",
+    "7",
+    "2",
+    "3",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "header": "Confirmation",
+   "values": [
+    "SLXNQF",
+    "RWEABD",
+    "L8AVAS",
+    "MSVDSY",
+    "7M3KQG",
+    "QGNZ8N",
+    "TFUYSK",
+    "PLX794",
+    "F6GZR9",
+    "KARN5M",
+    "WEVWBH",
+    "U44ZN6",
+    "2DDGZZ",
+    "M25GKM",
+    "TMVFUC",
+    "534RGT",
+    "DNBBNV",
+    "ZULNPF",
+    "MZSYDR",
+    "TSJHV5"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 9,
+   "column": 1,
+   "why": "booking was cancelled"
+  },
+  {
+   "document": 9,
+   "column": 2,
+   "why": "booking was cancelled"
+  },
+  {
+   "document": 14,
+   "column": 1,
+   "why": "two sets of dates on the page"
+  },
+  {
+   "document": 14,
+   "column": 2,
+   "why": "two sets of dates on the page"
+  }
+ ]
+}

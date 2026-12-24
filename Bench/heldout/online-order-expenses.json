@@ -1,0 +1,205 @@
+{
+ "id": "online-order-expenses",
+ "title": "Tracking online purchases from confirmation emails",
+ "documents": [
+  {
+   "name": "order_email_01.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: marcus.delacroix@mailbox.example.com\nDate: June 16, 2026\nSubject: Order #TL-197403 confirmed\n\nHi Marcus,\nThanks for your order! Here is what you bought.\n\n  2 x Walnut board - $62.00 each\n\nSubtotal: $124.00\nShipping: FREE\nOrder total: $124.00\n\nShipping to:\nMarcus Delacroix\n113 Linden Avenue\nFort Collins, CO 94092\n\nEstimated delivery: June 21, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_02.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: felix.haddad@mailbox.example.com\nDate: November 18, 2026\nSubject: Order #TL-680512 confirmed\n\nHi Felix,\nThanks for your order! Here is what you bought.\n\n  1 x Enamel jug - $39.75 each\n  3 x Walnut board - $62.00 each\n  3 x Linen apron - $34.50 each\n\nSubtotal: $329.25\nShipping: FREE\nOrder total: $329.25\n\nShipping to:\nFelix Haddad\n920 Juniper Row\nMadison, WI 32349\n\nEstimated delivery: November 24, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_03.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: maya.marsh@mailbox.example.com\nDate: October 13, 2026\nSubject: Order #TL-440725 confirmed\n\nHi Maya,\nThanks for your order! Here is what you bought.\n\n  2 x Enamel jug - $39.75 each\n\nSubtotal: $79.50\nShipping: FREE\nOrder total: $79.50\n\nShipping to:\nMaya Marsh\n195 Harbour Lane\nApt 25\nAnn Arbor, MI 19639\n\nEstimated delivery: October 17, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_04.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: elena.delacroix@mailbox.example.com\nDate: June 20, 2026\nSubject: Order #TL-495015 confirmed\n\nHi Elena,\nThanks for your order! Here is what you bought.\n\n  3 x Enamel jug - $39.75 each\n  3 x Tea towel set - $21.00 each\n\nSubtotal: $182.25\nShipping: FREE\nOrder total: $182.25\n\nShipping to:\nElena Delacroix\n175 Harbour Lane\nApt 16\nDes Moines, IA 11752\n\nEstimated delivery: June 26, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_05.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: clara.banerjee@mailbox.example.com\nDate: March 12, 2026\nSubject: Order #TL-920736 confirmed\n\nHi Clara,\nThanks for your order! Here is what you bought.\n\n  2 x Linen apron - $34.50 each\n  2 x Tea towel set - $21.00 each\n\nSubtotal: $111.00\nShipping: FREE\nOrder total: $111.00\n\nShipping to:\nClara Banerjee\n226 Meadow Way\nApt 17\nSanta Fe, NM 81384\n\nEstimated delivery: March 18, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_06.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: ines.ito@mailbox.example.com\nDate: November 19, 2026\nSubject: Order #TL-794246 confirmed\n\nHi Ines,\nThanks for your order! Here is what you bought.\n\n  3 x Beeswax candle - £14.25 each\n  2 x Linen apron - £34.50 each\n\nSubtotal: £111.75\nShipping: FREE\nOrder total: £111.75\n\nShipping to:\nInes Ito\n413 Foundry Road\nFort Collins, CO 60515\n\nEstimated delivery: November 25, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_07.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: clara.holloway@mailbox.example.com\nDate: July 30, 2026\nSubject: Order #TL-898508 confirmed\n\nHi Clara,\nThanks for your order! Here is what you bought.\n\n  2 x Beeswax candle - $14.25 each\n  3 x Walnut board - $62.00 each\n  3 x Stoneware mug - $18.00 each\n\nSubtotal: $268.50\nShipping: FREE\nOrder total: $268.50\n\nShipping to:\nClara Holloway\n222 Foundry Road\nAnn Arbor, MI 77625\n\nEstimated delivery: August 2, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_08.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: owen.sutherland@mailbox.example.com\nDate: August 8, 2026\nSubject: Order #TL-510590 confirmed\n\nHi Owen,\nThanks for your order! Here is what you bought.\n\n  1 x Linen apron - $34.50 each\n  3 x Walnut board - $62.00 each\n  1 x Enamel jug - $39.75 each\n  2 x Stoneware mug - $18.00 each\n\nSubtotal: $296.25\nShipping: FREE\nOrder total: $296.25\n\nShipping to:\nOwen Sutherland\n348 Signal Hill Drive\nApt 36\nFort Collins, CO 38097\n\nEstimated delivery: August 13, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_09.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: liam.rasmussen@mailbox.example.com\nDate: March 28, 2026\nSubject: Order #TL-155793 confirmed\n\nHi Liam,\nThanks for your order! Here is what you bought.\n\n  2 x Stoneware mug - $18.00 each\n\nSubtotal: $36.00\nShipping: $6.95\nOrder total: $42.95\n\nShipping to:\nLiam Rasmussen\n445 Quarry Street\nApt 2\nAustin, TX 53029\n\nEstimated delivery: April 5, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_10.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: elena.ashby@mailbox.example.com\nDate: August 28, 2026\nSubject: Order #TL-306941 confirmed\n\nHi Elena,\nThanks for your order! Here is what you bought.\n\n  1 x Stoneware mug - $18.00 each\n  2 x Beeswax candle - $14.25 each\n  3 x Tea towel set - $21.00 each\n  2 x Walnut board - $62.00 each\n\nSubtotal: $233.50\nShipping: FREE\nOrder total: $233.50\n\nShipping to:\nElena Ashby\n301 Juniper Row\nBoise, ID 12501\n\nEstimated delivery: September 4, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_11.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: elena.alvarez@mailbox.example.com\nDate: April 4, 2026\nSubject: Order #TL-558223 confirmed\n\nHi Elena,\nThanks for your order! Here is what you bought.\n\n  1 x Beeswax candle - $14.25 each\n  3 x Stoneware mug - $18.00 each\n  3 x Linen apron - $34.50 each\n\nSubtotal: $171.75\nShipping: FREE\nOrder total: $171.75\n\nShipping to:\nElena Alvarez\n405 Foundry Road\nTucson, AZ 12595\n\nEstimated delivery: April 12, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_12.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: liam.marsh@mailbox.example.com\nDate: May 22, 2026\nSubject: Order #TL-906328 confirmed\n\nHi Liam,\nThanks for your order! Here is what you bought.\n\n  2 x Enamel jug - $39.75 each\n  2 x Beeswax candle - $14.25 each\n  2 x Walnut board - $62.00 each\n\nGift receipt - prices hidden.\n\nShipping to:\nLiam Marsh\n604 Harbour Lane\nMadison, WI 50262\n\nEstimated delivery: May 28, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_13.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: dmitri.mensah@mailbox.example.com\nDate: February 19, 2026\nSubject: Order #TL-441241 confirmed\n\nHi Dmitri,\nThanks for your order! Here is what you bought.\n\n  2 x Enamel jug - $39.75 each\n\nSubtotal: $79.50\nShipping: FREE\nOrder total: $79.50\n\nShipping to:\nDmitri Mensah\n759 Foundry Road\nRaleigh, NC 22596\n\nEstimated delivery: February 26, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_14.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: marcus.okafor@mailbox.example.com\nDate: November 10, 2026\nSubject: Order #TL-154991 confirmed\n\nHi Marcus,\nThanks for your order! Here is what you bought.\n\n  2 x Walnut board - $62.00 each\n  1 x Tea towel set - $21.00 each\n  3 x Beeswax candle - $14.25 each\n  2 x Linen apron - $34.50 each\n\nSubtotal: $256.75\nShipping: FREE\nOrder total: $256.75\n\nShipping to:\nMarcus Okafor\n335 Linden Avenue\nPortland, OR 59608\n\nEstimated delivery: November 16, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_15.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: maya.ashby@mailbox.example.com\nDate: October 1, 2026\nSubject: Order #TL-545470 confirmed\n\nHi Maya,\nThanks for your order! Here is what you bought.\n\n  2 x Beeswax candle - $14.25 each\n  3 x Linen apron - $34.50 each\n  2 x Enamel jug - $39.75 each\n\nSubtotal: $211.50\nShipping: FREE\nOrder total: $211.50\n\nShipping to:\nMaya Ashby\n555 Meadow Way\nRaleigh, NC 21235\n\nEstimated delivery: October 7, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_16.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: priya.kaplan@mailbox.example.com\nDate: September 2, 2026\nSubject: Order #TL-560621 confirmed\n\nHi Priya,\nThanks for your order! Here is what you bought.\n\n  1 x Tea towel set - $21.00 each\n  2 x Walnut board - $62.00 each\n\nSubtotal: $145.00\nShipping: FREE\nOrder total: $145.00\n\nShipping to:\nPriya Kaplan\n254 Meadow Way\nDes Moines, IA 95401\n\nEstimated delivery: September 7, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_17.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: kofi.ashby@mailbox.example.com\nDate: February 8, 2026\nSubject: Order #TL-258259 confirmed\n\nHi Kofi,\nThanks for your order! Here is what you bought.\n\n  1 x Stoneware mug - $18.00 each\n  3 x Beeswax candle - $14.25 each\n  2 x Tea towel set - $21.00 each\n\nSubtotal: $102.75\nShipping: FREE\nOrder total: $102.75\n\nAn item was out of stock.\nRefunded: -$18.00\nNew order total: $84.75\n\nShipping to:\nKofi Ashby\n815 Cobble Court\nSanta Fe, NM 90408\n\nEstimated delivery: February 14, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_18.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: hana.delacroix@mailbox.example.com\nDate: July 28, 2026\nSubject: Order #TL-782608 confirmed\n\nHi Hana,\nThanks for your order! Here is what you bought.\n\n  2 x Linen apron - $34.50 each\n  1 x Enamel jug - $39.75 each\n  1 x Beeswax candle - $14.25 each\n\nSubtotal: $123.00\nShipping: FREE\nOrder total: $123.00\n\nShipping to:\nHana Delacroix\n171 Signal Hill Drive\nFort Collins, CO 16367\n\nEstimated delivery: August 1, 2026\nReturns accepted within 30 days.\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_19.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: marcus.nowak@mailbox.example.com\nDate: June 13, 2026\nSubject: Order #TL-539823 confirmed\n\nHi Marcus,\nThanks for your order! Here is what you bought.\n\n  1 x Beeswax candle - $14.25 each\n\nSubtotal: $14.25\nShipping: $6.95\nOrder total: $21.20\n\nShipping to:\nMarcus Nowak\n931 Quarry Street\nAnn Arbor, MI 11025\n\nEstimated delivery: June 16, 2026\n- The Thistle & Loom team\n"
+  },
+  {
+   "name": "order_email_20.eml",
+   "text": "From: Thistle & Loom <orders@thistleloom.example.com>\nTo: yuki.alvarez@mailbox.example.com\nDate: October 4, 2026\nSubject: Order #TL-217014 confirmed\n\nHi Yuki,\nThanks for your order! Here is what you bought.\n\n  1 x Stoneware mug - $18.00 each\n  2 x Walnut board - $62.00 each\n  2 x Linen apron - $34.50 each\n\nSubtotal: $211.00\nShipping: FREE\nOrder total: $211.00\n\nShipping to:\nYuki Alvarez\n794 Cobble Court\nSanta Fe, NM 86830\n\nEstimated delivery: October 9, 2026\n- The Thistle & Loom team\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Order",
+   "values": [
+    "#TL-197403",
+    "#TL-680512",
+    "#TL-440725",
+    "#TL-495015",
+    "#TL-920736",
+    "#TL-794246",
+    "#TL-898508",
+    "#TL-510590",
+    "#TL-155793",
+    "#TL-306941",
+    "#TL-558223",
+    "#TL-906328",
+    "#TL-441241",
+    "#TL-154991",
+    "#TL-545470",
+    "#TL-560621",
+    "#TL-258259",
+    "#TL-782608",
+    "#TL-539823",
+    "#TL-217014"
+   ]
+  },
+  {
+   "header": "Ordered on",
+   "values": [
+    "2026-06-16",
+    "2026-11-18",
+    "2026-10-13",
+    "2026-06-20",
+    "2026-03-12",
+    "2026-11-19",
+    "2026-07-30",
+    "2026-08-08",
+    "2026-03-28",
+    "2026-08-28",
+    "2026-04-04",
+    "2026-05-22",
+    "2026-02-19",
+    "2026-11-10",
+    "2026-10-01",
+    "2026-09-02",
+    "2026-02-08",
+    "2026-07-28",
+    "2026-06-13",
+    "2026-10-04"
+   ]
+  },
+  {
+   "header": "Ship city",
+   "values": [
+    "Fort Collins",
+    "Madison",
+    "Ann Arbor",
+    "Des Moines",
+    "Santa Fe",
+    "Fort Collins",
+    "Ann Arbor",
+    "Fort Collins",
+    "Austin",
+    "Boise",
+    "Tucson",
+    "Madison",
+    "Raleigh",
+    "Portland",
+    "Raleigh",
+    "Des Moines",
+    "Santa Fe",
+    "Fort Collins",
+    "Ann Arbor",
+    "Santa Fe"
+   ]
+  },
+  {
+   "header": "Total",
+   "values": [
+    "124.00",
+    "329.25",
+    "79.50",
+    "182.25",
+    "111.00",
+    "111.75",
+    "268.50",
+    "296.25",
+    "42.95",
+    "233.50",
+    "171.75",
+    null,
+    "79.50",
+    "256.75",
+    "211.50",
+    "145.00",
+    "84.75",
+    "123.00",
+    "21.20",
+    "211.00"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 5,
+   "column": 3,
+   "why": "charged in pounds"
+  },
+  {
+   "document": 11,
+   "column": 3,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 16,
+   "column": 3,
+   "why": "total changed by a refund"
+  }
+ ]
+}

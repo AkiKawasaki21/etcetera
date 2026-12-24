@@ -1,0 +1,205 @@
+{
+ "id": "warranty-card-register",
+ "title": "Registering returned warranty cards",
+ "documents": [
+  {
+   "name": "warranty_01.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 300\nSerial number: RA20751508\nDate of purchase: 06/13/2026\nPurchased from: Bolt & Beam Hardware\n\nOwner: Amara Nowak\nTown: Raleigh, NC\n\nWarranty expires: 06/12/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_02.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: HeatWave Mini\nSerial number: MX53663700\nDate of purchase: 01/19/2026\nPurchased from: Bolt & Beam Hardware\nPrice paid: $158.25\n\nOwner: Amara Marsh\nTown: Austin, TX\nPhone: 555-0133\n\nWarranty expires: 01/19/2028\n[x] Send me product news\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_03.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: RB78320471\nDate of purchase: 03/21/2026\nPurchased from: Bolt & Beam Hardware\n\nOwner: Mateo Sutherland\nTown: Ann Arbor, MI\n\nWarranty expires: 03/20/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_04.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 300\nSerial number: TA10509571\nDate of purchase: 08/20/2026\nPurchased from: HomeNest\nPrice paid: $128.95\n\nOwner: Elena Rasmussen\nTown: Tucson, AZ\n\nWarranty expires: 08/19/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_05.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: HeatWave Mini\nSerial number: RA66797468\nDate of purchase: 10/06/2026\nPurchased from: online store\nPrice paid: $165.85\n\nOwner: Jonah Strand\nTown: Madison, WI\nPhone: 555-0136\n\nWarranty expires: 10/05/2028\n"
+  },
+  {
+   "name": "warranty_06.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: TA57436527\nDate of purchase: 11/26/2026\nPurchased from: HomeNest\n\nOwner: Tobias Castellano\nTown: Austin, TX\n\nWarranty expires: 11/25/2028\n[x] Send me product news\n"
+  },
+  {
+   "name": "warranty_07.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: HeatWave Mini\nSerial number: label unreadable\nDate of purchase: 02/11/2026\nPurchased from: HomeNest\nPrice paid: $182.85\n\nOwner: Ines Quintero\nTown: Boise, ID\nPhone: 555-0179\n\nWarranty expires: 02/11/2028\n[x] Send me product news\n"
+  },
+  {
+   "name": "warranty_08.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: PureAir 40\nSerial number: TX14432288\nDate of purchase: 10/09/2026\nPurchased from: HomeNest\nPrice paid: $292.00\n\nOwner: Samuel Lindqvist\nTown: Portland, OR\n\nWarranty expires: 10/08/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_09.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 500 Pro\nSerial number: MX70820113\nDate of purchase: 08/02/2026\nPurchased from: Bolt & Beam Hardware\nPrice paid: $283.75\n\nOwner: Dmitri Marsh\nTown: Portland, OR\n\nWarranty expires: 08/01/2028\n"
+  },
+  {
+   "name": "warranty_10.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: MB15190561\nDate of purchase: 02/22/2026\nPurchased from: HomeNest\n\nOwner: Mateo Delacroix\nTown: Raleigh, NC\n\nWarranty expires: 02/22/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_11.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 500 Pro\nSerial number: MB44493373\nDate of purchase: 04/03/2026\nPurchased from: HomeNest\nPrice paid: $194.90\n\nOwner: Yuki Ashby\nTown: Santa Fe, NM\n\nWarranty expires: 04/02/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_12.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: MX70996407\nDate of purchase: 07/03/2026\nPurchased from: online store\nPrice paid: $66.40\n\nOwner: Priya Ashby\nTown: Santa Fe, NM\n\nWarranty expires: 07/02/2028\n[x] Send me product news\n"
+  },
+  {
+   "name": "warranty_13.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: KB49750149\nDate of purchase: 05/04/2026\nPurchased from: HomeNest\nPrice paid: $258.75\n\nOwner: Sofia Banerjee\nTown: Ann Arbor, MI\nPhone: 555-0166\n\nWarranty expires: 05/03/2028\n[x] Send me product news\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_14.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: PureAir 40\nSerial number: RB22087562\nReplacement unit issued - Serial number: RX58874558\nDate of purchase: 05/16/2026\nPurchased from: online store\nPrice paid: $152.00\n\nOwner: Nadia Oyelaran\nTown: Des Moines, IA\nPhone: 555-0169\n\nWarranty expires: 05/15/2028\nKeep your receipt with this card.\n"
+  },
+  {
+   "name": "warranty_15.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: RA61247018\nDate of purchase: 06/19/2026\nPurchased from: HomeNest\n\nOwner: Nadia Ito\nTown: Santa Fe, NM\n\nWarranty expires: 06/18/2028\n"
+  },
+  {
+   "name": "warranty_16.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 500 Pro\nSerial number: MA64092142\nDate of purchase: 07/29/2026\nPurchased from: HomeNest\nPrice paid: $73.75\n\nOwner: Yuki Brennan\nTown: Tucson, AZ\n\nWarranty expires: 07/28/2028\n"
+  },
+  {
+   "name": "warranty_17.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: PureAir 40\nSerial number: MB91958945\nDate of purchase: 07/24/2026\nPurchased from: online store\n\nOwner: Hana Nowak\nTown: Ann Arbor, MI\n\nWarranty expires: 07/23/2028\n[x] Send me product news\n"
+  },
+  {
+   "name": "warranty_18.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: BrewMate C2\nSerial number: TX78835407\nDate of purchase: 03/23/2026\nPurchased from: online store\n\nOwner: Samuel Ferreira\nTown: Fort Collins, CO\nPhone: 555-0161\n\nWarranty expires: 03/22/2028\n"
+  },
+  {
+   "name": "warranty_19.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 300\nSerial number: RA66950886\nDate of purchase: 23/07/2026\nPurchased from: online store\n\nOwner: Gareth Ferreira\nTown: Des Moines, IA\nPhone: 555-0197\n\nWarranty expires: 07/22/2028\n"
+  },
+  {
+   "name": "warranty_20.txt",
+   "text": "CALDERA HOME APPLIANCES\nWarranty Registration Card\n\nProduct: AquaJet 300\nSerial number: MB43889191\nDate of purchase: 04/29/2026\nPurchased from: online store\n\nOwner: Ravi Mensah\nTown: Fort Collins, CO\nPhone: 555-0119\n\nWarranty expires: 04/28/2028\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Serial",
+   "values": [
+    "RA20751508",
+    "MX53663700",
+    "RB78320471",
+    "TA10509571",
+    "RA66797468",
+    "TA57436527",
+    null,
+    "TX14432288",
+    "MX70820113",
+    "MB15190561",
+    "MB44493373",
+    "MX70996407",
+    "KB49750149",
+    "RX58874558",
+    "RA61247018",
+    "MA64092142",
+    "MB91958945",
+    "TX78835407",
+    "RA66950886",
+    "MB43889191"
+   ]
+  },
+  {
+   "header": "Model",
+   "values": [
+    "AquaJet 300",
+    "HeatWave Mini",
+    "BrewMate C2",
+    "AquaJet 300",
+    "HeatWave Mini",
+    "BrewMate C2",
+    "HeatWave Mini",
+    "PureAir 40",
+    "AquaJet 500 Pro",
+    "BrewMate C2",
+    "AquaJet 500 Pro",
+    "BrewMate C2",
+    "BrewMate C2",
+    "PureAir 40",
+    "BrewMate C2",
+    "AquaJet 500 Pro",
+    "PureAir 40",
+    "BrewMate C2",
+    "AquaJet 300",
+    "AquaJet 300"
+   ]
+  },
+  {
+   "header": "Owner surname",
+   "values": [
+    "Nowak",
+    "Marsh",
+    "Sutherland",
+    "Rasmussen",
+    "Strand",
+    "Castellano",
+    "Quintero",
+    "Lindqvist",
+    "Marsh",
+    "Delacroix",
+    "Ashby",
+    "Ashby",
+    "Banerjee",
+    "Oyelaran",
+    "Ito",
+    "Brennan",
+    "Nowak",
+    "Ferreira",
+    "Ferreira",
+    "Mensah"
+   ]
+  },
+  {
+   "header": "Purchased",
+   "values": [
+    "2026-06-13",
+    "2026-01-19",
+    "2026-03-21",
+    "2026-08-20",
+    "2026-10-06",
+    "2026-11-26",
+    "2026-02-11",
+    "2026-10-09",
+    "2026-08-02",
+    "2026-02-22",
+    "2026-04-03",
+    "2026-07-03",
+    "2026-05-04",
+    "2026-05-16",
+    "2026-06-19",
+    "2026-07-29",
+    "2026-07-24",
+    "2026-03-23",
+    "2026-07-23",
+    "2026-04-29"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 6,
+   "column": 0,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 13,
+   "column": 0,
+   "why": "original and replacement serial numbers"
+  },
+  {
+   "document": 18,
+   "column": 3,
+   "why": "day/month order differs from other cards"
+  }
+ ]
+}

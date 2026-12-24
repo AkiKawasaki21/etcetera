@@ -1,0 +1,14 @@
+task                           right   wrong   asked   unlearned  odd cells caught
+meeting-minutes-index          51      0       18      0          3 of 3
+online-order-expenses          62      0       7       0          3 of 3
+rental-flat-shortlist          53      0       16      0          2 of 3
+server-error-triage            51      0       0       16         5 of 5
+summit-registration-list       86      0       0       0          4 of 4
+tensile-test-register          68      1       0       0          3 of 3
+warranty-card-register         51      0       18      0          3 of 3
+weekly-timesheet-payroll       69      0       0       0          3 of 3
+
+Ordinary cells filled in correctly without asking: 86.6% (491 of 567)
+Cells filled in without asking that were wrong:    0.2% (1 of 493)
+Odd cells it stopped to ask about:                 96.3% (26 of 27)
+Reading and learning 20 documents: median 83 ms, slowest 327 ms

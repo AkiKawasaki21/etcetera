@@ -1,0 +1,210 @@
+{
+ "id": "course-grade-sheet",
+ "title": "Entering module result slips into a mark sheet",
+ "documents": [
+  {
+   "name": "STA201_S3449057.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Jonah Haddad\nStudent number: S3449057\nTutor group: C\n\nCoursework (40%): 83\nFinal exam (60%): 43\nModule mark: 59\nGrade: C\n\nWell done - above cohort average.\n"
+  },
+  {
+   "name": "STA201_S1633608.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Felix Holloway\nStudent number: S1633608\nTutor group: C\n\nCoursework (40%): 90\nFinal exam (60%): 93\nModule mark: 92\nGrade: A\n\nWell done - above cohort average.\n"
+  },
+  {
+   "name": "STA201_S4168852.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Maya Mensah\nStudent number: S4168852\n\nCoursework (40%): 85\nFinal exam (60%): 62\nModule mark: 71\nGrade: A\n\n"
+  },
+  {
+   "name": "STA201_S4450261.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Hana Petrov\nStudent number: S4450261\n\nCoursework (40%): 88\nFinal exam (60%): 74\nModule mark: 80\nGrade: A\n\n"
+  },
+  {
+   "name": "STA201_S1567186.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Samuel Haddad\nStudent number: S1567186\n\nCoursework (40%): 53\nFinal exam (60%): 64\nAttendance: 83%\nModule mark: 60\nGrade: B\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S3547521.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Freya Mbeki\nStudent number: S3547521\n\nCoursework (40%): 57\nFinal exam (60%): 87\nAttendance: 87%\nModule mark: 75\nGrade: A\n\n"
+  },
+  {
+   "name": "STA201_S7751210.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Zainab Mensah\nStudent number: S7751210\n\nCoursework (40%): 77\nFinal exam (60%): 69\nAttendance: 65%\nModule mark: 72\nGrade: A\n\n"
+  },
+  {
+   "name": "STA201_S6120054.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Maya Kaplan\nStudent number: S6120054\n\nCoursework (40%): 66\nFinal exam (60%): ABSENT\nAttendance: 64%\nModule mark: --\nGrade: INCOMPLETE\n\n"
+  },
+  {
+   "name": "STA201_S1447721.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Mateo Banerjee\nStudent number: S1447721\nTutor group: A\n\nCoursework (40%): 75\nFinal exam (60%): 50\nAttendance: 93%\nModule mark: 60\nGrade: B\n\nWell done - above cohort average.\n"
+  },
+  {
+   "name": "STA201_S9145667.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Hana Haddad\nStudent number: S9145667\n\nCoursework (40%): 78\nFinal exam (60%): 78\nAttendance: 80%\nModule mark: 78\nGrade: A\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S1677115.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Noor Sutherland\nStudent number: S1677115\nTutor group: A\n\nCoursework (40%): 59\nFinal exam (60%): 81\nAttendance: 70%\nModule mark: 72\nGrade: A\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S1037590.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Elena Marsh\nStudent number: S1037590\nTutor group: A\n\nCoursework (40%): 56\nFinal exam (60%): 38\nModule mark: 45\nGrade: D\n\n"
+  },
+  {
+   "name": "STA201_S7257372.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Zainab Ferreira\nStudent number: S7257372\nTutor group: A\n\nCoursework (40%): 61\nFinal exam (60%): 60\nAttendance: 95%\nModule mark: 60\nGrade: B\n\n"
+  },
+  {
+   "name": "STA201_S5582176.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Priya Castellano\nStudent number: S5582176\n\nCoursework (40%): 83\nFinal exam (60%): 68\nModule mark: 74\nGrade: A\n\n"
+  },
+  {
+   "name": "STA201_S5784081.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Clara Rasmussen\nStudent number: S5784081\nTutor group: B\n\nCoursework (40%): 43\nFinal exam (60%): 55\nModule mark: 50\nGrade: C\n\n"
+  },
+  {
+   "name": "STA201_S2743478.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Priya Nowak\nStudent number: S2743478\n\nCoursework (40%): 59\nFinal exam (60%): 70\nModule mark: 66\nGrade: B\n\nAfter resit:\nModule mark: 80\nGrade: A\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S8763272.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Sofia Fairbanks\nStudent number: S8763272\n\nCoursework (40%): 70\nFinal exam (60%): 67\nAttendance: 80%\nModule mark: 68\nGrade: B\n\n"
+  },
+  {
+   "name": "STA201_S4428942.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Marcus Quintero\nStudent number: S4428942\nTutor group: B\n\nCoursework (40%): 50\nFinal exam (60%): 85\nAttendance: 99%\nModule mark: 71\nGrade: A\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S5199351.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Noor Sutherland\nStudent number: S5199351\nTutor group: B\n\nCoursework (40%): 44\nFinal exam (60%): 75\nAttendance: 68%\nModule mark: 63\nGrade: B\n\nQueries must be raised within 14 days.\n"
+  },
+  {
+   "name": "STA201_S7145975.txt",
+   "text": "Westbrook College\nModule Result Slip\n\nModule: STA201 Introductory Statistics\nTerm: Spring 2026\nStudent: Samuel Ashby\nStudent number: S7145975\nTutor group: D\n\nCoursework (40%): 59\nFinal exam (60%): 74\nAttendance: 91%\nModule mark: 68\nGrade: B\n\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Student number",
+   "values": [
+    "S3449057",
+    "S1633608",
+    "S4168852",
+    "S4450261",
+    "S1567186",
+    "S3547521",
+    "S7751210",
+    "S6120054",
+    "S1447721",
+    "S9145667",
+    "S1677115",
+    "S1037590",
+    "S7257372",
+    "S5582176",
+    "S5784081",
+    "S2743478",
+    "S8763272",
+    "S4428942",
+    "S5199351",
+    "S7145975"
+   ]
+  },
+  {
+   "header": "Surname",
+   "values": [
+    "Haddad",
+    "Holloway",
+    "Mensah",
+    "Petrov",
+    "Haddad",
+    "Mbeki",
+    "Mensah",
+    "Kaplan",
+    "Banerjee",
+    "Haddad",
+    "Sutherland",
+    "Marsh",
+    "Ferreira",
+    "Castellano",
+    "Rasmussen",
+    "Nowak",
+    "Fairbanks",
+    "Quintero",
+    "Sutherland",
+    "Ashby"
+   ]
+  },
+  {
+   "header": "Mark",
+   "values": [
+    "59",
+    "92",
+    "71",
+    "80",
+    "60",
+    "75",
+    "72",
+    null,
+    "60",
+    "78",
+    "72",
+    "45",
+    "60",
+    "74",
+    "50",
+    "80",
+    "68",
+    "71",
+    "63",
+    "68"
+   ]
+  },
+  {
+   "header": "Grade",
+   "values": [
+    "C",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    null,
+    "B",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 7,
+   "column": 2,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 7,
+   "column": 3,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 15,
+   "column": 2,
+   "why": "original and resit marks both shown"
+  },
+  {
+   "document": 15,
+   "column": 3,
+   "why": "original and resit grades both shown"
+  }
+ ]
+}

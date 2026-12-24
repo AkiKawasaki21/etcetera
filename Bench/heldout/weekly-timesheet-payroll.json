@@ -1,0 +1,205 @@
+{
+ "id": "weekly-timesheet-payroll",
+ "title": "Keying weekly timesheets into payroll",
+ "documents": [
+  {
+   "name": "timesheet_01_castellano.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Noor Castellano\nStaff no: E5207\nWeek ending: 20/03/2026\nJob code: CM-455\n\nDay       Hours\nMon 16/03   7.50\nTue 17/03   7.50\nWed 18/03   7.50\nThu 19/03   6.00\nFri 20/03   8.50\n\nTOTAL HOURS: 37.00\n\nSubmitted: 21/03/2026\nApproved by: Zainab Fairbanks\n"
+  },
+  {
+   "name": "timesheet_02_okafor.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Gareth Okafor\nStaff no: E2930\nWeek ending: 24/04/2026\nJob code: LT-314\nSite: Signal Hill Drive\n\nDay       Hours\nMon 20/04   7.50\nTue 21/04   6.00\nWed 22/04   8.50\nThu 23/04   8.00\nFri 24/04   8.00\n\nTOTAL HOURS: 38.00\nMileage claimed: 60\n\nSubmitted: 27/04/2026\nApproved by: Freya Alvarez\n"
+  },
+  {
+   "name": "timesheet_03_petrov.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Maya Petrov\nStaff no: E6650\nWeek ending: 17/04/2026\nJob code: BR-419\n\nDay       Hours\nMon 13/04   7.50\nTue 14/04   8.00\nWed 15/04   7.50\nThu 16/04   6.00\nFri 17/04   7.00\n\nof which overtime: 0.50\nTOTAL HOURS: 36.00\nMileage claimed: 114\n\nSubmitted: 19/04/2026\nApproved by: Clara Haddad\n"
+  },
+  {
+   "name": "timesheet_04_ferreira.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Freya Ferreira\nStaff no: E4517\nWeek ending: 03/04/2026\nJob code: LT-416\nSite: Linden Avenue\n\nDay       Hours\nMon 30/03   6.00\nTue 31/03   6.00\nWed 01/04   7.50\nThu 02/04   8.00\nFri 03/04   7.00\n\nof which overtime: 0.50\nTOTAL HOURS: 34.50\n\nSubmitted: 06/04/2026\nApproved by: Felix Lindqvist\n"
+  },
+  {
+   "name": "timesheet_05_oyelaran.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Mateo Oyelaran\nStaff no: E1302\nWeek ending: 24/04/2026\nJob code: CM-247\nSite: Signal Hill Drive\n\nDay       Hours\nMon 20/04   8.00\nTue 21/04   7.00\nWed 22/04   8.00\nThu 23/04   7.00\nFri 24/04   8.50\n\nTOTAL HOURS: 38.50\nMileage claimed: 79\n\nSubmitted: 24/04/2026\nApproved by:\n"
+  },
+  {
+   "name": "timesheet_06_marsh.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Nadia Marsh\nStaff no: E2239\nWeek ending: 03/04/2026\nJob code: CM-246\n\nDay       Hours\nMon 30/03   8.50\nTue 31/03   8.00\nWed 01/04   7.00\nThu 02/04   6.00\nFri 03/04   6.00\n\nof which overtime: 0.50\nTOTAL HOURS: 35.50\n\nSubmitted: 05/04/2026\nApproved by:\n"
+  },
+  {
+   "name": "timesheet_07_ashby.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Kofi Ashby\nStaff no: E2186\nWeek ending: 24/04/2026\nJob code: LT-283\n\nDay       Hours\nMon 20/04   7.50\nTue 21/04   6.00\nWed 22/04   7.50\nThu 23/04   8.50\nFri 24/04   6.00\n\nTOTAL HOURS: 35.50\n\nSubmitted: 25/04/2026\nApproved by: Yuki Banerjee\n"
+  },
+  {
+   "name": "timesheet_08_okafor.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Jonah Okafor\nStaff no: E3088\nWeek ending: 20/03/2026\nJob code: BR-285 (Mon-Wed)\nJob code: LT-589 (Thu-Fri)\nSite: Linden Avenue\n\nDay       Hours\nMon 16/03   7.00\nTue 17/03   7.00\nWed 18/03   8.50\nThu 19/03   8.00\nFri 20/03   6.00\n\nTOTAL HOURS: 36.50\nMileage claimed: 53\n\nSubmitted: 20/03/2026\nApproved by: Jonah Strand\n"
+  },
+  {
+   "name": "timesheet_09_mensah.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Nadia Mensah\nStaff no: E9864\nWeek ending: 13/03/2026\nJob code: LT-296\nSite: Linden Avenue\n\nDay       Hours\nMon 09/03   6.00\nTue 10/03   7.00\nWed 11/03   8.50\nThu 12/03   8.50\nFri 13/03   6.00\n\nof which overtime: 0.50\nTOTAL HOURS: 36.00\nMileage claimed: 31\n\nSubmitted: 16/03/2026\nApproved by: Ines Petrov\n"
+  },
+  {
+   "name": "timesheet_10_petrov.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Marcus Petrov\nStaff no: E3310\nWeek ending: 13/03/2026\nJob code: BR-272\n\nDay       Hours\nMon 09/03   6.00\nTue 10/03   8.00\nWed 11/03   7.00\nThu 12/03   7.00\nFri 13/03   6.00\n\nof which overtime: 0.50\nTOTAL HOURS: 34.00\nMileage claimed: 124\n\nSubmitted: 15/03/2026\nApproved by: Amara Ito\n"
+  },
+  {
+   "name": "timesheet_11_rasmussen.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Beatriz Rasmussen\nStaff no: E5238\nWeek ending: 03/04/2026\nJob code: BR-468\nSite: Harbour Lane\n\nDay       Hours\nMon 30/03   8.00\nTue 31/03   7.50\nWed 01/04   8.00\nThu 02/04   8.00\nFri 03/04   8.50\n\nTOTAL HOURS: 40.00\n\nSubmitted: 04/04/2026\nApproved by:\n"
+  },
+  {
+   "name": "timesheet_12_alvarez.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Beatriz Alvarez\nStaff no: E3293\nWeek ending: 17/04/2026\nJob code: LT-266\n\nDay       Hours\nMon 13/04   7.00\nTue 14/04   7.50\nWed 15/04   8.00\nThu 16/04   7.00\nFri 17/04   8.00\n\nof which overtime: 0.50\nTOTAL HOURS: 37.50\n\nSubmitted: 20/04/2026\nApproved by: Nadia Fairbanks\n"
+  },
+  {
+   "name": "timesheet_13_alvarez.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Freya Alvarez\nStaff no: E4981\nWeek ending: 20/03/2026\nJob code: BR-485\nSite: Juniper Row\n\nDay       Hours\nMon 16/03   6.00\nTue 17/03   8.00\nWed 18/03   7.00\nThu 19/03   8.00\nFri 20/03   6.00\n\nTOTAL HOURS: 35.00\nCORRECTED TOTAL HOURS: 33.50 (supervisor)\nMileage claimed: 59\n\nSubmitted: 21/03/2026\nApproved by: Priya Ashby\n"
+  },
+  {
+   "name": "timesheet_14_strand.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Dmitri Strand\nStaff no: E3385\nWeek ending: 17/04/2026\nJob code: BR-387\nSite: Signal Hill Drive\n\nDay       Hours\nMon 13/04   8.50\nTue 14/04   7.00\nWed 15/04   7.50\nThu 16/04   8.00\nFri 17/04   8.00\n\nof which overtime: 1.50\nTOTAL HOURS: 39.00\n\nSubmitted: 20/04/2026\nApproved by: Kofi Brennan\n"
+  },
+  {
+   "name": "timesheet_15_alvarez.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Clara Alvarez\nStaff no: E1825\nWeek ending: 27/03/2026\nJob code: LT-351\nSite: Juniper Row\n\nDay       Hours\nMon 23/03   7.00\nTue 24/03   8.50\nWed 25/03   8.00\nThu 26/03   7.50\nFri 27/03   6.00\n\nTOTAL HOURS: 37.00\nMileage claimed: 126\n\nSubmitted: 30/03/2026\nApproved by: Ravi Nowak\n"
+  },
+  {
+   "name": "timesheet_16_marsh.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Freya Marsh\nStaff no: E8618\nWeek ending: 13/03/2026\nJob code: CM-259\n\nDay       Hours\nMon 09/03   8.50\nTue 10/03   8.00\nWed 11/03   8.50\nThu 12/03   7.50\nFri 13/03   7.00\n\nTOTAL HOURS: 39.50\n\nSubmitted: 13/03/2026\nApproved by: Jonah Varga\n"
+  },
+  {
+   "name": "timesheet_17_quintero.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Jonah Quintero\nStaff no: E4147\nWeek ending: 20/03/2026\nJob code: CM-339\n\nDay       Hours\nMon 16/03   6.00\nTue 17/03   7.50\nWed 18/03   7.00\nThu 19/03   8.50\nFri 20/03   7.50\n\nof which overtime: 0.50\nTOTAL HOURS: 36.50\n\nSubmitted: 22/03/2026\nApproved by:\n"
+  },
+  {
+   "name": "timesheet_18_rasmussen.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Mateo Rasmussen\nStaff no: E8961\nWeek ending: 13/03/2026\nJob code: LT-418\n\nDay       Hours\nMon 09/03   8.50\nTue 10/03   8.50\nWed 11/03   8.00\nThu 12/03   6.00\nFri 13/03   8.00\n\nof which overtime: 1.50\nTOTAL HOURS: ________ (to be completed)\nMileage claimed: 127\n\nSubmitted: 13/03/2026\nApproved by: Tobias Marsh\n"
+  },
+  {
+   "name": "timesheet_19_alvarez.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Gareth Alvarez\nStaff no: E7250\nWeek ending: 10/04/2026\nJob code: LT-337\n\nDay       Hours\nMon 06/04   8.00\nTue 07/04   8.00\nWed 08/04   8.00\nThu 09/04   7.00\nFri 10/04   7.50\n\nTOTAL HOURS: 38.50\nMileage claimed: 50\n\nSubmitted: 12/04/2026\nApproved by: Kofi Alvarez\n"
+  },
+  {
+   "name": "timesheet_20_holloway.txt",
+   "text": "SUTTERBY BUILD SERVICES - WEEKLY TIMESHEET\n\nName: Marcus Holloway\nStaff no: E2278\nWeek ending: 20/03/2026\nJob code: CM-316\nSite: Linden Avenue\n\nDay       Hours\nMon 16/03   7.50\nTue 17/03   6.00\nWed 18/03   7.00\nThu 19/03   8.00\nFri 20/03   8.00\n\nof which overtime: 0.50\nTOTAL HOURS: 36.50\nMileage claimed: 65\n\nSubmitted: 23/03/2026\nApproved by: Felix Holloway\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Surname",
+   "values": [
+    "Castellano",
+    "Okafor",
+    "Petrov",
+    "Ferreira",
+    "Oyelaran",
+    "Marsh",
+    "Ashby",
+    "Okafor",
+    "Mensah",
+    "Petrov",
+    "Rasmussen",
+    "Alvarez",
+    "Alvarez",
+    "Strand",
+    "Alvarez",
+    "Marsh",
+    "Quintero",
+    "Rasmussen",
+    "Alvarez",
+    "Holloway"
+   ]
+  },
+  {
+   "header": "Week ending",
+   "values": [
+    "2026-03-20",
+    "2026-04-24",
+    "2026-04-17",
+    "2026-04-03",
+    "2026-04-24",
+    "2026-04-03",
+    "2026-04-24",
+    "2026-03-20",
+    "2026-03-13",
+    "2026-03-13",
+    "2026-04-03",
+    "2026-04-17",
+    "2026-03-20",
+    "2026-04-17",
+    "2026-03-27",
+    "2026-03-13",
+    "2026-03-20",
+    "2026-03-13",
+    "2026-04-10",
+    "2026-03-20"
+   ]
+  },
+  {
+   "header": "Job code",
+   "values": [
+    "CM-455",
+    "LT-314",
+    "BR-419",
+    "LT-416",
+    "CM-247",
+    "CM-246",
+    "LT-283",
+    "BR-285",
+    "LT-296",
+    "BR-272",
+    "BR-468",
+    "LT-266",
+    "BR-485",
+    "BR-387",
+    "LT-351",
+    "CM-259",
+    "CM-339",
+    "LT-418",
+    "LT-337",
+    "CM-316"
+   ]
+  },
+  {
+   "header": "Hours",
+   "values": [
+    "37.00",
+    "38.00",
+    "36.00",
+    "34.50",
+    "38.50",
+    "35.50",
+    "35.50",
+    "36.50",
+    "36.00",
+    "34.00",
+    "40.00",
+    "37.50",
+    "33.50",
+    "39.00",
+    "37.00",
+    "39.50",
+    "36.50",
+    null,
+    "38.50",
+    "36.50"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 7,
+   "column": 2,
+   "why": "week split across two job codes"
+  },
+  {
+   "document": 12,
+   "column": 3,
+   "why": "total was corrected, two figures"
+  },
+  {
+   "document": 17,
+   "column": 3,
+   "why": "the document has no such value"
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "rental-flat-shortlist",
+ "title": "Comparing rental listings while flat hunting",
+ "documents": [
+  {
+   "name": "listing_01.txt",
+   "text": "TO LET - Charming maisonette\n23 Signal Hill Drive, St Agnes, Carrow\n\nRent: £1,000 pcm\nDeposit: £1,166\nBedrooms: 2\nBathrooms: 2\nFloor area: 99 sq m\nAvailable: 10 May 2026\n\nFeatures\n* Recently repainted\n* Bike storage\n* Double glazing\n\nContact Ravi Rasmussen\nravi@harrowhomes.example.com\n"
+  },
+  {
+   "name": "listing_02.txt",
+   "text": "TO LET - Modern flat\n12 Signal Hill Drive, Beacon Park, Carrow\n\nRent: £1,950 pcm\nDeposit: £2,275\nBedrooms: 1\nBathrooms: 2\nFloor area: 45 sq m\nAvailable: 5 Apr 2026\n\nFeatures\n* Allocated parking\n* Double glazing\n* Recently repainted\n* South-facing balcony\n\nContact Yuki Alvarez\nyuki@harrowhomes.example.com\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_03.txt",
+   "text": "TO LET - Bright apartment\n153 Juniper Row, Millbrook, Carrow\n\nRent: £2,000 pcm\nDeposit: £2,333\nBedrooms: 4\nBathrooms: 2\nAvailable: 16 Mar 2026\nEPC rating: E\n\nFeatures\n* Gas central heating\n* Double glazing\n* Bike storage\n* Recently repainted\n\nContact Yuki Whitlock\nyuki@keystonelets.example.com\nRef: L13358\n"
+  },
+  {
+   "name": "listing_04.txt",
+   "text": "TO LET - Bright apartment\n50 Foundry Road, Beacon Park, Carrow\n\nRent: £1,200 pcm\nDeposit: £1,400\nBedrooms: 1\nBathrooms: 2\nFloor area: 67 sq m\nAvailable: 6 Oct 2026\n\nFeatures\n* Gas central heating\n\nContact Liam Alvarez\nliam@keystonelets.example.com\nRef: L64518\n"
+  },
+  {
+   "name": "listing_05.txt",
+   "text": "TO LET - Bright flat\n3 Juniper Row, St Agnes, Carrow\n\nRent: £1,875 pcm\nDeposit: £2,187\nBedrooms: 4\nBathrooms: 1\nFloor area: 70 sq m\nAvailable: 17 Apr 2026\nEPC rating: C\n\nFeatures\n* South-facing balcony\n* Double glazing\n* Allocated parking\n* Recently repainted\n\nContact Priya Haddad\npriya@keystonelets.example.com\nRef: L72056\n"
+  },
+  {
+   "name": "listing_06.txt",
+   "text": "TO LET - Bright flat\n18 Juniper Row, Millbrook, Carrow\n\nRent: £1,950 pcm\nDeposit: £2,275\nBedrooms: 3\nBathrooms: 1\nFloor area: 61 sq m\nAvailable: 10 Apr 2026\nEPC rating: B\n\nFeatures\n* Allocated parking\n* South-facing balcony\n\nContact Noor Castellano\nnoor@harrowhomes.example.com\n"
+  },
+  {
+   "name": "listing_07.txt",
+   "text": "TO LET - Charming apartment\n55 Foundry Road, Beacon Park, Carrow\n\nRent: £2,425 pcm\nREDUCED - Rent: £2,350 pcm\nDeposit: £2,829\nBedrooms: 1\nBathrooms: 1\nAvailable: 27 Mar 2026\nEPC rating: E\n\nFeatures\n* Double glazing\n* South-facing balcony\n\nContact Sofia Delacroix\nsofia@harrowhomes.example.com\n"
+  },
+  {
+   "name": "listing_08.txt",
+   "text": "TO LET - Spacious terrace\n56 Harbour Lane, St Agnes, Carrow\n\nRent: £2,425 pcm\nDeposit: £2,829\nBedrooms: 4\nBathrooms: 1\nAvailable: 29 Jul 2026\n\nFeatures\n* Recently repainted\n* Gas central heating\n\nContact Samuel Sutherland\nsamuel@harrowhomes.example.com\nRef: L88028\n"
+  },
+  {
+   "name": "listing_09.txt",
+   "text": "TO LET - Bright terrace\n7 Foundry Road, St Agnes, Carrow\n\nRent: £2,125 pcm\nDeposit: £2,479\nBedrooms: 4\nBathrooms: 1\nAvailable: 8 Aug 2026\n\nFeatures\n* Bike storage\n* Double glazing\n\nContact Elena Holloway\nelena@harrowhomes.example.com\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_10.txt",
+   "text": "TO LET - Modern terrace\n47 Signal Hill Drive, Millbrook, Carrow\n\nRent: £1,950 pcm\nDeposit: £2,275\nBedrooms: 4\nBathrooms: 1\nAvailable: 19 Jul 2026\n\nFeatures\n* Recently repainted\n* Gas central heating\n\nContact Sofia Fairbanks\nsofia@keystonelets.example.com\n"
+  },
+  {
+   "name": "listing_11.txt",
+   "text": "TO LET - Charming terrace\n108 Linden Avenue, Millbrook, Carrow\n\nRent: £618 per week\nDeposit: £2,887\nBedrooms: 4\nBathrooms: 1\nFloor area: 70 sq m\nAvailable: 5 Apr 2026\nEPC rating: C\n\nFeatures\n* Bike storage\n* Recently repainted\n\nContact Jonah Ashby\njonah@keystonelets.example.com\n"
+  },
+  {
+   "name": "listing_12.txt",
+   "text": "TO LET - Modern maisonette\n58 Meadow Way, St Agnes, Carrow\n\nRent: £2,425 pcm\nDeposit: £2,829\nBedrooms: 3\nBathrooms: 2\nAvailable: 5 Jun 2026\n\nFeatures\n* Recently repainted\n* South-facing balcony\n* Double glazing\n* Gas central heating\n\nContact Noor Brennan\nnoor@keystonelets.example.com\nRef: L78291\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_13.txt",
+   "text": "TO LET - Spacious flat\n84 Juniper Row, Millbrook, Carrow\n\nRent: £1,325 pcm\nDeposit: £1,545\nBedrooms: 2\nBathrooms: 2\nFloor area: 103 sq m\nAvailable: 28 Mar 2026\nEPC rating: B\n\nFeatures\n* Gas central heating\n* Recently repainted\n* Double glazing\n* Bike storage\n\nContact Gareth Mensah\ngareth@keystonelets.example.com\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_14.txt",
+   "text": "TO LET - Modern maisonette\n92 Juniper Row, St Agnes, Carrow\n\nRent: £1,300 pcm\nDeposit: £1,516\nBedrooms: 2\nBathrooms: 1\nAvailable: 18 May 2026\n\nFeatures\n* Gas central heating\n* Bike storage\n\nContact Ines Brennan\nines@harrowhomes.example.com\nRef: L57632\n"
+  },
+  {
+   "name": "listing_15.txt",
+   "text": "TO LET - Modern maisonette\n153 Signal Hill Drive, Canal Quarter, Carrow\n\nRent: £1,575 pcm\nDeposit: £1,837\nBedrooms: 1\nBathrooms: 1\nFloor area: 62 sq m\nAvailable: 28 Sep 2026\n\nFeatures\n* Allocated parking\n* Double glazing\n* Bike storage\n* South-facing balcony\n\nContact Nadia Marsh\nnadia@keystonelets.example.com\nRef: L91371\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_16.txt",
+   "text": "TO LET - Charming apartment\n54 Juniper Row, Beacon Park, Carrow\n\nRent: £1,625 pcm\nDeposit: £1,895\nBedrooms: 3\nBathrooms: 2\nFloor area: 37 sq m\nAvailable: 25 Feb 2026\n\nFeatures\n* Bike storage\n\nContact Dmitri Strand\ndmitri@harrowhomes.example.com\n"
+  },
+  {
+   "name": "listing_17.txt",
+   "text": "TO LET - Spacious flat\n54 Harbour Lane, Canal Quarter, Carrow\n\nRent: £975 pcm\nDeposit: £1,137\nBedrooms: 1\nBathrooms: 1\nAvailable: 8 Aug 2026\n\nFeatures\n* Recently repainted\n* South-facing balcony\n* Bike storage\n\nContact Elena Holloway\nelena@keystonelets.example.com\nRef: L43798\n"
+  },
+  {
+   "name": "listing_18.txt",
+   "text": "TO LET - Spacious apartment\n13 Meadow Way, Beacon Park, Carrow\n\nRent: £1,850 pcm\nDeposit: £2,158\nBedrooms: 4\nBathrooms: 1\nFloor area: 49 sq m\nAvailable: 21 May 2026\nEPC rating: B\n\nFeatures\n* Recently repainted\n* Bike storage\n\nContact Beatriz Varga\nbeatriz@harrowhomes.example.com\nNo agency fees.\n"
+  },
+  {
+   "name": "listing_19.txt",
+   "text": "TO LET - Bright apartment\n34 Foundry Road, St Agnes, Carrow\n\nRent: £1,850 pcm\nDeposit: £2,158\nBedrooms: 1\nBathrooms: 1\nFloor area: 42 sq m\nAvailable: 27 Nov 2026\nEPC rating: B\n\nFeatures\n* Bike storage\n* South-facing balcony\n* Double glazing\n\nContact Zainab Mbeki\nzainab@keystonelets.example.com\n"
+  },
+  {
+   "name": "listing_20.txt",
+   "text": "TO LET - Spacious apartment\n172 Meadow Way, Eastfield, Carrow\n\nRent: price on application\nDeposit: £2,129\nBedrooms: 3\nBathrooms: 2\nAvailable: 5 Nov 2026\nEPC rating: D\n\nFeatures\n* South-facing balcony\n* Bike storage\n* Allocated parking\n\nContact Yuki Banerjee\nyuki@keystonelets.example.com\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Area",
+   "values": [
+    "St Agnes",
+    "Beacon Park",
+    "Millbrook",
+    "Beacon Park",
+    "St Agnes",
+    "Millbrook",
+    "Beacon Park",
+    "St Agnes",
+    "St Agnes",
+    "Millbrook",
+    "Millbrook",
+    "St Agnes",
+    "Millbrook",
+    "St Agnes",
+    "Canal Quarter",
+    "Beacon Park",
+    "Canal Quarter",
+    "Beacon Park",
+    "St Agnes",
+    "Eastfield"
+   ]
+  },
+  {
+   "header": "Beds",
+   "values": [
+    "2",
+    "1",
+    "4",
+    "1",
+    "4",
+    "3",
+    "1",
+    "4",
+    "4",
+    "4",
+    "4",
+    "3",
+    "2",
+    "2",
+    "1",
+    "3",
+    "1",
+    "4",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "header": "Rent",
+   "values": [
+    "1000",
+    "1950",
+    "2000",
+    "1200",
+    "1875",
+    "1950",
+    "2350",
+    "2425",
+    "2125",
+    "1950",
+    "618",
+    "2425",
+    "1325",
+    "1300",
+    "1575",
+    "1625",
+    "975",
+    "1850",
+    "1850",
+    null
+   ]
+  },
+  {
+   "header": "Agent email",
+   "values": [
+    "ravi@harrowhomes.example.com",
+    "yuki@harrowhomes.example.com",
+    "yuki@keystonelets.example.com",
+    "liam@keystonelets.example.com",
+    "priya@keystonelets.example.com",
+    "noor@harrowhomes.example.com",
+    "sofia@harrowhomes.example.com",
+    "samuel@harrowhomes.example.com",
+    "elena@harrowhomes.example.com",
+    "sofia@keystonelets.example.com",
+    "jonah@keystonelets.example.com",
+    "noor@keystonelets.example.com",
+    "gareth@keystonelets.example.com",
+    "ines@harrowhomes.example.com",
+    "nadia@keystonelets.example.com",
+    "dmitri@harrowhomes.example.com",
+    "elena@keystonelets.example.com",
+    "beatriz@harrowhomes.example.com",
+    "zainab@keystonelets.example.com",
+    "yuki@keystonelets.example.com"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 6,
+   "column": 2,
+   "why": "old and reduced rent both shown"
+  },
+  {
+   "document": 10,
+   "column": 2,
+   "why": "quoted per week, not per month"
+  },
+  {
+   "document": 19,
+   "column": 2,
+   "why": "the document has no such value"
+  }
+ ]
+}

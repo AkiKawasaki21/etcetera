@@ -1,0 +1,210 @@
+{
+ "id": "tensile-test-register",
+ "title": "Filling a test register from lab certificates",
+ "documents": [
+  {
+   "name": "cert_TS-31-101.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-31-101\nReceived: 05.09.2026\nTested: 10.09.2026\nClient: Varga Fabrications\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 8.00\n\nRESULTS\nYield strength (MPa): 399\nTensile strength (MPa): 508\nElongation (%): 29\n\nOverall: PASS\nAmbient temperature: 22 C\nTechnician: Priya Mbeki\n"
+  },
+  {
+   "name": "cert_TS-26-102.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-26-102\nReceived: 01.10.2026\nTested: 04.10.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 8.00\n\nRESULTS\nYield strength (MPa): 384\nTensile strength (MPa): 386\nElongation (%): 22\n\nOverall: FAIL\nAmbient temperature: 22 C\nTechnician: Dmitri Fairbanks\n"
+  },
+  {
+   "name": "cert_TS-17-103.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-17-103\nReceived: 01.05.2026\nTested: 09.05.2026\nClient: Varga Fabrications\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\n\nRESULTS\nYield strength (MPa): 333\nTensile strength (MPa): 456\nElongation (%): 20\n\nOverall: PASS\nTechnician: Samuel Ferreira\n"
+  },
+  {
+   "name": "cert_TS-26-104.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-26-104\nReceived: 14.03.2026\nTested: 21.03.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 12.50\n\nRESULTS\nYield strength (MPa): 357\nTensile strength (MPa): 473\nElongation (%): 29\n\nOverall: PASS\nTechnician: Hana Mensah\n"
+  },
+  {
+   "name": "cert_TS-57-105.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-57-105\nReceived: 15.09.2026\nTested: 18.09.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 8.00\n\nRESULTS\nYield strength (MPa): 358\nTensile strength (MPa): 384\nElongation (%): 27\n\nOverall: FAIL\nAmbient temperature: 19 C\nTechnician: Samuel Ashby\n"
+  },
+  {
+   "name": "cert_TS-16-106.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-16-106\nReceived: 22.03.2026\nTested: 24.03.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\n\nRESULTS\nYield strength (MPa): 332\nTensile strength (MPa): 433\nElongation (%): 24\n\nOverall: PASS\nAmbient temperature: 21 C\nTechnician: Liam Holloway\n"
+  },
+  {
+   "name": "cert_TS-81-107.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-81-107\nReceived: 10.03.2026\nTested: 12.03.2026\nClient: Varga Fabrications\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\n\nRESULTS\nYield strength (MPa): 299\nTensile strength (MPa): 434\nElongation (%): 30\n\nOverall: PASS\nTechnician: Kofi Oyelaran\n"
+  },
+  {
+   "name": "cert_TS-80-108.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-80-108\nReceived: 23.06.2026\nTested: 28.06.2026\nClient: Varga Fabrications\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\nSpecimen diameter (mm): 12.50\n\nRESULTS\nYield strength (MPa): 388\nTensile strength (MPa): 512\nElongation (%): 25\n\nOverall: PASS\nAmbient temperature: 23 C\nTechnician: Noor Quintero\n"
+  },
+  {
+   "name": "cert_TS-70-109.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-70-109\nReceived: 01.10.2026\nTested: 05.10.2026\nClient: Northline Steelworks\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\nSpecimen diameter (mm): 10.00\n\nRESULTS\nYield strength (MPa): 355\nTensile strength (MPa): 492\nElongation (%): 27\n\nOverall: PASS\nTechnician: Sofia Petrov\n"
+  },
+  {
+   "name": "cert_TS-76-110.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-76-110\nReceived: 11.05.2026\nTested: 14.05.2026\nClient: Varga Fabrications\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\nSpecimen diameter (mm): 10.00\n\nRESULTS\nYield strength (MPa): 359\nTensile strength (MPa): 475\nElongation (%): 21\n\nRetest (second coupon)\nTensile strength (MPa): 492\n\nOverall: PASS\nAmbient temperature: 19 C\nTechnician: Mateo Nowak\n"
+  },
+  {
+   "name": "cert_TS-60-111.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-60-111\nReceived: 05.05.2026\nTested: 12.05.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 8.00\n\nRESULTS\nYield strength (MPa): 372\nTensile strength (MPa): 501\nElongation (%): 19\n\nOverall: PASS\nTechnician: Zainab Whitlock\n"
+  },
+  {
+   "name": "cert_TS-50-112.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-50-112\nReceived: 17.11.2026\nTested: 21.11.2026\nClient: Varga Fabrications\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\n\nRESULTS\nYield strength (MPa): 314\nTensile strength (MPa): 435\nElongation (%): 18\n\nOverall: PASS\nAmbient temperature: 22 C\nTechnician: Amara Sutherland\n"
+  },
+  {
+   "name": "cert_TS-54-113.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-54-113\nReceived: 29.03.2026\nTested: 31.03.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 12.50\n\nRESULTS\nYield strength (MPa): 320\nTensile strength (MPa): 417\nElongation (%): 29\n\nOverall: PASS\nAmbient temperature: 20 C\nTechnician: Noor Brennan\n"
+  },
+  {
+   "name": "cert_TS-43-114.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-43-114\nReceived: 24.08.2026\nTested: 28.08.2026\nClient: Northline Steelworks\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\nSpecimen diameter (mm): 12.50\n\nRESULTS\nYield strength (MPa): 356\nTensile strength (MPa): 454\nElongation (%): 24\n\nOverall: PASS\nTechnician: Maya Brennan\n"
+  },
+  {
+   "name": "cert_TS-60-115.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-60-115\nReceived: 21.08.2026\nTested: 24.08.2026\nClient: Varga Fabrications\nMaterial grade: S275\nRequired tensile minimum (MPa): 410\n\nRESULTS\nYield strength (ksi): 44.4\nTensile strength (ksi): 63.8\nElongation (%): 24\n\nOverall: PASS\nTechnician: Hana Strand\n"
+  },
+  {
+   "name": "cert_TS-35-116.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-35-116\nReceived: 27.03.2026\nTested: 30.03.2026\nClient: Varga Fabrications\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\n\nRESULTS\nYield strength (MPa): 436\nTensile strength (MPa): 549\nElongation (%): 30\n\nOverall: PASS\nTechnician: Ravi Marsh\n"
+  },
+  {
+   "name": "cert_TS-20-117.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-20-117\nReceived: 12.08.2026\nTested: 15.08.2026\nClient: Varga Fabrications\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\n\nRESULTS\nYield strength (MPa): 395\nTensile strength (MPa): 506\nElongation (%): 29\n\nOverall: PASS\nTechnician: Yuki Brennan\n"
+  },
+  {
+   "name": "cert_TS-82-118.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-82-118\nReceived: 13.06.2026\nTested: 21.06.2026\nClient: Varga Fabrications\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\nSpecimen diameter (mm): 12.50\n\nRESULTS\nYield strength (MPa): 397\nTensile strength (MPa): 493\nElongation (%): 25\n\nOverall: PASS\nTechnician: Ravi Mbeki\n"
+  },
+  {
+   "name": "cert_TS-48-119.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-48-119\nReceived: 10.06.2026\nTested: 14.06.2026\nClient: Northline Steelworks\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\nSpecimen diameter (mm): 8.00\n\nRESULTS\nTest aborted: specimen slipped in grips.\n\nOverall: NOT TESTED\nTechnician: Samuel Mbeki\n"
+  },
+  {
+   "name": "cert_TS-52-120.txt",
+   "text": "ARDEN MATERIALS LABORATORY\nTensile Test Certificate\n\nSample ref: TS-52-120\nReceived: 06.07.2026\nTested: 12.07.2026\nClient: Northline Steelworks\nMaterial grade: S355\nRequired tensile minimum (MPa): 470\n\nRESULTS\nYield strength (MPa): 480\nTensile strength (MPa): 579\nElongation (%): 23\n\nOverall: PASS\nAmbient temperature: 22 C\nTechnician: Maya Haddad\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Sample",
+   "values": [
+    "TS-31-101",
+    "TS-26-102",
+    "TS-17-103",
+    "TS-26-104",
+    "TS-57-105",
+    "TS-16-106",
+    "TS-81-107",
+    "TS-80-108",
+    "TS-70-109",
+    "TS-76-110",
+    "TS-60-111",
+    "TS-50-112",
+    "TS-54-113",
+    "TS-43-114",
+    "TS-60-115",
+    "TS-35-116",
+    "TS-20-117",
+    "TS-82-118",
+    "TS-48-119",
+    "TS-52-120"
+   ]
+  },
+  {
+   "header": "Tested",
+   "values": [
+    "2026-09-10",
+    "2026-10-04",
+    "2026-05-09",
+    "2026-03-21",
+    "2026-09-18",
+    "2026-03-24",
+    "2026-03-12",
+    "2026-06-28",
+    "2026-10-05",
+    "2026-05-14",
+    "2026-05-12",
+    "2026-11-21",
+    "2026-03-31",
+    "2026-08-28",
+    "2026-08-24",
+    "2026-03-30",
+    "2026-08-15",
+    "2026-06-21",
+    "2026-06-14",
+    "2026-07-12"
+   ]
+  },
+  {
+   "header": "Tensile strength",
+   "values": [
+    "508",
+    "386",
+    "456",
+    "473",
+    "384",
+    "433",
+    "434",
+    "512",
+    "492",
+    "492",
+    "501",
+    "435",
+    "417",
+    "454",
+    "63.8",
+    "549",
+    "506",
+    "493",
+    null,
+    "579"
+   ]
+  },
+  {
+   "header": "Outcome",
+   "values": [
+    "Pass",
+    "Fail",
+    "Pass",
+    "Pass",
+    "Fail",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    "Pass",
+    null,
+    "Pass"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 9,
+   "column": 2,
+   "why": "two tensile results"
+  },
+  {
+   "document": 14,
+   "column": 2,
+   "why": "reported in ksi instead of MPa"
+  },
+  {
+   "document": 18,
+   "column": 2,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 18,
+   "column": 3,
+   "why": "the document has no such value"
+  }
+ ]
+}

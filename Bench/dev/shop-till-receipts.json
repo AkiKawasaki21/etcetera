@@ -1,0 +1,205 @@
+{
+ "id": "shop-till-receipts",
+ "title": "Logging shop receipts for the petty cash book",
+ "documents": [
+  {
+   "name": "receipt_20260305_01.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960510\n\nDate: 05/03/2026   Time: 10:35\nTill 4   Served by Elena\n--------------------------------\nSourdough loaf            3.40\nCheddar 350g              4.25\n--------------------------------\nSubtotal                  7.65\nMember discount          -1.00\nTOTAL £6.65\nItems: 2\nPAID BY: CASH\nTendered £10.00\nChange £3.35\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260731_02.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: HILLCREST\n  Tel 01632 960863\n\nDate: 31/07/2026   Time: 16:33\nTill 4   Served by Tobias\n--------------------------------\nLemons x5                 1.90\nWashing-up liquid         1.65\n--------------------------------\nTOTAL £3.55\nItems: 2\nPAID BY: CARD\n\n"
+  },
+  {
+   "name": "receipt_20260429_03.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: RIVERSIDE\n  Tel 01632 960551\n\nDate: 29/04/2026   Time: 13:38\nTill 2   Served by Elena\n--------------------------------\nBananas                   1.20\nEggs x12                  3.10\nCoffee beans 500g         8.75\nSugar 1kg                 1.30\n--------------------------------\nTOTAL £14.35\nItems: 4\nPAID BY: CARD\n\n"
+  },
+  {
+   "name": "receipt_20261114_04.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960783\n\nDate: 14/11/2026   Time: 10:50\nTill 3   Served by Clara\n--------------------------------\nLemons x5                 1.90\nOat milk 1L               1.85\n--------------------------------\nTOTAL £3.75\nItems: 2\nPAID BY: CASH\nTendered £5.00\nChange £1.25\n\nKeep receipt for returns.\n"
+  },
+  {
+   "name": "receipt_20260521_05.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: STATION ROAD\n  Tel 01632 960155\n\nDate: 21/05/2026   Time: 09:04\nTill 1   Served by Amara\n--------------------------------\nLemons x5                 1.90\nBananas                   1.20\nCheddar 350g              4.25\nSugar 1kg                 1.30\nNapkins                   2.05\nWashing-up liquid         1.65\n--------------------------------\nTOTAL £12.35\nItems: 6\nPAID BY: CASH\nTendered £15.00\nChange £2.65\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20261107_06.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: HILLCREST\n  Tel 01632 960462\n\nDate: 07/11/2026   Time: 16:44\nTill 2   Served by Freya\n--------------------------------\nLemons x5                 1.90\nBananas                   1.20\nCoffee beans 500g         8.75\nSourdough loaf            3.40\nSugar 1kg                 1.30\n--------------------------------\nTOTAL £16.55\nItems: 5\nPAID BY: CASH\nTendered £20.00\nChange £3.45\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260729_07.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: STATION ROAD\n  Tel 01632 960611\n\nDate: 29/07/2026   Time: 15:50\nTill 1   Served by Samuel\n--------------------------------\nLemons x5                 1.90\nBananas                   1.20\n--------------------------------\nTOTAL £3.10\nItems: 2\nPAID BY: CASH\nTendered £5.00\nChange £1.90\n\n"
+  },
+  {
+   "name": "receipt_20260117_08.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: HILLCREST\n  Tel 01632 960523\n\nDate: 17/01/2026   Time: 17:20\nTill 1   Served by Nadia\n*** REFUND ***\n--------------------------------\nWashing-up liquid        -1.65\nBananas                  -1.20\nOat milk 1L              -1.85\n--------------------------------\nTOTAL £-4.70\nItems: 3\nPAID BY: CARD\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260928_09.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: RIVERSIDE\n  Tel 01632 960155\n\nDate: 28/09/2026   Time: 12:58\nTill 2   Served by Zainab\n--------------------------------\nEggs x12                  3.10\nBananas                   1.20\nCoffee beans 500g         8.75\nSugar 1kg                 1.30\n--------------------------------\nSubtotal                 14.35\nMember discount          -1.00\nTOTAL £13.35\nItems: 4\nPAID BY: CARD\n\n"
+  },
+  {
+   "name": "receipt_20260711_10.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: RIVERSIDE\n  Tel 01632 960755\n\nDate: 11/07/2026   Time: 19:59\nTill 3   Served by Amara\n--------------------------------\nOat milk 1L               1.85\nLemons x5                 1.90\nSourdough loaf            3.40\n--------------------------------\nTOTAL £7.15\nItems: 3\nPAID BY: CASH\nTendered £10.00\nChange £2.85\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260211_11.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: STATION ROAD\n  Tel 01632 960320\n\nDate: 11/02/2026   Time: 12:56\nTill 3   Served by Hana\n--------------------------------\nBananas                   1.20\nOat milk 1L               1.85\nWashing-up liquid         1.65\nLemons x5                 1.90\nSourdough loaf            3.40\nCheddar 350g              4.25\nCoffee beans 500g         8.75\n--------------------------------\nTOTAL £23.00\nItems: 7\nPAID BY: CASH\nTendered £25.00\nChange £2.00\n\n"
+  },
+  {
+   "name": "receipt_20260806_12.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: HILLCREST\n  Tel 01632 960976\n\nDate: 06/08/2026   Time: 12:12\nTill 1   Served by Marcus\n--------------------------------\nSourdough loaf            3.40\nCoffee beans 500g         8.75\nBananas                   1.20\nSugar 1kg                 1.30\nNapkins                   2.05\nCheddar 350g              4.25\nEggs x12                  3.10\n--------------------------------\nTOTAL £24.05\nItems: 7\nPAID BY: CASH\nTendered £25.00\nChange £0.95\n\n"
+  },
+  {
+   "name": "receipt_20260406_13.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960885\n\nDate: 06/04/2026   Time: 11:51\nTill 4   Served by Ines\n--------------------------------\nEggs x12                  3.10\nNapkins                   2.05\nBananas                   1.20\nLemons x5                 1.90\nSourdough loaf            3.40\n--------------------------------\nTOTAL £11.65\nItems: 5\nPAID BY: CASH   £5.83\nPAID BY: CARD   £5.82\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260116_14.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: STATION ROAD\n  Tel 01632 960779\n\nDate: 16/01/2026   Time: 18:18\nTill 2   Served by Kofi\n--------------------------------\nOat milk 1L               1.85\nBananas                   1.20\nCheddar 350g              4.25\nCoffee beans 500g         8.75\nNapkins                   2.05\nWashing-up liquid         1.65\nEggs x12                  3.10\n--------------------------------\nTOTAL £22.85\nItems: 7\nPAID BY: CASH\nTendered £25.00\nChange £2.15\n\nThank you for shopping local!\nKeep receipt for returns.\n"
+  },
+  {
+   "name": "receipt_20260726_15.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960859\n\nDate: 26/07/2026   Time: 19:32\nTill 4   Served by Beatriz\n--------------------------------\nOat milk 1L               1.85\nSourdough loaf            3.40\nCheddar 350g              4.25\nWashing-up liquid         1.65\nNapkins                   2.05\n--------------------------------\nSubtotal                 13.20\nMember discount          -1.00\nTOTAL £12.20\nItems: 5\nPAID BY: CASH\nTendered £15.00\nChange £2.80\n\n"
+  },
+  {
+   "name": "receipt_20260614_16.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: STATION ROAD\n  Tel 01632 960472\n\nDate: 14/06/2026   Time: 08:28\nTill 3   Served by Yuki\n--------------------------------\nSugar 1kg                 1.30\nSourdough loaf            3.40\nCheddar 350g              4.25\nOat milk 1L               1.85\nCoffee beans 500g         8.75\n--------------------------------\nTOTAL £19.55\nItems: 5\nPAID BY: CARD\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20261107_17.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960747\n\nDate: 07/11/2026   Time: 10:19\nTill 3   Served by Samuel\n--------------------------------\nOat milk 1L               1.85\nSourdough loaf            3.40\nCheddar 350g              4.25\n--------------------------------\nTOTAL £9.50\nItems: 3\nPAID BY: CASH\nTendered £10.00\nChange £0.50\n\n"
+  },
+  {
+   "name": "receipt_20260622_18.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960906\n\nDate: 22/06/2026   Time: 09:17\nTill 3   Served by Nadia\n--------------------------------\nCheddar 350g              4.25\nOat milk 1L               1.85\n--------------------------------\nTOTAL €6.10\nItems: 2\nPAID BY: CASH\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20260409_19.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: OLD MARKET\n  Tel 01632 960778\n\nDate: 09/04/2026   Time: 08:38\nTill 1   Served by Clara\n--------------------------------\nBananas                   1.20\nSugar 1kg                 1.30\nSourdough loaf            3.40\nEggs x12                  3.10\nNapkins                   2.05\n--------------------------------\nTOTAL £11.05\nItems: 5\nPAID BY: CARD\n\nThank you for shopping local!\n"
+  },
+  {
+   "name": "receipt_20261001_20.txt",
+   "text": "  MARLOWE'S PANTRY\n  Branch: RIVERSIDE\n  Tel 01632 960506\n\nDate: 01/10/2026   Time: 12:03\nTill 4   Served by Dmitri\n--------------------------------\nWashing-up liquid         1.65\nNapkins                   2.05\nBananas                   1.20\nSourdough loaf            3.40\nOat milk 1L               1.85\nCoffee beans 500g         8.75\n--------------------------------\nTOTAL £18.90\nItems: 6\nPAID BY: CARD\n\nThank you for shopping local!\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Date",
+   "values": [
+    "05/03/2026",
+    "31/07/2026",
+    "29/04/2026",
+    "14/11/2026",
+    "21/05/2026",
+    "07/11/2026",
+    "29/07/2026",
+    "17/01/2026",
+    "28/09/2026",
+    "11/07/2026",
+    "11/02/2026",
+    "06/08/2026",
+    "06/04/2026",
+    "16/01/2026",
+    "26/07/2026",
+    "14/06/2026",
+    "07/11/2026",
+    "22/06/2026",
+    "09/04/2026",
+    "01/10/2026"
+   ]
+  },
+  {
+   "header": "Branch",
+   "values": [
+    "Old Market",
+    "Hillcrest",
+    "Riverside",
+    "Old Market",
+    "Station Road",
+    "Hillcrest",
+    "Station Road",
+    "Hillcrest",
+    "Riverside",
+    "Riverside",
+    "Station Road",
+    "Hillcrest",
+    "Old Market",
+    "Station Road",
+    "Old Market",
+    "Station Road",
+    "Old Market",
+    "Old Market",
+    "Old Market",
+    "Riverside"
+   ]
+  },
+  {
+   "header": "Total",
+   "values": [
+    "6.65",
+    "3.55",
+    "14.35",
+    "3.75",
+    "12.35",
+    "16.55",
+    "3.10",
+    "-4.70",
+    "13.35",
+    "7.15",
+    "23.00",
+    "24.05",
+    "11.65",
+    "22.85",
+    "12.20",
+    "19.55",
+    "9.50",
+    "6.10",
+    "11.05",
+    "18.90"
+   ]
+  },
+  {
+   "header": "Paid by",
+   "values": [
+    "Cash",
+    "Card",
+    "Card",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Card",
+    "Card",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Cash",
+    "Card",
+    "Cash",
+    "Cash",
+    "Card",
+    "Card"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 7,
+   "column": 2,
+   "why": "refund, total is negative"
+  },
+  {
+   "document": 12,
+   "column": 3,
+   "why": "split between cash and card"
+  },
+  {
+   "document": 17,
+   "column": 2,
+   "why": "paid in euros at the ferry kiosk"
+  }
+ ]
+}

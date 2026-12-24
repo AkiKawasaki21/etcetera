@@ -1,0 +1,402 @@
+[
+  {
+    "client" : "Harbor & Vine",
+    "currency" : "USD",
+    "due" : "2026-02-08",
+    "file" : "invoice-001.pdf",
+    "issued" : "2026-01-09",
+    "note" : null,
+    "number" : "MF-2041",
+    "total" : "333.00"
+  },
+  {
+    "client" : "Studio Okafor",
+    "currency" : "USD",
+    "due" : "2026-02-17",
+    "file" : "invoice-002.pdf",
+    "issued" : "2026-01-18",
+    "note" : null,
+    "number" : "MF-2042",
+    "total" : "983.34"
+  },
+  {
+    "client" : "The Lantern Room",
+    "currency" : "USD",
+    "due" : "2026-02-26",
+    "file" : "invoice-003.pdf",
+    "issued" : "2026-01-27",
+    "note" : null,
+    "number" : "MF-2043",
+    "total" : "283.00"
+  },
+  {
+    "client" : "Quillon",
+    "currency" : "USD",
+    "due" : "2026-03-07",
+    "file" : "invoice-004.pdf",
+    "issued" : "2026-02-05",
+    "note" : null,
+    "number" : "MF-2044",
+    "total" : "1260.00"
+  },
+  {
+    "client" : "Bramble Street Bakery",
+    "currency" : "USD",
+    "due" : "2026-03-17",
+    "file" : "invoice-005.pdf",
+    "issued" : "2026-02-15",
+    "note" : null,
+    "number" : "MF-2045",
+    "total" : "2002.86"
+  },
+  {
+    "client" : "Fernwick",
+    "currency" : "USD",
+    "due" : "2026-03-23",
+    "file" : "invoice-006.pdf",
+    "issued" : "2026-02-21",
+    "note" : null,
+    "number" : "MF-2046",
+    "total" : "24.00"
+  },
+  {
+    "client" : "Pell & Ashgrove Architects",
+    "currency" : "USD",
+    "due" : "2026-04-03",
+    "file" : "invoice-007.pdf",
+    "issued" : "2026-03-04",
+    "note" : null,
+    "number" : "MF-2049",
+    "total" : "428.00"
+  },
+  {
+    "client" : "Marigold Yoga Collective",
+    "currency" : "USD",
+    "due" : "2026-04-09",
+    "file" : "invoice-008.pdf",
+    "issued" : "2026-03-10",
+    "note" : null,
+    "number" : "MF-2050",
+    "total" : "1603.31"
+  },
+  {
+    "client" : "The Greater Halvorsen Valley Arts and Letters Society",
+    "currency" : "USD",
+    "due" : "2026-04-18",
+    "file" : "invoice-009.pdf",
+    "issued" : "2026-03-19",
+    "note" : null,
+    "number" : "MF-2051",
+    "total" : "1542.75"
+  },
+  {
+    "client" : "Cobalt Kettle",
+    "currency" : "USD",
+    "due" : "2026-04-30",
+    "file" : "invoice-010.pdf",
+    "issued" : "2026-03-31",
+    "note" : null,
+    "number" : "MF-2052",
+    "total" : "36.00"
+  },
+  {
+    "client" : "Juniper Fold Books",
+    "currency" : "USD",
+    "due" : "2026-05-09",
+    "file" : "invoice-011.pdf",
+    "issued" : "2026-04-09",
+    "note" : null,
+    "number" : "MF-2053",
+    "total" : "1003.00"
+  },
+  {
+    "client" : "Northlight Ceramics",
+    "currency" : "USD",
+    "due" : "2026-05-17",
+    "file" : "invoice-012.pdf",
+    "issued" : "2026-04-17",
+    "note" : null,
+    "number" : "MF-2056",
+    "total" : "389.88"
+  },
+  {
+    "client" : "Osprey & Oar",
+    "currency" : "USD",
+    "due" : "2026-05-25",
+    "file" : "invoice-013.pdf",
+    "issued" : "2026-04-25",
+    "note" : null,
+    "number" : "MF-2057",
+    "total" : "1496.50"
+  },
+  {
+    "client" : "Velanne",
+    "currency" : "USD",
+    "due" : "2026-06-03",
+    "file" : "invoice-014.pdf",
+    "issued" : "2026-05-04",
+    "note" : null,
+    "number" : "MF-2058",
+    "total" : "547.00"
+  },
+  {
+    "client" : "Tindle Toy Workshop",
+    "currency" : "USD",
+    "due" : "2026-06-10",
+    "file" : "invoice-015.pdf",
+    "issued" : "2026-05-11",
+    "note" : null,
+    "number" : "MF-2059",
+    "total" : "1785.08"
+  },
+  {
+    "client" : "Red Clover Farm Stand",
+    "currency" : "USD",
+    "due" : "2026-06-21",
+    "file" : "invoice-016.pdf",
+    "issued" : "2026-05-22",
+    "note" : null,
+    "number" : "MF-2060",
+    "total" : "736.00"
+  },
+  {
+    "client" : "Atelier Verbeek",
+    "currency" : "EUR",
+    "due" : "2026-06-30",
+    "file" : "invoice-017.pdf",
+    "issued" : "2026-05-31",
+    "note" : "Billed in euros",
+    "number" : "MF-2061",
+    "total" : "940.00"
+  },
+  {
+    "client" : "Saffron Table",
+    "currency" : "USD",
+    "due" : "2026-07-07",
+    "file" : "invoice-018.pdf",
+    "issued" : "2026-06-07",
+    "note" : null,
+    "number" : "MF-2062",
+    "total" : "1058.40"
+  },
+  {
+    "client" : "Mosswood Veterinary Clinic",
+    "currency" : "USD",
+    "due" : "2026-07-18",
+    "file" : "invoice-019.pdf",
+    "issued" : "2026-06-18",
+    "note" : null,
+    "number" : "MF-2063",
+    "total" : "418.00"
+  },
+  {
+    "client" : "Halcyon Cycle Works",
+    "currency" : "USD",
+    "due" : "2026-07-25",
+    "file" : "invoice-020.pdf",
+    "issued" : "2026-06-25",
+    "note" : null,
+    "number" : "MF-2066",
+    "total" : "2258.50"
+  },
+  {
+    "client" : "Dovetail",
+    "currency" : "USD",
+    "due" : "2026-08-04",
+    "file" : "invoice-021.pdf",
+    "issued" : "2026-07-05",
+    "note" : null,
+    "number" : "MF-2067",
+    "total" : "585.90"
+  },
+  {
+    "client" : "Wrenfield Chamber Orchestra",
+    "currency" : "USD",
+    "due" : "2026-08-12",
+    "file" : "invoice-022.pdf",
+    "issued" : "2026-07-13",
+    "note" : null,
+    "number" : "MF-2068",
+    "total" : "38.00"
+  },
+  {
+    "client" : "Larkspur & Daughters Florist",
+    "currency" : "USD",
+    "due" : "2026-08-19",
+    "file" : "invoice-023.pdf",
+    "issued" : "2026-07-20",
+    "note" : null,
+    "number" : "MF-2069",
+    "total" : "1257.77"
+  },
+  {
+    "client" : "Ironwood Climbing Gym",
+    "currency" : "USD",
+    "due" : "2026-08-28",
+    "file" : "invoice-024.pdf",
+    "issued" : "2026-07-29",
+    "note" : null,
+    "number" : "MF-2070",
+    "total" : "707.00"
+  },
+  {
+    "client" : "Copperline Coffee Roasters",
+    "currency" : "USD",
+    "due" : "2026-09-08",
+    "file" : "invoice-025.pdf",
+    "issued" : "2026-08-09",
+    "note" : null,
+    "number" : "MF-2071",
+    "total" : "1681.00"
+  },
+  {
+    "client" : "Ostrander",
+    "currency" : "USD",
+    "due" : "2026-09-17",
+    "file" : "invoice-026.pdf",
+    "issued" : null,
+    "note" : "No issue date",
+    "number" : "MF-2072",
+    "total" : "748.50"
+  },
+  {
+    "client" : "Paper Moon Puppet Theatre",
+    "currency" : "USD",
+    "due" : "2026-09-25",
+    "file" : "invoice-027.pdf",
+    "issued" : "2026-08-26",
+    "note" : null,
+    "number" : "MF-2073",
+    "total" : "1570.32"
+  },
+  {
+    "client" : "Cinder & Salt",
+    "currency" : "USD",
+    "due" : "2026-10-03",
+    "file" : "invoice-028.pdf",
+    "issued" : "2026-09-03",
+    "note" : null,
+    "number" : "MF-2074",
+    "total" : "1346.00"
+  },
+  {
+    "client" : "The Quiet Hours Sleep Clinic",
+    "currency" : "USD",
+    "due" : "2026-10-14",
+    "file" : "invoice-029.pdf",
+    "issued" : "2026-09-14",
+    "note" : null,
+    "number" : "MF-2077",
+    "total" : "753.75"
+  },
+  {
+    "client" : "Nettle Botanicals",
+    "currency" : "USD",
+    "due" : "2026-10-23",
+    "file" : "invoice-030.pdf",
+    "issued" : "2026-09-23",
+    "note" : null,
+    "number" : "MF-2078",
+    "total" : "1218.24"
+  },
+  {
+    "client" : "Brightwater Swim School",
+    "currency" : "USD",
+    "due" : "2026-10-29",
+    "file" : "invoice-031.pdf",
+    "issued" : "2026-09-29",
+    "note" : null,
+    "number" : "MF-2079",
+    "total" : "1208.00"
+  },
+  {
+    "client" : "Foxglove Letterbox",
+    "currency" : "USD",
+    "due" : "2026-11-06",
+    "file" : "invoice-032.pdf",
+    "issued" : "2026-10-07",
+    "note" : null,
+    "number" : "MF-2080",
+    "total" : "1014.00"
+  },
+  {
+    "client" : "Magpie Vintage",
+    "currency" : "USD",
+    "due" : "2026-11-17",
+    "file" : "invoice-033.pdf",
+    "issued" : "2026-10-18",
+    "note" : null,
+    "number" : "MF-2081",
+    "total" : "1995.30"
+  },
+  {
+    "client" : "Summit Fern Outfitters",
+    "currency" : "USD",
+    "due" : "2026-11-25",
+    "file" : "invoice-034.pdf",
+    "issued" : "2026-10-26",
+    "note" : "Credit note with a negative total",
+    "number" : "CN-0034",
+    "total" : "-85.00"
+  },
+  {
+    "client" : "Kestrel Law Partners",
+    "currency" : "USD",
+    "due" : "2026-12-04",
+    "file" : "invoice-035.pdf",
+    "issued" : "2026-11-04",
+    "note" : null,
+    "number" : "MF-2083",
+    "total" : "1196.55"
+  },
+  {
+    "client" : "Plum",
+    "currency" : "USD",
+    "due" : "2026-12-13",
+    "file" : "invoice-036.pdf",
+    "issued" : "2026-11-13",
+    "note" : null,
+    "number" : "MF-2084",
+    "total" : "902.50"
+  },
+  {
+    "client" : "Aldous Green Landscape Design",
+    "currency" : "USD",
+    "due" : "2026-12-22",
+    "file" : "invoice-037.pdf",
+    "issued" : "2026-11-22",
+    "note" : null,
+    "number" : "MF-2085",
+    "total" : "1521.67"
+  },
+  {
+    "client" : "The Barnacle Supper Club",
+    "currency" : "USD",
+    "due" : "2027-01-01",
+    "file" : "invoice-038.pdf",
+    "issued" : "2026-12-02",
+    "note" : null,
+    "number" : "MF-2086",
+    "total" : "1236.00"
+  },
+  {
+    "client" : "Wildgrain Pizzeria",
+    "currency" : "USD",
+    "due" : "2027-01-10",
+    "file" : "invoice-039.pdf",
+    "issued" : "2026-12-11",
+    "note" : null,
+    "number" : "MF-2087",
+    "total" : "1537.65"
+  },
+  {
+    "client" : "Little Comet Preschool",
+    "currency" : "USD",
+    "due" : "2027-01-17",
+    "file" : "invoice-040.pdf",
+    "issued" : "2026-12-18",
+    "note" : null,
+    "number" : "MF-2088",
+    "total" : "654.00"
+  }
+]

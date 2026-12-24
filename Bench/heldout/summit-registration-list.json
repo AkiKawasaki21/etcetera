@@ -1,0 +1,235 @@
+{
+ "id": "summit-registration-list",
+ "title": "Compiling an attendee list from event registrations",
+ "documents": [
+  {
+   "name": "registration_REG-3002.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3002\nSubmitted: 2026-01-28\n\nAttendee: SAMUEL STRAND\nOrganisation: MOSSCROFT SCHOOL\nEmail: samuel@strand.example.org\nTicket: STANDARD\nFee: $145.00\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3005.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3005\nSubmitted: 2026-04-23\n\nAttendee: GARETH DELACROIX\nOrganisation: TANDEM CYCLES\nEmail: gareth@delacroix.example.org\nTicket: EARLY BIRD\nFee: $115.00\nWorkshop choice: Bookbinding\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3008.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3008\nSubmitted: 2026-03-16\n\nAttendee: MATEO SUTHERLAND\nOrganisation: OPEN ORCHARD TRUST\nEmail: mateo@sutherland.example.org\nTicket: STANDARD\nFee: $145.00\nDietary needs: vegan\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3010.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3010\nSubmitted: 2026-03-23\n\nAttendee: FREYA DELACROIX\nOrganisation: TANDEM CYCLES\nEmail: freya@delacroix.example.org\nTicket: EARLY BIRD\nFee: $115.00\nDietary needs: no nuts\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3013.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3013\nSubmitted: 2026-04-11\n\nAttendee: AMARA MBEKI\nOrganisation: QUILLON DESIGN\nEmail: amara@mbeki.example.org\nTicket: STUDENT\nFee: $60.00\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3016.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3016\nSubmitted: 2026-01-19\n\nAttendee: AMARA VARGA\nEmail: amara@varga.example.org\nTicket: STUDENT\nFee: $60.00\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3019.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3019\nSubmitted: 2026-01-08\n\nAttendee: SAMUEL MENSAH\nOrganisation: RIVERBEND LIBRARY\nEmail: samuel@mensah.example.org\nTicket: STUDENT\nFee: $60.00\nDietary needs: no nuts\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3021.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3021\nSubmitted: 2026-02-26\n\nAttendee: PRIYA ALVAREZ\nOrganisation: TANDEM CYCLES\nEmail: priya@alvarez.example.org\nTicket: EARLY BIRD\nFee: $115.00\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3024.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3024\nSubmitted: 2026-04-15\n\nAttendee: RAVI BANERJEE\nOrganisation: MOSSCROFT SCHOOL\nEmail: ravi@banerjee.example.org\nTicket: STUDENT\nFee: $60.00\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3028.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3028\nSubmitted: 2026-02-20\n\nAttendee: ZAINAB MENSAH\nOrganisation: QUILLON DESIGN\nEmail: zainab@mensah.example.org\nTicket: STANDARD\nFee: $145.00\nDietary needs: vegan\nWorkshop choice: Bookbinding\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3032.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3032\nSubmitted: 2026-03-20\n\nAttendee: JONAH NOWAK\nOrganisation: RIVERBEND LIBRARY\nEmail: jonah@nowak.example.org\nTicket: STANDARD\nFee: $145.00\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3035.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3035\nSubmitted: 2026-04-02\n\nAttendee: LIAM BANERJEE\nOrganisation: OPEN ORCHARD TRUST\nEmail: liam@banerjee.example.org\nTicket: STUDENT\nFee: COMPLIMENTARY (speaker)\nDietary needs: gluten free\nWorkshop choice: Soldering\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3038.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3038\nSubmitted: 2026-02-03\n\nAttendee: MATEO RASMUSSEN\nOrganisation: MOSSCROFT SCHOOL\nEmail: mateo@rasmussen.example.org\nTicket: STUDENT\nFee: $60.00\nDietary needs: vegan\nWorkshop choice: Soldering\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3039.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3039\nSubmitted: 2026-01-25\n\nAttendee: SOFIA SUTHERLAND\nOrganisation: MOSSCROFT SCHOOL\nEmail: sofia@sutherland.example.org\nTicket: EARLY BIRD\nFee: $115.00\nDietary needs: vegan\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3044.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3044\nSubmitted: 2026-01-31\n\nAttendee: TOBIAS ITO\nOrganisation: OPEN ORCHARD TRUST\nEmail: tobias@ito.example.org\nTicket: STANDARD\nFee: $145.00\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3047.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3047\nSubmitted: 2026-01-22\n\nAttendee: MARCUS ALVAREZ\nOrganisation: QUILLON DESIGN\nEmail: marcus@alvarez.example.org\nTicket: STANDARD\nFee: $145.00\nDietary needs: vegan\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3050.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3050\nSubmitted: 2026-03-06\n\nAttendee: HANA ITO\nAttendee: ZAINAB CASTELLANO\nOrganisation: QUILLON DESIGN\nEmail: hana@ito.example.org\nTicket: STUDENT\nFee: $120.00 (2 x $60.00)\nWorkshop choice: Bookbinding\n\nEvent date: 14 November 2026\n"
+  },
+  {
+   "name": "registration_REG-3053.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3053\nSubmitted: 2026-02-28\n\nAttendee: FREYA MBEKI\nOrganisation: OPEN ORCHARD TRUST\nEmail: freya@mbeki.example.org\nTicket: STUDENT\nFee: $60.00\nDietary needs: vegan\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3054.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3054\nSubmitted: 2026-01-17\n\nAttendee: MARCUS HADDAD\nOrganisation: TANDEM CYCLES\nEmail: marcus@haddad.example.org\nTicket: STUDENT\nFee: $60.00\nWorkshop choice: Printmaking\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  },
+  {
+   "name": "registration_REG-3057.txt",
+   "text": "MAKERS & TEACHERS SUMMIT 2026\nRegistration received\n\nReference: REG-3057\nSubmitted: 2026-04-24\n\nAttendee: FREYA SUTHERLAND\nOrganisation: RIVERBEND LIBRARY\nEmail: freya@sutherland.example.org\nTicket: EARLY BIRD\nFee: $115.00\n\nEvent date: 14 November 2026\nPlease bring this confirmation to the desk.\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Reference",
+   "values": [
+    "REG-3002",
+    "REG-3005",
+    "REG-3008",
+    "REG-3010",
+    "REG-3013",
+    "REG-3016",
+    "REG-3019",
+    "REG-3021",
+    "REG-3024",
+    "REG-3028",
+    "REG-3032",
+    "REG-3035",
+    "REG-3038",
+    "REG-3039",
+    "REG-3044",
+    "REG-3047",
+    "REG-3050",
+    "REG-3053",
+    "REG-3054",
+    "REG-3057"
+   ]
+  },
+  {
+   "header": "Name",
+   "values": [
+    "Samuel Strand",
+    "Gareth Delacroix",
+    "Mateo Sutherland",
+    "Freya Delacroix",
+    "Amara Mbeki",
+    "Amara Varga",
+    "Samuel Mensah",
+    "Priya Alvarez",
+    "Ravi Banerjee",
+    "Zainab Mensah",
+    "Jonah Nowak",
+    "Liam Banerjee",
+    "Mateo Rasmussen",
+    "Sofia Sutherland",
+    "Tobias Ito",
+    "Marcus Alvarez",
+    "Hana Ito",
+    "Freya Mbeki",
+    "Marcus Haddad",
+    "Freya Sutherland"
+   ]
+  },
+  {
+   "header": "Organisation",
+   "values": [
+    "Mosscroft School",
+    "Tandem Cycles",
+    "Open Orchard Trust",
+    "Tandem Cycles",
+    "Quillon Design",
+    null,
+    "Riverbend Library",
+    "Tandem Cycles",
+    "Mosscroft School",
+    "Quillon Design",
+    "Riverbend Library",
+    "Open Orchard Trust",
+    "Mosscroft School",
+    "Mosscroft School",
+    "Open Orchard Trust",
+    "Quillon Design",
+    "Quillon Design",
+    "Open Orchard Trust",
+    "Tandem Cycles",
+    "Riverbend Library"
+   ]
+  },
+  {
+   "header": "Ticket",
+   "values": [
+    "Standard",
+    "Early Bird",
+    "Standard",
+    "Early Bird",
+    "Student",
+    "Student",
+    "Student",
+    "Early Bird",
+    "Student",
+    "Standard",
+    "Standard",
+    "Student",
+    "Student",
+    "Early Bird",
+    "Standard",
+    "Standard",
+    "Student",
+    "Student",
+    "Student",
+    "Early Bird"
+   ]
+  },
+  {
+   "header": "Fee",
+   "values": [
+    "145",
+    "115",
+    "145",
+    "115",
+    "60",
+    "60",
+    "60",
+    "115",
+    "60",
+    "145",
+    "145",
+    "0",
+    "60",
+    "115",
+    "145",
+    "145",
+    "120",
+    "60",
+    "60",
+    "115"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 5,
+   "column": 2,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 11,
+   "column": 4,
+   "why": "complimentary place, no amount charged"
+  },
+  {
+   "document": 16,
+   "column": 1,
+   "why": "two attendees on one form"
+  },
+  {
+   "document": 16,
+   "column": 4,
+   "why": "fee covers two people"
+  }
+ ]
+}

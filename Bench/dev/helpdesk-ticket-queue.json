@@ -1,0 +1,205 @@
+{
+ "id": "helpdesk-ticket-queue",
+ "title": "Copying helpdesk tickets into a queue sheet",
+ "documents": [
+  {
+   "name": "ticket_HD-4803.txt",
+   "text": "Ticket HD-4803\nOpened: 2026-07-14 11:31\nPriority: MEDIUM\nFrom: Samuel Marsh <samuel@vantablue.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Laptop battery drains fast\n\nHi team,\nIt goes from full to empty in about an hour.\nI have already tried restarting.\n\nThanks,\nSamuel\n"
+  },
+  {
+   "name": "ticket_HD-4808.txt",
+   "text": "Ticket HD-4808\nOpened: 2026-08-16 17:27\nPriority: LOW\nFrom: Freya Marsh <freya@cobaltworks.example.com>\nTo: helpdesk@pellamit.example.com\nCC: office.manager@cobaltworks.example.com\nSubject: Email not syncing on phone\n\nHi team,\nNothing new has arrived since yesterday afternoon.\n\nThanks,\nFreya\n"
+  },
+  {
+   "name": "ticket_HD-4817.txt",
+   "text": "Ticket HD-4817\nOpened: 2026-03-30 11:33\nPriority: LOW\nFrom: Mateo Ito <mateo@oakmere-legal.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\nYou can reach me on ext. 784.\n\nThanks,\nMateo\n"
+  },
+  {
+   "name": "ticket_HD-4822.txt",
+   "text": "Ticket HD-4822\nOpened: 2026-03-03 12:12\nPriority: HIGH\nFrom: Sofia Sutherland <sofia@vantablue.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Cannot print to the 2nd floor printer\n\nHi team,\nJobs sit in the queue and never come out.\n\nThanks,\nSofia\n"
+  },
+  {
+   "name": "ticket_HD-4828.txt",
+   "text": "Ticket HD-4828\nOpened: 2026-03-18 12:29\nPriority: HIGH\nFrom: Marcus Castellano <marcus@bramblefield.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Password reset loop\n\nHi team,\nEvery time I set a new one it asks me to set another.\n\nThanks,\nMarcus\n"
+  },
+  {
+   "name": "ticket_HD-4838.txt",
+   "text": "Ticket HD-4838\nOpened: 2026-10-21 14:55\nPriority: HIGH\nFrom: Yuki Lindqvist <yuki@cobaltworks.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Password reset loop\n\nHi team,\nEvery time I set a new one it asks me to set another.\nI have already tried restarting.\n\nThanks,\nYuki\n"
+  },
+  {
+   "name": "ticket_HD-4845.txt",
+   "text": "Ticket HD-4845\nOpened: 2026-06-04 08:40\nPriority: MEDIUM\nFrom: Felix Petrov <felix.petrov@freemail.example.net>\nTo: helpdesk@pellamit.example.com\nCC: office.manager@cobaltworks.example.com\nSubject: Email not syncing on phone\n\nHi team,\nNothing new has arrived since yesterday afternoon.\nI have already tried restarting.\nYou can reach me on ext. 718.\n\nThanks,\nFelix\n"
+  },
+  {
+   "name": "ticket_HD-4850.txt",
+   "text": "Ticket HD-4850\nOpened: 2026-09-29 12:29\nPriority: MEDIUM\nFrom: Elena Okafor <elena@bramblefield.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\n\nThanks,\nElena\n"
+  },
+  {
+   "name": "ticket_HD-4857.txt",
+   "text": "Ticket HD-4857\nOpened: 2026-03-07 11:13\nPriority: HIGH\nFrom: Noor Ito <noor@cobaltworks.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\n\nThanks,\nNoor\n"
+  },
+  {
+   "name": "ticket_HD-4867.txt",
+   "text": "Ticket HD-4867\nOpened: 2026-07-30 08:49\nPriority: LOW\nFrom: Gareth Fairbanks <gareth@tidewater.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Cannot print to the 2nd floor printer\n\nHi team,\nJobs sit in the queue and never come out.\nI have already tried restarting.\n\nThanks,\nGareth\n"
+  },
+  {
+   "name": "ticket_HD-4873.txt",
+   "text": "Ticket HD-4873\nOpened: 2026-09-28 15:29\nPriority: MEDIUM\nFrom: Felix Castellano <felix@bramblefield.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Password reset loop\n\nHi team,\nEvery time I set a new one it asks me to set another.\nI have already tried restarting.\nYou can reach me on ext. 372.\n\nThanks,\nFelix\n"
+  },
+  {
+   "name": "ticket_HD-4879.txt",
+   "text": "Ticket HD-4879\nOpened: 2026-02-21 17:50\nPriority: LOW\nFrom: Tobias Ferreira <tobias@oakmere-legal.example.com>\nTo: helpdesk@pellamit.example.com\nCC: office.manager@oakmere-legal.example.com\nSubject: Password reset loop\n\nHi team,\nEvery time I set a new one it asks me to set another.\n\nThanks,\nTobias\n"
+  },
+  {
+   "name": "ticket_HD-4887.txt",
+   "text": "Ticket HD-4887\nOpened: 2026-03-10 16:42\nPriority: LOW\nFrom: Maya Strand <maya@cobaltworks.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\nI have already tried restarting.\n\nThanks,\nMaya\n\n--- Update ---\nPriority: HIGH\nEscalated: whole office now affected.\n"
+  },
+  {
+   "name": "ticket_HD-4892.txt",
+   "text": "Ticket HD-4892\nOpened: 2026-10-16 08:24\nPriority: MEDIUM\nFrom: Freya Sutherland <freya@bramblefield.example.com>\nTo: helpdesk@pellamit.example.com\nCC: office.manager@bramblefield.example.com\nSubject: Email not syncing on phone\n\nHi team,\nNothing new has arrived since yesterday afternoon.\n\nThanks,\nFreya\n"
+  },
+  {
+   "name": "ticket_HD-4899.txt",
+   "text": "Ticket HD-4899\nOpened: 2026-03-08 09:46\nPriority: HIGH\nFrom: Gareth Varga <gareth@bramblefield.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\n\nThanks,\nGareth\n"
+  },
+  {
+   "name": "ticket_HD-4906.txt",
+   "text": "Ticket HD-4906\nOpened: 2026-05-15 10:02\nPriority: MEDIUM\nFrom: Gareth Rasmussen <gareth@oakmere-legal.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Email not syncing on phone\n\nHi team,\nNothing new has arrived since yesterday afternoon.\nI have already tried restarting.\n\nThanks,\nGareth\n"
+  },
+  {
+   "name": "ticket_HD-4912.txt",
+   "text": "Ticket HD-4912\nOpened: 2026-10-27 13:39\nFrom: Kofi Banerjee <kofi@oakmere-legal.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\nI have already tried restarting.\n\nThanks,\nKofi\n"
+  },
+  {
+   "name": "ticket_HD-4919.txt",
+   "text": "Ticket HD-4919\nOpened: 2026-09-06 14:09\nPriority: HIGH\nFrom: Felix Mbeki <felix@vantablue.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Shared drive missing\n\nHi team,\nThe team drive vanished after the weekend.\n\nThanks,\nFelix\n"
+  },
+  {
+   "name": "ticket_HD-4928.txt",
+   "text": "Ticket HD-4928\nOpened: 2026-09-12 15:02\nPriority: MEDIUM\nFrom: Dmitri Oyelaran <dmitri@tidewater.example.com>\nTo: helpdesk@pellamit.example.com\nSubject: Laptop battery drains fast\n\nHi team,\nIt goes from full to empty in about an hour.\n\nThanks,\nDmitri\n"
+  },
+  {
+   "name": "ticket_HD-4936.txt",
+   "text": "Ticket HD-4936\nOpened: 2026-09-30 13:49\nPriority: MEDIUM\nFrom: Beatriz Nowak <beatriz@cobaltworks.example.com>\nTo: helpdesk@pellamit.example.com\nCC: office.manager@cobaltworks.example.com\nSubject: Cannot print to the 2nd floor printer\n\nHi team,\nJobs sit in the queue and never come out.\nI have already tried restarting.\nYou can reach me on ext. 549.\n\nThanks,\nBeatriz\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Ticket",
+   "values": [
+    "HD-4803",
+    "HD-4808",
+    "HD-4817",
+    "HD-4822",
+    "HD-4828",
+    "HD-4838",
+    "HD-4845",
+    "HD-4850",
+    "HD-4857",
+    "HD-4867",
+    "HD-4873",
+    "HD-4879",
+    "HD-4887",
+    "HD-4892",
+    "HD-4899",
+    "HD-4906",
+    "HD-4912",
+    "HD-4919",
+    "HD-4928",
+    "HD-4936"
+   ]
+  },
+  {
+   "header": "Client domain",
+   "values": [
+    "vantablue.example.com",
+    "cobaltworks.example.com",
+    "oakmere-legal.example.com",
+    "vantablue.example.com",
+    "bramblefield.example.com",
+    "cobaltworks.example.com",
+    "freemail.example.net",
+    "bramblefield.example.com",
+    "cobaltworks.example.com",
+    "tidewater.example.com",
+    "bramblefield.example.com",
+    "oakmere-legal.example.com",
+    "cobaltworks.example.com",
+    "bramblefield.example.com",
+    "bramblefield.example.com",
+    "oakmere-legal.example.com",
+    "oakmere-legal.example.com",
+    "vantablue.example.com",
+    "tidewater.example.com",
+    "cobaltworks.example.com"
+   ]
+  },
+  {
+   "header": "Priority",
+   "values": [
+    "Medium",
+    "Low",
+    "Low",
+    "High",
+    "High",
+    "High",
+    "Medium",
+    "Medium",
+    "High",
+    "Low",
+    "Medium",
+    "Low",
+    "High",
+    "Medium",
+    "High",
+    "Medium",
+    null,
+    "High",
+    "Medium",
+    "Medium"
+   ]
+  },
+  {
+   "header": "Status",
+   "values": [
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open",
+    "Open"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 6,
+   "column": 1,
+   "why": "sent from a personal address, not the company's"
+  },
+  {
+   "document": 12,
+   "column": 2,
+   "why": "priority appears twice with different values"
+  },
+  {
+   "document": 16,
+   "column": 2,
+   "why": "the document has no such value"
+  }
+ ]
+}

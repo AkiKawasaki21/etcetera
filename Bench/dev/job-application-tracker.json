@@ -1,0 +1,230 @@
+{
+ "id": "job-application-tracker",
+ "title": "Building an applicant tracker from CVs",
+ "documents": [
+  {
+   "name": "application_01_sutherland.txt",
+   "text": "LIAM SUTHERLAND\nTucson, AZ\nPhone: (622) 555-0102\nEmail: liam.sutherland@inbox.example.com\n\nPosition applied for: Junior Bookkeeper\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Assistant, Lakeshore Grocers, 2018-2020\n- Associate, Cedar & Finch, 2020-2022\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_02_delacroix.txt",
+   "text": "HANA DELACROIX\nAustin, TX\nPhone: (847) 555-0155\nEmail: hana.delacroix@postbird.example.com\n\nPosition applied for: Warehouse Supervisor\nAvailable from: May 23, 2026\n\n\nEXPERIENCE\n- Associate, Lakeshore Grocers, 2018-2020\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_03_quintero.txt",
+   "text": "DMITRI QUINTERO\nSanta Fe, NM\nPhone: (485) 555-0144\nEmail: dmitri.quintero@inbox.example.com\n\nPosition applied for: Line Cook\n\n\nEXPERIENCE\n- Associate, Varsity Print, 2018-2020\n- Team Lead, Cedar & Finch, 2020-2022\n- Team Lead, Lakeshore Grocers, 2022-2024\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_04_banerjee.txt",
+   "text": "FREYA BANERJEE\nTucson, AZ\nPhone: (949) 555-0139\nEmail: freya.banerjee@mailbox.example.com\n\nPosition applied for: Marketing Assistant\nAvailable from: August 7, 2026\n\n\nEXPERIENCE\n- Team Lead, Pinewood Clinic, 2018-2020\n- Associate, Lakeshore Grocers, 2020-2022\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_05_marsh.txt",
+   "text": "CLARA MARSH\nPortland, OR\nPhone: (858) 555-0180\nEmail: clara.marsh@mailbox.example.com\n\nPosition applied for: Junior Bookkeeper\nAvailable from: March 11, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Clerk, Lakeshore Grocers, 2018-2020\n\nREFERENCES\nOwen Oyelaran, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_06_holloway.txt",
+   "text": "GARETH HOLLOWAY\nFort Collins, CO\nPhone: (375) 555-0134\nEmail: gareth.holloway@postbird.example.com\n\nPosition applied for: Marketing Assistant\nAvailable from: September 25, 2026\n\n\nEXPERIENCE\n- Associate, Lakeshore Grocers, 2018-2020\n- Clerk, Pinewood Clinic, 2020-2022\n- Team Lead, Varsity Print, 2022-2024\n\nREFERENCES\nClara Strand, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_07_marsh.txt",
+   "text": "ZAINAB MARSH\nDes Moines, IA\nPhone: (775) 555-0168\nEmail: zainab.marsh@mailbox.example.com\nPortfolio: https://marsh.example.net\n\nPosition applied for: Junior Bookkeeper\nAvailable from: June 29, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Associate, Varsity Print, 2018-2020\n\nREFERENCES\nFreya Sutherland, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_08_lindqvist.txt",
+   "text": "RAVI LINDQVIST\nBoise, ID\nPhone: (676) 555-0150\nEmail: ravi.lindqvist@mailbox.example.com\nPortfolio: https://lindqvist.example.net\n\nPosition applied for: Front Desk Coordinator\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Assistant, Lakeshore Grocers, 2018-2020\n- Assistant, Cedar & Finch, 2020-2022\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_09_varga.txt",
+   "text": "DMITRI VARGA\nAustin, TX\nPhone: (201) 555-0115\nEmail: none - please phone\n\nPosition applied for: Front Desk Coordinator\nAvailable from: May 6, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Clerk, Varsity Print, 2018-2020\n- Clerk, Lakeshore Grocers, 2020-2022\n\nREFERENCES\nRavi Holloway, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_10_haddad.txt",
+   "text": "JONAH HADDAD\nMadison, WI\nPhone: (859) 555-0183\nEmail: jonah.haddad@postbird.example.com\n\nPosition applied for: Junior Bookkeeper\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Clerk, Cedar & Finch, 2018-2020\n- Associate, Varsity Print, 2020-2022\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_11_marsh.txt",
+   "text": "BEATRIZ MARSH\nBoise, ID\nPhone: (436) 555-0146\nEmail: beatriz.marsh@inbox.example.com\n\nPosition applied for: Line Cook\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Team Lead, Varsity Print, 2018-2020\n\nREFERENCES\nNoor Kaplan, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_12_ashby.txt",
+   "text": "JONAH ASHBY\nDes Moines, IA\nPhone: (633) 555-0151\nEmail: jonah.ashby@inbox.example.com\n\nPosition applied for: Junior Bookkeeper\nAvailable from: July 29, 2026\n\n\nEXPERIENCE\n- Assistant, Varsity Print, 2018-2020\n- Associate, Lakeshore Grocers, 2020-2022\n- Team Lead, Cedar & Finch, 2022-2024\n\nREFERENCES\nGareth Nowak, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_13_brennan.txt",
+   "text": "LIAM BRENNAN\nDes Moines, IA\nPhone: (550) 555-0110\nEmail: liam.brennan@postbird.example.com\n\nPosition applied for: Junior Bookkeeper\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Clerk, Varsity Print, 2018-2020\n- Assistant, Pinewood Clinic, 2020-2022\n- Team Lead, Cedar & Finch, 2022-2024\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_14_banerjee.txt",
+   "text": "TOBIAS BANERJEE\nAustin, TX\nPhone: (828) 555-0164\nEmail: tbanerjee@oldemployer.example.org (until Friday)\nEmail: tobias.banerjee@postbird.example.com (afterwards)\n\nPosition applied for: Marketing Assistant\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Associate, Varsity Print, 2018-2020\n- Assistant, Lakeshore Grocers, 2020-2022\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_15_delacroix.txt",
+   "text": "RAVI DELACROIX\nMadison, WI\nPhone: (944) 555-0138\nEmail: ravi.delacroix@postbird.example.com\n\nPosition applied for: Front Desk Coordinator\nAvailable from: October 10, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Associate, Cedar & Finch, 2018-2020\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_16_brennan.txt",
+   "text": "NOOR BRENNAN\nTucson, AZ\nPhone: (928) 555-0170\nEmail: noor.brennan@mailbox.example.com\n\nPosition applied for: Marketing Assistant\nAvailable from: June 21, 2026\n\n\nEXPERIENCE\n- Clerk, Cedar & Finch, 2018-2020\n- Assistant, Lakeshore Grocers, 2020-2022\n- Associate, Pinewood Clinic, 2022-2024\n\nREFERENCES\nZainab Oyelaran, referee@pinewood.example.com\n"
+  },
+  {
+   "name": "application_17_whitlock.txt",
+   "text": "TOBIAS WHITLOCK\nDes Moines, IA\nPhone: (239) 555-0134\nEmail: tobias.whitlock@postbird.example.com\n\nPosition applied for: Marketing Assistant\nAvailable from: February 14, 2026\n\n\nEXPERIENCE\n- Associate, Lakeshore Grocers, 2018-2020\n\nREFERENCES\nFreya Mensah, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_18_petrov.txt",
+   "text": "YUKI PETROV\nPortland, OR\nPhone: (228) 555-0153\nEmail: yuki.petrov@inbox.example.com\nPortfolio: https://petrov.example.net\n\nPosition applied for: Front Desk Coordinator\nAvailable from: April 27, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Team Lead, Varsity Print, 2018-2020\n- Assistant, Pinewood Clinic, 2020-2022\n- Team Lead, Cedar & Finch, 2022-2024\n\nREFERENCES\nGareth Ferreira, referee@cedar.example.com\n"
+  },
+  {
+   "name": "application_19_alvarez.txt",
+   "text": "CLARA ALVAREZ\nPortland, OR\nPhone: (303) 555-0185\nEmail: clara.alvarez@mailbox.example.com\nPortfolio: https://alvarez.example.net\n\nPosition applied for: Marketing Assistant\n\n\nEXPERIENCE\n- Team Lead, Pinewood Clinic, 2018-2020\n- Team Lead, Lakeshore Grocers, 2020-2022\n- Team Lead, Varsity Print, 2022-2024\n\nREFERENCES\nAvailable on request\n"
+  },
+  {
+   "name": "application_20_mensah.txt",
+   "text": "KOFI MENSAH\nRemote (relocating, city to be confirmed)\nPhone: (432) 555-0139\nEmail: kofi.mensah@inbox.example.com\n\nPosition applied for: Line Cook\nAvailable from: October 5, 2026\n\nSummary: Reliable, organised and quick to learn.\n\nEXPERIENCE\n- Clerk, Varsity Print, 2018-2020\n\nREFERENCES\nAvailable on request\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "No.",
+   "values": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "header": "Name",
+   "values": [
+    "Liam Sutherland",
+    "Hana Delacroix",
+    "Dmitri Quintero",
+    "Freya Banerjee",
+    "Clara Marsh",
+    "Gareth Holloway",
+    "Zainab Marsh",
+    "Ravi Lindqvist",
+    "Dmitri Varga",
+    "Jonah Haddad",
+    "Beatriz Marsh",
+    "Jonah Ashby",
+    "Liam Brennan",
+    "Tobias Banerjee",
+    "Ravi Delacroix",
+    "Noor Brennan",
+    "Tobias Whitlock",
+    "Yuki Petrov",
+    "Clara Alvarez",
+    "Kofi Mensah"
+   ]
+  },
+  {
+   "header": "City",
+   "values": [
+    "Tucson",
+    "Austin",
+    "Santa Fe",
+    "Tucson",
+    "Portland",
+    "Fort Collins",
+    "Des Moines",
+    "Boise",
+    "Austin",
+    "Madison",
+    "Boise",
+    "Des Moines",
+    "Des Moines",
+    "Austin",
+    "Madison",
+    "Tucson",
+    "Des Moines",
+    "Portland",
+    "Portland",
+    null
+   ]
+  },
+  {
+   "header": "Email",
+   "values": [
+    "liam.sutherland@inbox.example.com",
+    "hana.delacroix@postbird.example.com",
+    "dmitri.quintero@inbox.example.com",
+    "freya.banerjee@mailbox.example.com",
+    "clara.marsh@mailbox.example.com",
+    "gareth.holloway@postbird.example.com",
+    "zainab.marsh@mailbox.example.com",
+    "ravi.lindqvist@mailbox.example.com",
+    null,
+    "jonah.haddad@postbird.example.com",
+    "beatriz.marsh@inbox.example.com",
+    "jonah.ashby@inbox.example.com",
+    "liam.brennan@postbird.example.com",
+    "tobias.banerjee@postbird.example.com",
+    "ravi.delacroix@postbird.example.com",
+    "noor.brennan@mailbox.example.com",
+    "tobias.whitlock@postbird.example.com",
+    "yuki.petrov@inbox.example.com",
+    "clara.alvarez@mailbox.example.com",
+    "kofi.mensah@inbox.example.com"
+   ]
+  },
+  {
+   "header": "Role",
+   "values": [
+    "Junior Bookkeeper",
+    "Warehouse Supervisor",
+    "Line Cook",
+    "Marketing Assistant",
+    "Junior Bookkeeper",
+    "Marketing Assistant",
+    "Junior Bookkeeper",
+    "Front Desk Coordinator",
+    "Front Desk Coordinator",
+    "Junior Bookkeeper",
+    "Line Cook",
+    "Junior Bookkeeper",
+    "Junior Bookkeeper",
+    "Marketing Assistant",
+    "Front Desk Coordinator",
+    "Marketing Assistant",
+    "Marketing Assistant",
+    "Front Desk Coordinator",
+    "Marketing Assistant",
+    "Line Cook"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 8,
+   "column": 3,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 13,
+   "column": 3,
+   "why": "two different addresses listed"
+  },
+  {
+   "document": 19,
+   "column": 2,
+   "why": "the document has no such value"
+  }
+ ]
+}

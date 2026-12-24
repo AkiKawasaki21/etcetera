@@ -1,0 +1,210 @@
+{
+ "id": "bank-transfer-record",
+ "title": "Keeping a record of payments from bank transfer slips",
+ "documents": [
+  {
+   "name": "transfer_2026-08-02_01.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG127429349\nInitiated: 02 Aug 2026 15:46\nValue date: 04 Aug 2026\n\nFrom: Mateo Whitlock\nFrom account: ****7545\nTo: Delmar Plumbing\nTo account: ****5989\n\nAmount: GBP 1,254.95\nPayment reference: INV 6948\nPayment type: Faster Payment\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-11-10_02.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG860750118\nInitiated: 10 Nov 2026 12:45\nValue date: 11 Nov 2026\n\nFrom: Tobias Quintero\nFrom account: ****4170\nTo: Sunita Rao Catering\nTo account: ****4252\n\nAmount: GBP 2,221.90\nFee: GBP 2.50\nTotal debited: GBP 2,224.40\nPayment reference: INV 1482\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-08-28_03.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG227987366\nInitiated: 28 Aug 2026 19:06\nValue date: 30 Aug 2026\n\nFrom: Owen Haddad\nFrom account: ****8833\nTo: Sunita Rao Catering\nTo account: ****6362\n\nAmount: GBP 3,869.85\nPayment reference: INV 2902\nPayment type: Faster Payment\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-11-15_04.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG299864470\nInitiated: 15 Nov 2026 13:23\nValue date: 18 Nov 2026\n\nFrom: Nadia Mensah\nFrom account: ****3312\nTo: Sunita Rao Catering\nTo account: ****1128\n\nAmount: GBP 2,726.80\nFee: GBP 15.00\nTotal debited: GBP 2,741.80\nPayment reference: INV 1975\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-02-07_05.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG547370187\nInitiated: 07 Feb 2026 19:49\nValue date: 09 Feb 2026\n\nFrom: Ines Ferreira\nFrom account: ****2455\nTo: Ashgrove Nursery\nTo account: ****8002\n\nAmount: USD 1,961.05\nFee: GBP 2.50\nPayment reference: INV 5000\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-08-25_06.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG468031893\nInitiated: 25 Aug 2026 12:48\nValue date: 28 Aug 2026\n\nFrom: Gareth Whitlock\nFrom account: ****3947\nTo: Sunita Rao Catering\nTo account: ****2443\n\nAmount: GBP 724.25\nFee: GBP 0.35\nTotal debited: GBP 724.60\nPayment reference: INV 1366\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-11-18_07.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG758888582\nInitiated: 18 Nov 2026 08:30\nValue date: 19 Nov 2026\n\nFrom: Zainab Kaplan\nFrom account: ****8536\nTo: Sunita Rao Catering\nTo account: ****1444\n\nAmount: GBP 989.35\nFee: GBP 0.35\nTotal debited: GBP 989.70\nPayment reference: INV 8241\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-05-15_08.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG125628268\nInitiated: 15 May 2026 09:07\nValue date: 17 May 2026\n\nFrom: Dmitri Varga\nFrom account: ****7843\nTo: Peak Roofing Ltd\nTo account: ****5927\n\nAmount: GBP 1,870.70\nFee: GBP 2.50\nTotal debited: GBP 1,873.20\nPayment reference: INV 8065\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-11-17_09.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG107266827\nInitiated: 17 Nov 2026 15:10\nValue date: 19 Nov 2026\n\nFrom: Noor Petrov\nFrom account: ****6667\nTo: Nimbus IT Services\nTo account: ****2299\n\nAmount: GBP 1,417.95\nFee: GBP 2.50\nTotal debited: GBP 1,420.45\nPayment reference: INV 9716\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-07-15_10.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG322679800\nInitiated: 15 Jul 2026 14:45\nValue date: 16 Jul 2026\n\nFrom: Ravi Ito\nFrom account: ****1710\nTo: Nimbus IT Services\nTo account: ****6509\n\nAmount: GBP 4,359.65\nPayment reference: INV 9302\nPayment type: Faster Payment\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-06-27_11.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG464466939\nInitiated: 27 Jun 2026 19:14\nValue date: 29 Jun 2026\n\nFrom: Liam Ashby\nFrom account: ****5766\nTo: Fern & Co Florists\nTo account: ****3182\n\nAmount: GBP 545.75\nFee: GBP 15.00\nTotal debited: GBP 560.75\nPayment reference: INV 1269\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-10-23_12.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG339017759\nInitiated: 23 Oct 2026 17:47\nValue date: 25 Oct 2026\n\nFrom: Marcus Nowak\nFrom account: ****9090\nTo: Sunita Rao Catering\nTo account: ****2004\n\nAmount: GBP 1,663.90\nFee: GBP 15.00\nTotal debited: GBP 1,678.90\nPayment reference: INV 5549\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-08-03_13.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG278116640\nInitiated: 03 Aug 2026 07:28\nValue date: 05 Aug 2026\n\nFrom: Liam Ferreira\nFrom account: ****2499\nTo: Fern & Co Florists\nTo account: ****2219\n\nAmount: GBP 1,551.65\nFee: GBP 2.50\nTotal debited: GBP 1,554.15\nPayment reference: INV 1612\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-11-12_14.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG317809334\nInitiated: 12 Nov 2026 12:10\nValue date: 13 Nov 2026\n\nFrom: Nadia Mensah\nFrom account: ****6808\nTo: Ashgrove Nursery\nTo account: ****8770\n\nAmount: GBP 707.15\nFee: GBP 0.35\nTotal debited: GBP 707.50\nPayment reference: INV 5788\nPayment type: Faster Payment\nStatus: RETURNED - funds credited back to your account\n\n"
+  },
+  {
+   "name": "transfer_2026-11-09_15.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG322353029\nInitiated: 09 Nov 2026 07:00\nValue date: 12 Nov 2026\n\nFrom: Ravi Mbeki\nFrom account: ****3502\nTo: Peak Roofing Ltd\nTo account: ****6150\n\nAmount: GBP 1,786.70\nFee: GBP 15.00\nTotal debited: GBP 1,801.70\nPayment reference: INV 2535\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-03-09_16.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG437275044\nInitiated: 09 Mar 2026 20:38\nValue date: 10 Mar 2026\n\nFrom: Maya Ito\nFrom account: ****9687\nTo: Fern & Co Florists\nTo account: ****8200\n\nAmount: GBP 841.40\nFee: GBP 0.35\nTotal debited: GBP 841.75\nPayment reference: INV 4611\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-11-14_17.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG467642959\nInitiated: 14 Nov 2026 08:28\nValue date: 16 Nov 2026\n\nFrom: Hana Holloway\nFrom account: ****9021\nTo: Peak Roofing Ltd\nTo account: ****6556\n\nAmount: GBP 826.45\nFee: GBP 15.00\nTotal debited: GBP 841.45\nPayment reference: INV 9852\nPayment type: Faster Payment\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-05-01_18.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG956143956\nInitiated: 01 May 2026 21:34\nValue date: 02 May 2026\n\nFrom: Freya Marsh\nFrom account: ****3666\nTo: Nimbus IT Services\nTo account: ****5108\n\nAmount: GBP 4,012.45\nFee: GBP 2.50\nTotal debited: GBP 4,014.95\nStatus: COMPLETED\n\nKeep this slip for your records.\n"
+  },
+  {
+   "name": "transfer_2026-04-12_19.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG752687683\nInitiated: 12 Apr 2026 16:50\nValue date: 15 Apr 2026\n\nFrom: Gareth Haddad\nFrom account: ****8629\nTo: Fern & Co Florists\nTo account: ****9638\n\nAmount: GBP 3,133.30\nFee: GBP 15.00\nTotal debited: GBP 3,148.30\nPayment reference: INV 7728\nPayment type: Faster Payment\nStatus: COMPLETED\n\n"
+  },
+  {
+   "name": "transfer_2026-03-25_20.txt",
+   "text": "COPPERGATE BANK\nOnline Banking - Transfer Confirmation\n\nTransaction ID: CG899758801\nInitiated: 25 Mar 2026 17:57\nValue date: 28 Mar 2026\n\nFrom: Jonah Mbeki\nFrom account: ****8568\nTo: Delmar Plumbing\nTo account: ****5324\n\nAmount: GBP 380.55\nFee: GBP 15.00\nTotal debited: GBP 395.55\nPayment reference: INV 2659\nStatus: COMPLETED\n\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Paid to",
+   "values": [
+    "Delmar Plumbing",
+    "Sunita Rao Catering",
+    "Sunita Rao Catering",
+    "Sunita Rao Catering",
+    "Ashgrove Nursery",
+    "Sunita Rao Catering",
+    "Sunita Rao Catering",
+    "Peak Roofing Ltd",
+    "Nimbus IT Services",
+    "Nimbus IT Services",
+    "Fern & Co Florists",
+    "Sunita Rao Catering",
+    "Fern & Co Florists",
+    "Ashgrove Nursery",
+    "Peak Roofing Ltd",
+    "Fern & Co Florists",
+    "Peak Roofing Ltd",
+    "Nimbus IT Services",
+    "Fern & Co Florists",
+    "Delmar Plumbing"
+   ]
+  },
+  {
+   "header": "Amount",
+   "values": [
+    "1254.95",
+    "2221.90",
+    "3869.85",
+    "2726.80",
+    "1961.05",
+    "724.25",
+    "989.35",
+    "1870.70",
+    "1417.95",
+    "4359.65",
+    "545.75",
+    "1663.90",
+    "1551.65",
+    "707.15",
+    "1786.70",
+    "841.40",
+    "826.45",
+    "4012.45",
+    "3133.30",
+    "380.55"
+   ]
+  },
+  {
+   "header": "Value date",
+   "values": [
+    "2026-08-04",
+    "2026-11-11",
+    "2026-08-30",
+    "2026-11-18",
+    "2026-02-09",
+    "2026-08-28",
+    "2026-11-19",
+    "2026-05-17",
+    "2026-11-19",
+    "2026-07-16",
+    "2026-06-29",
+    "2026-10-25",
+    "2026-08-05",
+    "2026-11-13",
+    "2026-11-12",
+    "2026-03-10",
+    "2026-11-16",
+    "2026-05-02",
+    "2026-04-15",
+    "2026-03-28"
+   ]
+  },
+  {
+   "header": "Reference",
+   "values": [
+    "INV 6948",
+    "INV 1482",
+    "INV 2902",
+    "INV 1975",
+    "INV 5000",
+    "INV 1366",
+    "INV 8241",
+    "INV 8065",
+    "INV 9716",
+    "INV 9302",
+    "INV 1269",
+    "INV 5549",
+    "INV 1612",
+    "INV 5788",
+    "INV 2535",
+    "INV 4611",
+    "INV 9852",
+    null,
+    "INV 7728",
+    "INV 2659"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 4,
+   "column": 1,
+   "why": "sent in US dollars"
+  },
+  {
+   "document": 13,
+   "column": 1,
+   "why": "payment was returned"
+  },
+  {
+   "document": 13,
+   "column": 2,
+   "why": "payment was returned"
+  },
+  {
+   "document": 17,
+   "column": 3,
+   "why": "the document has no such value"
+  }
+ ]
+}

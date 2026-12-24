@@ -1,0 +1,205 @@
+{
+ "id": "meeting-minutes-index",
+ "title": "Indexing project meeting minutes",
+ "documents": [
+  {
+   "name": "meridian_minutes_01.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: January 15, 2026\nChair: Owen Holloway\nPresent: Owen Holloway, Elena Holloway, Kofi Ferreira, Liam Quintero, Maya Ito, Hana Oyelaran\n\nDiscussion\n1. Supplier quote due January 18, 2026.\n2. Volunteer rota still has gaps.\n3. Website copy needs a second pass.\n4. Budget: spend is at 86% of plan.\n\nActions\n- Maya: update the budget by January 23, 2026\n\nNext meeting: January 22, 2026 at 14:00\n"
+  },
+  {
+   "name": "kiln_minutes_02.md",
+   "text": "Kiln Project - Fortnightly Check-in\nDate: January 28, 2026\nChair: Amara Ashby\nPresent: Amara Ashby, Priya Castellano, Elena Sutherland, Marcus Okafor\nApologies: Marcus Delacroix\n\nDiscussion\n1. Signage proofs approved.\n2. Supplier quote due January 31, 2026.\n\nActions\n- Amara: book the hall by January 31, 2026\n\nNext meeting: February 4, 2026 at 16:15\n"
+  },
+  {
+   "name": "sparrow_minutes_03.md",
+   "text": "Sparrow Project - Fortnightly Check-in\nDate: February 10, 2026\nChair: Nadia Alvarez\nPresent: Nadia Alvarez, Priya Varga, Tobias Ashby, Marcus Brennan, Felix Delacroix, Dmitri Marsh, Clara Oyelaran\n\nDiscussion\n1. Supplier quote due February 13, 2026.\n2. Budget: spend is at 60% of plan.\n\nActions\n- Priya: book the hall by February 16, 2026\n- Nadia: send minutes by February 14, 2026\n\nNext meeting: February 24, 2026 at 09:30\n"
+  },
+  {
+   "name": "meridian_minutes_04.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: February 25, 2026\nChair: Liam Kaplan\nPresent: Liam Kaplan, Ines Marsh, Maya Mbeki, Priya Mensah, Mateo Nowak, Beatriz Kaplan\nApologies: Ines Mbeki\n\nDiscussion\n1. Signage proofs approved.\n2. Volunteer rota still has gaps.\n3. Supplier quote due February 28, 2026.\n\nActions\n- Liam: book the hall by February 28, 2026\n- Liam: chase the printer by March 4, 2026\n\nNext meeting: March 11, 2026 at 14:00\n"
+  },
+  {
+   "name": "kiln_minutes_05.md",
+   "text": "Kiln Project - Fortnightly Check-in\nDate: March 12, 2026\nChair: Priya Ito\nPresent: Priya Ito, Felix Varga, Maya Sutherland, Beatriz Haddad, Hana Ashby\nApologies: Sofia Delacroix\n\nDiscussion\n1. Website copy needs a second pass.\n2. Supplier quote due March 15, 2026.\n\nActions\n- Hana: book the hall by March 14, 2026\n\nNext meeting: March 19, 2026 at 09:30\n"
+  },
+  {
+   "name": "sparrow_minutes_06.md",
+   "text": "Sparrow Project - Fortnightly Check-in\nDate: March 25, 2026\nChair: Tobias Alvarez\nPresent: Tobias Alvarez, Liam Ashby, Nadia Ito, Marcus Rasmussen, Beatriz Ashby, Samuel Okafor, Ravi Okafor\nApologies: Gareth Holloway\n\nDiscussion\n1. Budget: spend is at 43% of plan.\n2. Website copy needs a second pass.\n3. Volunteer rota still has gaps.\n4. Signage proofs approved.\n\nActions\n- Ravi: email sponsors by April 1, 2026\n- Marcus: send minutes by March 28, 2026\n\nNext meeting: April 8, 2026 at 16:15\n"
+  },
+  {
+   "name": "sparrow_minutes_07.md",
+   "text": "Sparrow Project - Fortnightly Check-in\nDate: April 9, 2026\nChair: Gareth Strand\nPresent: Gareth Strand, Clara Oyelaran, Owen Marsh, Freya Varga, Nadia Sutherland, Dmitri Ferreira, Jonah Ashby\nApologies: Zainab Ferreira\n\nDiscussion\n1. Budget: spend is at 34% of plan.\n2. Signage proofs approved.\n3. Volunteer rota still has gaps.\n4. Insurance renewal noted.\n5. Website copy needs a second pass.\n\nActions\n- Gareth: book the hall by April 13, 2026\n\nNext meeting: April 23, 2026 at 14:00\n"
+  },
+  {
+   "name": "meridian_minutes_08.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: April 20, 2026\nChair: Ines Alvarez\nPresent: Ines Alvarez, Dmitri Banerjee, Felix Mensah, Nadia Banerjee, Amara Mensah, Mateo Strand\nApologies: Sofia Castellano\n\nDiscussion\n1. Volunteer rota still has gaps.\n2. Budget: spend is at 36% of plan.\n3. Signage proofs approved.\n4. Supplier quote due April 23, 2026.\n5. Insurance renewal noted.\n\nActions\n- Amara: email sponsors by April 28, 2026\n- Felix: send minutes by April 25, 2026\n- Ines: update the budget by April 24, 2026\n\nNext meeting: May 4, 2026 at 09:30\n"
+  },
+  {
+   "name": "meridian_minutes_09.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: May 6, 2026\nChair: Samuel Delacroix\nPresent: Samuel Delacroix, Owen Lindqvist, Ravi Sutherland, Felix Okafor, Priya Holloway, Liam Alvarez, Yuki Whitlock\nApologies: Hana Haddad\n\nDiscussion\n1. Budget: spend is at 74% of plan.\n2. Website copy needs a second pass.\n3. Signage proofs approved.\n4. Supplier quote due May 9, 2026.\n5. Insurance renewal noted.\n\nActions\n- Liam: chase the printer by May 10, 2026\n- Priya: book the hall by May 13, 2026\n- Owen: send minutes by May 9, 2026\n\nNext meeting: to be confirmed\n"
+  },
+  {
+   "name": "harbour_minutes_10.md",
+   "text": "Harbour Project - Fortnightly Check-in\nDate: May 20, 2026\nChair: Tobias Quintero\nPresent: Tobias Quintero, Mateo Mensah, Kofi Holloway, Yuki Varga, Felix Ferreira, Clara Brennan, Ines Kaplan\nApologies: Noor Holloway\n\nDiscussion\n1. Supplier quote due May 23, 2026.\n2. Budget: spend is at 25% of plan.\n\nActions\n- Tobias: chase the printer by May 28, 2026\n- Tobias: book the hall by May 25, 2026\n- Yuki: send minutes by May 29, 2026\n\nNext meeting: June 3, 2026 at 14:00\n"
+  },
+  {
+   "name": "meridian_minutes_11.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: June 3, 2026\nChair: Ravi Marsh\nPresent: Ravi Marsh, Freya Sutherland, Noor Alvarez, Priya Strand, Sofia Castellano, Hana Banerjee, Elena Holloway\nApologies: Amara Alvarez\n\nDiscussion\n1. Supplier quote due June 6, 2026.\n2. Website copy needs a second pass.\n\nActions\n- Hana: update the budget by June 5, 2026\n\nNext meeting: June 10, 2026 at 16:15\n"
+  },
+  {
+   "name": "meridian_minutes_12.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: June 15, 2026\nChair: Beatriz Mensah\nPresent: Beatriz Mensah, Gareth Sutherland, Nadia Brennan, Jonah Banerjee\nApologies: Gareth Rasmussen\n\nDiscussion\n1. Insurance renewal noted.\n2. Website copy needs a second pass.\n3. Signage proofs approved.\n4. Budget: spend is at 59% of plan.\n\nActions\n- Nadia: book the hall by June 17, 2026\n- Nadia: email sponsors by June 20, 2026\n\nNext meeting: June 29, 2026 at 16:15\n"
+  },
+  {
+   "name": "meridian_minutes_13.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: June 29, 2026\nChair: Liam Brennan\nPresent: Liam Brennan, Mateo Ito, Clara Haddad, Priya Sutherland, Ravi Delacroix\n\nDiscussion\n1. Signage proofs approved.\n2. Budget: spend is at 40% of plan.\n\nActions\n- Liam: chase the printer by July 4, 2026\n- Priya: book the hall by July 2, 2026\n\nNext meeting: July 13, 2026 at 16:15\n"
+  },
+  {
+   "name": "kiln_minutes_14.md",
+   "text": "Kiln Project - Fortnightly Check-in\nDate: July 13, 2026\nChair: Nadia Nowak (absent) - Elena Alvarez chaired\nPresent: Nadia Nowak, Elena Alvarez, Ravi Strand, Amara Strand\nApologies: Nadia Petrov\n\nDiscussion\n1. Volunteer rota still has gaps.\n2. Budget: spend is at 51% of plan.\n3. Signage proofs approved.\n4. Supplier quote due July 16, 2026.\n5. Insurance renewal noted.\n\nActions\n- Amara: send minutes by July 16, 2026\n- Ravi: book the hall by July 22, 2026\n- Elena: update the budget by July 18, 2026\n\nNext meeting: July 20, 2026 at 09:30\n"
+  },
+  {
+   "name": "meridian_minutes_15.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: July 28, 2026\nChair: Dmitri Varga\nPresent: Dmitri Varga, Marcus Strand, Samuel Nowak, Gareth Varga, Owen Nowak, Clara Petrov\nApologies: Maya Okafor\n\nDiscussion\n1. Supplier quote due July 31, 2026.\n2. Budget: spend is at 54% of plan.\n\nActions\n- Samuel: email sponsors by August 4, 2026\n- Owen: update the budget by July 31, 2026\n- Samuel: chase the printer by August 6, 2026\n\nNext meeting: August 11, 2026 at 14:00\n"
+  },
+  {
+   "name": "harbour_minutes_16.md",
+   "text": "Harbour Project - Fortnightly Check-in\nDate: August 13, 2026\nChair: Hana Alvarez\nPresent: Hana Alvarez, Gareth Whitlock, Marcus Marsh, Samuel Haddad\n\nDiscussion\n1. Volunteer rota still has gaps.\n2. Insurance renewal noted.\n3. Budget: spend is at 20% of plan.\n4. Website copy needs a second pass.\n\nActions\n- Hana: email sponsors by August 20, 2026\n- Samuel: send minutes by August 20, 2026\n- Samuel: update the budget by August 19, 2026\n\nNext meeting: August 27, 2026 at 09:30\n"
+  },
+  {
+   "name": "sparrow_minutes_17.md",
+   "text": "Sparrow Project - Fortnightly Check-in\nDate: August 27, 2026\nChair: Marcus Ashby\nPresent: Marcus Ashby, Gareth Petrov, Ravi Varga, Clara Ferreira, Elena Ito\nApologies: Beatriz Delacroix\n\nDiscussion\n1. Budget: spend is at 62% of plan.\n2. Website copy needs a second pass.\n3. Volunteer rota still has gaps.\n4. Insurance renewal noted.\n\nActions\n- Gareth: book the hall by August 29, 2026\n- Elena: update the budget by September 1, 2026\n\nNext meeting: September 10, 2026 at 14:00\n"
+  },
+  {
+   "name": "meridian_minutes_18.md",
+   "text": "Meridian Project - Fortnightly Check-in\nDate: September 7, 2026\nChair: Marcus Brennan\nPresent: Marcus Brennan, Maya Haddad, Priya Mensah, Beatriz Petrov\n\nDiscussion\n1. Insurance renewal noted.\n2. Budget: spend is at 76% of plan.\n3. Volunteer rota still has gaps.\n4. Supplier quote due September 10, 2026.\n\nActions\n- Beatriz: chase the printer by September 10, 2026\n- Marcus: update the budget by September 15, 2026\n- Beatriz: send minutes by September 11, 2026\n\nNext meeting: September 14, 2026 - moved to September 16, 2026\n"
+  },
+  {
+   "name": "harbour_minutes_19.md",
+   "text": "Harbour Project - Fortnightly Check-in\nDate: September 24, 2026\nChair: Zainab Kaplan\nPresent: Zainab Kaplan, Samuel Oyelaran, Yuki Whitlock, Marcus Banerjee, Ravi Mbeki, Sofia Alvarez\nApologies: Nadia Strand\n\nDiscussion\n1. Budget: spend is at 60% of plan.\n2. Insurance renewal noted.\n3. Website copy needs a second pass.\n4. Volunteer rota still has gaps.\n5. Signage proofs approved.\n\nActions\n- Sofia: chase the printer by September 28, 2026\n- Yuki: send minutes by October 2, 2026\n\nNext meeting: October 8, 2026 at 16:15\n"
+  },
+  {
+   "name": "harbour_minutes_20.md",
+   "text": "Harbour Project - Fortnightly Check-in\nDate: October 5, 2026\nChair: Beatriz Haddad\nPresent: Beatriz Haddad, Noor Rasmussen, Tobias Kaplan, Mateo Nowak, Marcus Holloway, Zainab Sutherland, Priya Brennan\n\nDiscussion\n1. Signage proofs approved.\n2. Insurance renewal noted.\n3. Volunteer rota still has gaps.\n4. Supplier quote due October 8, 2026.\n5. Budget: spend is at 74% of plan.\n\nActions\n- Mateo: send minutes by October 8, 2026\n- Tobias: chase the printer by October 9, 2026\n- Tobias: book the hall by October 10, 2026\n\nNext meeting: October 12, 2026 at 16:15\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Meeting date",
+   "values": [
+    "2026-01-15",
+    "2026-01-28",
+    "2026-02-10",
+    "2026-02-25",
+    "2026-03-12",
+    "2026-03-25",
+    "2026-04-09",
+    "2026-04-20",
+    "2026-05-06",
+    "2026-05-20",
+    "2026-06-03",
+    "2026-06-15",
+    "2026-06-29",
+    "2026-07-13",
+    "2026-07-28",
+    "2026-08-13",
+    "2026-08-27",
+    "2026-09-07",
+    "2026-09-24",
+    "2026-10-05"
+   ]
+  },
+  {
+   "header": "Project",
+   "values": [
+    "Meridian",
+    "Kiln",
+    "Sparrow",
+    "Meridian",
+    "Kiln",
+    "Sparrow",
+    "Sparrow",
+    "Meridian",
+    "Meridian",
+    "Harbour",
+    "Meridian",
+    "Meridian",
+    "Meridian",
+    "Kiln",
+    "Meridian",
+    "Harbour",
+    "Sparrow",
+    "Meridian",
+    "Harbour",
+    "Harbour"
+   ]
+  },
+  {
+   "header": "Chaired by",
+   "values": [
+    "Holloway",
+    "Ashby",
+    "Alvarez",
+    "Kaplan",
+    "Ito",
+    "Alvarez",
+    "Strand",
+    "Alvarez",
+    "Delacroix",
+    "Quintero",
+    "Marsh",
+    "Mensah",
+    "Brennan",
+    "Alvarez",
+    "Varga",
+    "Alvarez",
+    "Ashby",
+    "Brennan",
+    "Kaplan",
+    "Haddad"
+   ]
+  },
+  {
+   "header": "Next meeting",
+   "values": [
+    "2026-01-22",
+    "2026-02-04",
+    "2026-02-24",
+    "2026-03-11",
+    "2026-03-19",
+    "2026-04-08",
+    "2026-04-23",
+    "2026-05-04",
+    null,
+    "2026-06-03",
+    "2026-06-10",
+    "2026-06-29",
+    "2026-07-13",
+    "2026-07-20",
+    "2026-08-11",
+    "2026-08-27",
+    "2026-09-10",
+    "2026-09-16",
+    "2026-10-08",
+    "2026-10-12"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 8,
+   "column": 3,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 13,
+   "column": 2,
+   "why": "listed chair was absent, someone else chaired"
+  },
+  {
+   "document": 17,
+   "column": 3,
+   "why": "two next-meeting dates"
+  }
+ ]
+}

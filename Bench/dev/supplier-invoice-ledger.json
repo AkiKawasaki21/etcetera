@@ -1,0 +1,205 @@
+{
+ "id": "supplier-invoice-ledger",
+ "title": "Entering supplier invoices into a payables sheet",
+ "documents": [
+  {
+   "name": "kestrel_invoice_01.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-6931\nInvoice date: October 15, 2026\nDue date: November 29, 2026\nYour PO: PO-8948\n\nBill to: Northgate Dental\n\n3 x Packing tape 48mm @ $23.15    $69.45\n3 x Toner cartridge TN-24 @ $155.85    $467.55\n7 x Bubble wrap roll @ $169.35    $1,185.45\n4 x Label sheets @ $8.65    $34.60\n8 x Desk lamp @ $150.35    $1,202.80\n\nSubtotal: $2,959.85\nSales tax (8.25%): $244.19\nTOTAL DUE: $3,204.04\n\n"
+  },
+  {
+   "name": "kestrel_invoice_02.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-5558\nInvoice date: August 4, 2026\nDue date: September 18, 2026\nYour PO: PO-9309\n\nBill to: Blue Heron Studio\n\n3 x Packing tape 48mm @ $155.00    $465.00\n6 x Archive boxes (10) @ $89.75    $538.50\n3 x A4 copier paper (box) @ $130.25    $390.75\n\nSubtotal: $1,394.25\nSales tax (8.25%): $115.03\nTOTAL DUE: $1,509.28\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_03.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-9374\nInvoice date: October 9, 2026\nDue date: November 23, 2026\nYour PO: PO-8342\n\nBill to: Blue Heron Studio\n\n4 x A4 copier paper (box) @ $83.45    $333.80\n2 x Toner cartridge TN-24 @ $70.90    $141.80\n1 x Label sheets @ $108.30    $108.30\n\nSubtotal: $583.90\nShipping: $8.15\nSales tax (8.25%): $48.17\nTOTAL DUE: $640.22\n\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_04.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-5778\nInvoice date: March 8, 2026\nDue date: April 22, 2026\n\nBill to: Northgate Dental\n\n6 x Toner cartridge TN-24 @ $37.10    $222.60\n\nSubtotal: $222.60\nSales tax (8.25%): $18.36\nTOTAL DUE: $240.96\n\n"
+  },
+  {
+   "name": "kestrel_invoice_05.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-9316\nInvoice date: August 23, 2026\nDue date: October 7, 2026\nYour PO: PO-1423\n\nBill to: Blue Heron Studio\n\n6 x Toner cartridge TN-24 @ $15.80    $94.80\n6 x A4 copier paper (box) @ $80.55    $483.30\n6 x Label sheets @ $177.00    $1,062.00\n5 x Packing tape 48mm @ $152.30    $761.50\n\nSubtotal: $2,401.60\nSales tax (8.25%): $198.13\nTOTAL DUE: $2,599.73\n\n"
+  },
+  {
+   "name": "kestrel_invoice_06.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-5765\nInvoice date: February 10, 2026\nDue date: March 12, 2026\n\nBill to: Blue Heron Studio\n\n1 x Bubble wrap roll @ $15.30    $15.30\n\nSubtotal: $15.30\nShipping: $26.75\nSales tax (8.25%): $1.26\nTOTAL DUE: $43.31\n\nPlease quote the invoice number with your payment.\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_07.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-8288\nInvoice date: September 28, 2026\nDue date: October 12, 2026\nYour PO: PO-7352\n\nBill to: Blue Heron Studio\n\n1 x Desk lamp @ €65.00    €65.00\n4 x Bubble wrap roll @ €148.30    €593.20\n8 x Toner cartridge TN-24 @ €88.15    €705.20\n4 x Packing tape 48mm @ €133.00    €532.00\n\nSubtotal: €1,895.40\nSales tax (8.25%): €156.37\nTOTAL DUE: €2,051.77\n\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_08.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-8641\nInvoice date: March 26, 2026\nDue date: April 9, 2026\n\nBill to: Blue Heron Studio\n\n4 x A4 copier paper (box) @ $50.90    $203.60\n8 x Desk lamp @ $97.50    $780.00\n\nSubtotal: $983.60\nShipping: $24.50\nSales tax (8.25%): $81.15\nTOTAL DUE: $1,089.25\n\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_09.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-7939\nInvoice date: July 27, 2026\nDue date: August 26, 2026\n\nBill to: Blue Heron Studio\n\n2 x Packing tape 48mm @ $60.15    $120.30\n4 x Label sheets @ $128.25    $513.00\n\nSubtotal: $633.30\nShipping: $25.35\nSales tax (8.25%): $52.25\nTOTAL DUE: $710.90\n\nPlease quote the invoice number with your payment.\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_10.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-1240\nInvoice date: April 5, 2026\nDue date: April 19, 2026\nYour PO: PO-1794\n\nBill to: Orchard Lane Bakery\n\n8 x Packing tape 48mm @ $100.55    $804.40\n1 x Desk lamp @ $129.45    $129.45\n5 x Bubble wrap roll @ $139.40    $697.00\n6 x A4 copier paper (box) @ $55.60    $333.60\n5 x Label sheets @ $136.30    $681.50\n\nSubtotal: $2,645.95\nShipping: $13.90\nSales tax (8.25%): $218.29\nTOTAL DUE: $2,878.14\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_11.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-9530\nInvoice date: March 12, 2026\nDue date: March 26, 2026\n\nBill to: Northgate Dental\n\n3 x Archive boxes (10) @ $178.15    $534.45\n3 x Label sheets @ $81.65    $244.95\n\nSubtotal: $779.40\nSales tax (8.25%): $64.30\nTOTAL DUE: $843.70\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_12.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nCREDIT NOTE\nInvoice No: KP-2026-4565\nInvoice date: October 20, 2026\nDue date: November 3, 2026\nYour PO: PO-7294\n\nBill to: Orchard Lane Bakery\n\n1 x Desk lamp @ $52.15    $52.15\n2 x Archive boxes (10) @ $22.00    $44.00\n4 x Toner cartridge TN-24 @ $78.15    $312.60\n4 x Packing tape 48mm @ $157.05    $628.20\n\nSubtotal: -$1,036.95\nShipping: -$19.05\nSales tax (8.25%): -$85.55\nTOTAL DUE: -$1,141.55\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_13.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-3400\nInvoice date: June 30, 2026\nDue date: July 30, 2026\n\nBill to: Northgate Dental\n\n6 x Desk lamp @ $18.25    $109.50\n2 x Label sheets @ $39.05    $78.10\n1 x Toner cartridge TN-24 @ $90.60    $90.60\n\nSubtotal: $278.20\nSales tax (8.25%): $22.95\nTOTAL DUE: $301.15\n\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_14.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-2995\nInvoice date: November 19, 2026\nDue date: January 3, 2027\nYour PO: PO-1179\n\nBill to: Northgate Dental\n\n7 x Label sheets @ $80.95    $566.65\n4 x Bubble wrap roll @ $143.15    $572.60\n\nSubtotal: $1,139.25\nSales tax (8.25%): $93.99\nTOTAL DUE: $1,233.24\n\n"
+  },
+  {
+   "name": "kestrel_invoice_15.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-1796\nInvoice date: November 19, 2026\nDue date: December 19, 2026\nYour PO: PO-5346\n\nBill to: Blue Heron Studio\n\n8 x Bubble wrap roll @ $34.30    $274.40\n6 x Label sheets @ $70.20    $421.20\n1 x Archive boxes (10) @ $43.75    $43.75\n2 x Toner cartridge TN-24 @ $120.05    $240.10\n8 x Desk lamp @ $63.05    $504.40\n\nSubtotal: $1,483.85\nSales tax (8.25%): $122.42\nTOTAL DUE: $1,606.27\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_16.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-9846\nInvoice date: June 24, 2026\nDue date: July 24, 2026\n\nBill to: Northgate Dental\n\n2 x A4 copier paper (box) @ $68.05    $136.10\n2 x Bubble wrap roll @ $69.20    $138.40\n5 x Toner cartridge TN-24 @ $125.60    $628.00\n\nSubtotal: $902.50\nSales tax (8.25%): $74.46\nTOTAL DUE: $976.96\n\nREVISED after goodwill discount\nTOTAL DUE: $951.96\n\n"
+  },
+  {
+   "name": "kestrel_invoice_17.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-6684\nInvoice date: March 30, 2026\nDue date: April 13, 2026\n\nBill to: Blue Heron Studio\n\n1 x Desk lamp @ $61.45    $61.45\n6 x A4 copier paper (box) @ $165.65    $993.90\n2 x Label sheets @ $132.70    $265.40\n7 x Toner cartridge TN-24 @ $126.65    $886.55\n7 x Packing tape 48mm @ $146.00    $1,022.00\n\nSubtotal: $3,229.30\nShipping: $9.50\nSales tax (8.25%): $266.42\nTOTAL DUE: $3,505.22\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_18.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-3550\nInvoice date: February 4, 2026\nDue date: February 18, 2026\n\nBill to: Northgate Dental\n\n4 x Packing tape 48mm @ $127.45    $509.80\n5 x Toner cartridge TN-24 @ $69.15    $345.75\n\nSubtotal: $855.55\nSales tax (8.25%): $70.58\nTOTAL DUE: $926.13\n\nPlease quote the invoice number with your payment.\n"
+  },
+  {
+   "name": "kestrel_invoice_19.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-3510\nInvoice date: September 8, 2026\nDue date: September 22, 2026\nYour PO: PO-6807\n\nBill to: Northgate Dental\n\n8 x Desk lamp @ $68.75    $550.00\n1 x Packing tape 48mm @ $31.55    $31.55\n2 x Archive boxes (10) @ $161.95    $323.90\n\nSubtotal: $905.45\nShipping: $9.15\nSales tax (8.25%): $74.70\nTOTAL DUE: $989.30\n\nPlease quote the invoice number with your payment.\nLate payments accrue 1.5% per month.\n"
+  },
+  {
+   "name": "kestrel_invoice_20.txt",
+   "text": "Kestrel Paper & Supply Co.\n88 Foundry Road, Unit 4\naccounts@kestrelpaper.example.com\n\nINVOICE\nInvoice No: KP-2026-3853\nInvoice date: February 23, 2026\nDue date: March 9, 2026\n\nBill to: Northgate Dental\n\n3 x A4 copier paper (box) @ $6.55    $19.65\n2 x Desk lamp @ $168.15    $336.30\n5 x Archive boxes (10) @ $115.20    $576.00\n1 x Bubble wrap roll @ $103.95    $103.95\n\nSubtotal: $1,035.90\nSales tax (8.25%): $85.46\nTOTAL DUE: $1,121.36\n\nPlease quote the invoice number with your payment.\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Invoice number",
+   "values": [
+    "KP-2026-6931",
+    "KP-2026-5558",
+    "KP-2026-9374",
+    "KP-2026-5778",
+    "KP-2026-9316",
+    "KP-2026-5765",
+    "KP-2026-8288",
+    "KP-2026-8641",
+    "KP-2026-7939",
+    "KP-2026-1240",
+    "KP-2026-9530",
+    "KP-2026-4565",
+    "KP-2026-3400",
+    "KP-2026-2995",
+    "KP-2026-1796",
+    "KP-2026-9846",
+    "KP-2026-6684",
+    "KP-2026-3550",
+    "KP-2026-3510",
+    "KP-2026-3853"
+   ]
+  },
+  {
+   "header": "Invoice date",
+   "values": [
+    "2026-10-15",
+    "2026-08-04",
+    "2026-10-09",
+    "2026-03-08",
+    "2026-08-23",
+    "2026-02-10",
+    "2026-09-28",
+    "2026-03-26",
+    "2026-07-27",
+    "2026-04-05",
+    "2026-03-12",
+    "2026-10-20",
+    "2026-06-30",
+    "2026-11-19",
+    "2026-11-19",
+    "2026-06-24",
+    "2026-03-30",
+    "2026-02-04",
+    "2026-09-08",
+    "2026-02-23"
+   ]
+  },
+  {
+   "header": "Amount",
+   "values": [
+    "3204.04",
+    "1509.28",
+    "640.22",
+    "240.96",
+    "2599.73",
+    "43.31",
+    "2051.77",
+    "1089.25",
+    "710.90",
+    "2878.14",
+    "843.70",
+    "-1141.55",
+    "301.15",
+    "1233.24",
+    "1606.27",
+    "951.96",
+    "3505.22",
+    "926.13",
+    "989.30",
+    "1121.36"
+   ]
+  },
+  {
+   "header": "Status",
+   "values": [
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid",
+    "Unpaid"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 6,
+   "column": 2,
+   "why": "billed in euros, other invoices are dollars"
+  },
+  {
+   "document": 11,
+   "column": 2,
+   "why": "credit note, amount is negative"
+  },
+  {
+   "document": 15,
+   "column": 2,
+   "why": "total appears twice with different values"
+  }
+ ]
+}

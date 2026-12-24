@@ -1,0 +1,205 @@
+{
+ "id": "delivery-note-intake",
+ "title": "Recording goods received from delivery notes",
+ "documents": [
+  {
+   "name": "delivery_DN-750895.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-750895\nCustomer order: PO 6792\nDispatch date: 2026-06-13\nDelivery date: 2026-06-15\n\nDeliver to:\nBrightwell Joinery\n12 Quarry Street\n\nQty    Description\n330    Edge banding\n260    Wood screws 40mm\n70     Hinge set\n400    Drawer runners 450mm\n\nCartons delivered: 11\nWeight: 37 kg\nBack-order to follow.\n\nReceived in good order by: Gareth Ashby\n"
+  },
+  {
+   "name": "delivery_DN-574730.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-574730\nCustomer order: PO 4536\nDispatch date: 2026-02-02\nDelivery date: 2026-02-04\n\nDeliver to:\nBrightwell Joinery\n8 Quarry Street\n\nQty    Description\n460    M6 hex bolts\n90     Nylon washers\n80     Wood screws 40mm\n280    Shelf pins\n\nCartons delivered: 22\n\nReceived in good order by: Zainab Quintero\n"
+  },
+  {
+   "name": "delivery_DN-526714.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-526714\nCustomer order: PO 4923\nDispatch date: 2026-06-03\nDelivery date: 2026-06-05\n\nDeliver to:\nBrightwell Joinery\n13 Quarry Street\n\nQty    Description\n200    Hinge set\n\nPallets: 2\nCartons delivered: 20\n\nReceived in good order by: Jonah Petrov\n"
+  },
+  {
+   "name": "delivery_DN-383695.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-383695\nCustomer order: PO 7228\nDispatch date: 2026-08-10\nDelivery date: 2026-08-12\n\nDeliver to:\nBrightwell Joinery\n50 Quarry Street\n\nQty    Description\n210    Hinge set\n380    M6 hex bolts\n\nCartons delivered: 23\nBack-order to follow.\n\nReceived in good order by: Ines Ito\n"
+  },
+  {
+   "name": "delivery_DN-276798.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-276798\nCustomer order: PO 8478\nDispatch date: 2026-06-08\nDelivery date: 2026-06-10\n\nDeliver to:\nBrightwell Joinery\n17 Quarry Street\n\nQty    Description\n120    Hinge set\n200    Wood screws 40mm\n450    Drawer runners 450mm\n370    M6 hex bolts\n190    Shelf pins\n\nPallets: 2\nCartons delivered: 13\n\nReceived in good order by: Samuel Delacroix\n"
+  },
+  {
+   "name": "delivery_DN-561867.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-561867\nCustomer order: verbal - none issued\nDispatch date: 2026-05-31\nDelivery date: 2026-06-02\n\nDeliver to:\nBrightwell Joinery\n27 Quarry Street\n\nQty    Description\n110    Hinge set\n200    Drawer runners 450mm\n430    M6 hex bolts\n390    Cam locks\n110    Edge banding\n\nPallets: 1\nCartons delivered: 16\nWeight: 55 kg\nBack-order to follow.\n\nReceived in good order by: Maya Varga\n"
+  },
+  {
+   "name": "delivery_DN-508991.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-508991\nCustomer order: PO 2126\nDispatch date: 2026-09-12\nDelivery date: 2026-09-14\n\nDeliver to:\nBrightwell Joinery\n9 Quarry Street\n\nQty    Description\n240    Nylon washers\n40     M6 hex bolts\n\nCartons delivered: 16\nWeight: 243 kg\n\nReceived in good order by: Ravi Mbeki\n"
+  },
+  {
+   "name": "delivery_DN-662774.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-662774\nCustomer order: PO 6434\nDispatch date: 2026-11-27\nDelivery date: 2026-11-29\n\nDeliver to:\nBrightwell Joinery\n44 Quarry Street\n\nQty    Description\n480    Shelf pins\n170    Wood screws 40mm\n120    Hinge set\n140    Cam locks\n\nCartons delivered: 24\n\nReceived in good order by: Ines Varga\n"
+  },
+  {
+   "name": "delivery_DN-495273.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-495273\nCustomer order: PO 8119\nDispatch date: 2026-10-18\nDelivery date: 2026-10-20\n\nDeliver to:\nBrightwell Joinery\n41 Quarry Street\n\nQty    Description\n290    Nylon washers\n270    Edge banding\n180    Cam locks\n140    Drawer runners 450mm\n\nCartons delivered: 23\n\nReceived in good order by: Sofia Ashby\n"
+  },
+  {
+   "name": "delivery_DN-488018.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-488018\nCustomer order: PO 7762\nDispatch date: 2026-06-13\nDelivery date: 2026-06-15\n\nDeliver to:\nBrightwell Joinery\n16 Quarry Street\n\nQty    Description\n110    Shelf pins\n460    M6 hex bolts\n470    Edge banding\n280    Wood screws 40mm\n160    Drawer runners 450mm\n\nCartons delivered: 6\nWeight: 327 kg\nBack-order to follow.\n\nReceived in good order by: Mateo Whitlock\n"
+  },
+  {
+   "name": "delivery_DN-735009.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-735009\nCustomer order: PO 2617\nDispatch date: 2026-09-22\nDelivery date: 2026-09-24\n\nDeliver to:\nBrightwell Joinery\n37 Quarry Street\n\nQty    Description\n90     Shelf pins\n480    Wood screws 40mm\n210    Cam locks\n\nCartons delivered: 20\nDRIVER AMENDMENT - Cartons delivered: 19 (1 damaged, returned)\nWeight: 96 kg\nBack-order to follow.\n\nReceived in good order by: Liam Delacroix\n"
+  },
+  {
+   "name": "delivery_DN-169817.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-169817\nCustomer order: PO 8506\nDispatch date: 2026-10-15\nDelivery date: 2026-10-17\n\nDeliver to:\nBrightwell Joinery\n33 Quarry Street\n\nQty    Description\n210    Edge banding\n\nCartons delivered: 3\n\nReceived in good order by: Mateo Rasmussen\n"
+  },
+  {
+   "name": "delivery_DN-955726.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-955726\nCustomer order: PO 8962\nDispatch date: 2026-07-02\nDelivery date: 2026-07-04\n\nDeliver to:\nBrightwell Joinery\n22 Quarry Street\n\nQty    Description\n80     Shelf pins\n250    Edge banding\n300    Wood screws 40mm\n\nCartons delivered: 7\nWeight: 179 kg\n\nReceived in good order by: Maya Banerjee\n"
+  },
+  {
+   "name": "delivery_DN-413153.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-413153\nCustomer order: PO 8410\nDispatch date: 2026-02-22\nDelivery date: 2026-02-24\n\nDeliver to:\nBrightwell Joinery\n54 Quarry Street\n\nQty    Description\n100    Edge banding\n\nPallets: 2\nCartons delivered: 24\nWeight: 319 kg\n\nReceived in good order by: Gareth Petrov\n"
+  },
+  {
+   "name": "delivery_DN-510964.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-510964\nCustomer order: PO 4167\nDispatch date: 2026-08-06\nDelivery date: 2026-08-08\n\nDeliver to:\nBrightwell Joinery\n38 Quarry Street\n\nQty    Description\n440    Shelf pins\n\nPallets: 2\nCartons delivered: 27\nWeight: 27 kg\n\nReceived in good order by: Dmitri Ferreira\n"
+  },
+  {
+   "name": "delivery_DN-198036.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-198036\nCustomer order: PO 8184\nDispatch date: 2026-05-11\nDelivery date: 2026-05-13\n\nDeliver to:\nBrightwell Joinery\n30 Quarry Street\n\nQty    Description\n80     Cam locks\n380    Shelf pins\n300    Hinge set\n\nCartons delivered: 13\nWeight: 109 kg\nBack-order to follow.\n\nReceived in good order by: Noor Whitlock\n"
+  },
+  {
+   "name": "delivery_DN-185739.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-185739\nCustomer order: PO 1712\nDispatch date: 2026-02-02\nDelivery date: 2026-02-04\n\nDeliver to:\nBrightwell Joinery\n11 Quarry Street\n\nQty    Description\n340    Cam locks\n\nPallets: 2\nCartons delivered: 26\nBack-order to follow.\n\nReceived in good order by: ______________ (left in porch)\n"
+  },
+  {
+   "name": "delivery_DN-707278.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-707278\nCustomer order: PO 5145\nDispatch date: 2026-01-04\nDelivery date: 2026-01-06\n\nDeliver to:\nBrightwell Joinery\n57 Quarry Street\n\nQty    Description\n350    Wood screws 40mm\n80     Shelf pins\n170    Hinge set\n180    Drawer runners 450mm\n310    Edge banding\n\nPallets: 2\nCartons delivered: 27\nBack-order to follow.\n\nReceived in good order by: Owen Whitlock\n"
+  },
+  {
+   "name": "delivery_DN-784611.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-784611\nCustomer order: PO 4743\nDispatch date: 2026-11-15\nDelivery date: 2026-11-17\n\nDeliver to:\nBrightwell Joinery\n24 Quarry Street\n\nQty    Description\n30     Wood screws 40mm\n190    Cam locks\n420    Drawer runners 450mm\n380    Shelf pins\n180    Hinge set\n\nCartons delivered: 9\nWeight: 267 kg\n\nReceived in good order by: Zainab Lindqvist\n"
+  },
+  {
+   "name": "delivery_DN-190951.txt",
+   "text": "HOLLOWAY FASTENINGS LTD\nDELIVERY NOTE\n\nNote number: DN-190951\nCustomer order: PO 7811\nDispatch date: 2026-07-20\nDelivery date: 2026-07-22\n\nDeliver to:\nBrightwell Joinery\n4 Quarry Street\n\nQty    Description\n100    Drawer runners 450mm\n\nCartons delivered: 28\nBack-order to follow.\n\nReceived in good order by: Freya Whitlock\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Note number",
+   "values": [
+    "DN-750895",
+    "DN-574730",
+    "DN-526714",
+    "DN-383695",
+    "DN-276798",
+    "DN-561867",
+    "DN-508991",
+    "DN-662774",
+    "DN-495273",
+    "DN-488018",
+    "DN-735009",
+    "DN-169817",
+    "DN-955726",
+    "DN-413153",
+    "DN-510964",
+    "DN-198036",
+    "DN-185739",
+    "DN-707278",
+    "DN-784611",
+    "DN-190951"
+   ]
+  },
+  {
+   "header": "Order number",
+   "values": [
+    "PO 6792",
+    "PO 4536",
+    "PO 4923",
+    "PO 7228",
+    "PO 8478",
+    null,
+    "PO 2126",
+    "PO 6434",
+    "PO 8119",
+    "PO 7762",
+    "PO 2617",
+    "PO 8506",
+    "PO 8962",
+    "PO 8410",
+    "PO 4167",
+    "PO 8184",
+    "PO 1712",
+    "PO 5145",
+    "PO 4743",
+    "PO 7811"
+   ]
+  },
+  {
+   "header": "Cartons",
+   "values": [
+    "11",
+    "22",
+    "20",
+    "23",
+    "13",
+    "16",
+    "16",
+    "24",
+    "23",
+    "6",
+    "19",
+    "3",
+    "7",
+    "24",
+    "27",
+    "13",
+    "26",
+    "27",
+    "9",
+    "28"
+   ]
+  },
+  {
+   "header": "Received by",
+   "values": [
+    "Ashby",
+    "Quintero",
+    "Petrov",
+    "Ito",
+    "Delacroix",
+    "Varga",
+    "Mbeki",
+    "Varga",
+    "Ashby",
+    "Whitlock",
+    "Delacroix",
+    "Rasmussen",
+    "Banerjee",
+    "Petrov",
+    "Ferreira",
+    "Whitlock",
+    null,
+    "Whitlock",
+    "Lindqvist",
+    "Whitlock"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 5,
+   "column": 1,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 10,
+   "column": 2,
+   "why": "carton count amended, two different figures"
+  },
+  {
+   "document": 16,
+   "column": 3,
+   "why": "the document has no such value"
+  }
+ ]
+}

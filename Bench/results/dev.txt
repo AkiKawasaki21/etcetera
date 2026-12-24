@@ -1,0 +1,14 @@
+task                           right   wrong   asked   unlearned  odd cells caught
+bank-transfer-record           68      0       0       0          2 of 4
+course-grade-sheet             68      0       0       0          4 of 4
+delivery-note-intake           69      0       0       0          3 of 3
+helpdesk-ticket-queue          69      0       0       0          2 of 3
+hotel-arrivals-list            68      0       0       0          2 of 4
+job-application-tracker        86      0       1       0          3 of 3
+shop-till-receipts             69      0       0       0          3 of 3
+supplier-invoice-ledger        69      0       0       0          3 of 3
+
+Ordinary cells filled in correctly without asking: 99.8% (566 of 567)
+Cells filled in without asking that were wrong:    0.0% (0 of 571)
+Odd cells it stopped to ask about:                 81.5% (22 of 27)
+Reading and learning 20 documents: median 42 ms, slowest 61 ms

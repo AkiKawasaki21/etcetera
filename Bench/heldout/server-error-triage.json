@@ -1,0 +1,215 @@
+{
+ "id": "server-error-triage",
+ "title": "Noting the first error from each server log excerpt",
+ "documents": [
+  {
+   "name": "worker-01_2026-02-06.log",
+   "text": "# log excerpt host=worker-01 service=ledger build=772\n2026-02-06T02:05:03Z INFO  retrying upstream req=r562934\n2026-02-06T02:05:30Z DEBUG health check ok req=r873275\n2026-02-06T02:06:38Z DEBUG health check ok req=r315048\n2026-02-06T02:07:14Z DEBUG slow query 812ms req=r795701\n2026-02-06T02:08:03Z ERROR E1042 upstream timeout req=r967990\n2026-02-06T02:09:10Z INFO  request completed status=200 req=r229663\n2026-02-06T02:09:59Z INFO  retrying upstream req=r126904\n2026-02-06T02:10:04Z INFO  config reloaded req=r433827\n2026-02-06T02:11:11Z WARN  health check ok req=r786342\n2026-02-06T02:11:55Z WARN  cache refreshed req=r776463\n"
+  },
+  {
+   "name": "api-02_2026-09-04.log",
+   "text": "# log excerpt host=api-02 service=ledger build=709\n2026-09-04T09:42:32Z INFO  cache refreshed req=r720899\n2026-09-04T09:43:43Z INFO  retrying upstream req=r196428\n2026-09-04T09:43:56Z WARN  slow query 812ms req=r536472\n2026-09-04T09:44:56Z INFO  health check ok req=r245201\n2026-09-04T09:45:24Z DEBUG cache refreshed req=r835656\n2026-09-04T09:45:31Z ERROR E3007 auth token rejected req=r624977\n2026-09-04T09:46:09Z DEBUG slow query 812ms req=r127799\n2026-09-04T09:46:39Z INFO  config reloaded req=r314526\n2026-09-04T09:47:27Z INFO  slow query 812ms req=r379107\n2026-09-04T09:48:15Z ERROR E3007 auth token rejected req=r684126\n2026-09-04T09:49:11Z INFO  request completed status=200 req=r956950\n2026-09-04T09:50:03Z WARN  config reloaded req=r464304\n"
+  },
+  {
+   "name": "web-03_2026-01-30.log",
+   "text": "# log excerpt host=web-03 service=ledger build=483\n2026-01-30T10:35:48Z INFO  cache refreshed req=r329036\n2026-01-30T10:36:37Z INFO  cache refreshed req=r401422\n2026-01-30T10:37:36Z INFO  retrying upstream req=r659394\n2026-01-30T10:38:01Z DEBUG slow query 812ms req=r910598\n2026-01-30T10:38:11Z ERROR E1042 upstream timeout req=r998810\n2026-01-30T10:38:59Z INFO  cache refreshed req=r959508\n2026-01-30T10:40:07Z WARN  request completed status=200 req=r501589\n2026-01-30T10:41:25Z INFO  health check ok req=r390924\n2026-01-30T10:41:38Z INFO  health check ok req=r200720\n"
+  },
+  {
+   "name": "web-04_2026-04-14.log",
+   "text": "# log excerpt host=web-04 service=ledger build=696\n2026-04-14T08:21:47Z INFO  cache refreshed req=r155475\n2026-04-14T08:22:38Z WARN  slow query 812ms req=r234365\n2026-04-14T08:24:02Z INFO  request completed status=200 req=r767224\n2026-04-14T08:25:06Z ERROR E4180 connection pool exhausted req=r701280\n2026-04-14T08:25:08Z INFO  config reloaded req=r504910\n2026-04-14T08:26:24Z INFO  slow query 812ms req=r820375\n2026-04-14T08:27:13Z INFO  request completed status=200 req=r138024\n2026-04-14T08:27:35Z DEBUG cache refreshed req=r538332\n"
+  },
+  {
+   "name": "api-05_2026-10-12.log",
+   "text": "# log excerpt host=api-05 service=ledger build=671\n2026-10-12T09:30:55Z DEBUG request completed status=200 req=r868280\n2026-10-12T09:31:52Z INFO  cache refreshed req=r830247\n2026-10-12T09:32:45Z INFO  cache refreshed req=r127057\n2026-10-12T09:33:10Z DEBUG slow query 812ms req=r310643\n2026-10-12T09:34:27Z ERROR E2210 disk quota exceeded req=r474691\n2026-10-12T09:35:37Z INFO  retrying upstream req=r855964\n2026-10-12T09:35:54Z DEBUG cache refreshed req=r785307\n2026-10-12T09:36:12Z DEBUG cache refreshed req=r557137\n2026-10-12T09:37:23Z WARN  config reloaded req=r324660\n2026-10-12T09:38:41Z WARN  request completed status=200 req=r453085\n2026-10-12T09:39:17Z INFO  slow query 812ms req=r631264\n"
+  },
+  {
+   "name": "web-06_2026-05-22.log",
+   "text": "# log excerpt host=web-06 service=ledger build=651\n2026-05-22T03:50:43Z INFO  slow query 812ms req=r706842\n2026-05-22T03:51:21Z WARN  config reloaded req=r442254\n2026-05-22T03:51:47Z DEBUG retrying upstream req=r981579\n2026-05-22T03:52:35Z INFO  request completed status=200 req=r267798\n2026-05-22T03:52:58Z ERROR E4180 connection pool exhausted req=r768633\n2026-05-22T03:54:01Z WARN  cache refreshed req=r872713\n2026-05-22T03:54:45Z INFO  health check ok req=r877699\n2026-05-22T03:55:04Z INFO  slow query 812ms req=r206043\n2026-05-22T03:56:11Z INFO  slow query 812ms req=r466540\n"
+  },
+  {
+   "name": "worker-07_2026-09-21.log",
+   "text": "# log excerpt host=worker-07 service=ledger build=608\n2026-09-21T02:56:59Z INFO  retrying upstream req=r228191\n2026-09-21T02:57:41Z INFO  retrying upstream req=r156551\n2026-09-21T02:58:19Z DEBUG health check ok req=r612623\n2026-09-21T02:58:26Z INFO  slow query 812ms req=r719157\n2026-09-21T02:59:38Z ERROR E3007 auth token rejected req=r509057\n2026-09-21T02:59:41Z WARN  config reloaded req=r826607\n2026-09-21T03:00:03Z WARN  health check ok req=r757995\n2026-09-21T03:00:46Z WARN  health check ok req=r702559\n2026-09-21T03:01:20Z ERROR E3007 auth token rejected req=r891907\n2026-09-21T03:01:24Z DEBUG cache refreshed req=r801638\n"
+  },
+  {
+   "name": "web-08_2026-07-29.log",
+   "text": "# log excerpt host=web-08 service=ledger build=529\n2026-07-29T11:32:56Z INFO  slow query 812ms req=r709888\n2026-07-29T11:33:48Z INFO  config reloaded req=r848660\n2026-07-29T11:34:11Z INFO  cache refreshed req=r630999\n2026-07-29T11:35:43Z INFO  config reloaded req=r789715\n2026-07-29T11:36:40Z WARN  request completed status=200 req=r273991\n2026-07-29T11:37:11Z INFO  request completed status=200 req=r825400\n"
+  },
+  {
+   "name": "db-09_2026-06-15.log",
+   "text": "# log excerpt host=db-09 service=ledger build=759\n2026-06-15T12:14:45Z INFO  retrying upstream req=r586815\n2026-06-15T12:15:47Z INFO  retrying upstream req=r138450\n2026-06-15T12:16:58Z INFO  config reloaded req=r291375\n2026-06-15T12:18:09Z DEBUG cache refreshed req=r111290\n2026-06-15T12:19:03Z INFO  cache refreshed req=r427366\n2026-06-15T12:20:23Z INFO  slow query 812ms req=r922216\n2026-06-15T12:21:32Z ERROR E5012 payload too large req=r438006\n2026-06-15T12:22:54Z INFO  cache refreshed req=r383318\n2026-06-15T12:23:23Z WARN  cache refreshed req=r851625\n2026-06-15T12:24:45Z DEBUG request completed status=200 req=r205137\n2026-06-15T12:25:36Z INFO  cache refreshed req=r844802\n2026-06-15T12:26:09Z WARN  health check ok req=r476236\n"
+  },
+  {
+   "name": "db-10_2026-11-26.log",
+   "text": "# log excerpt host=db-10 service=ledger build=468\n2026-11-26T10:46:35Z DEBUG cache refreshed req=r610136\n2026-11-26T10:47:51Z INFO  retrying upstream req=r546930\n2026-11-26T10:48:00Z INFO  slow query 812ms req=r946777\n2026-11-26T10:48:24Z INFO  config reloaded req=r839431\n2026-11-26T10:48:33Z WARN  request completed status=200 req=r837431\n2026-11-26T10:49:18Z WARN  request completed status=200 req=r956531\n2026-11-26T10:50:08Z ERROR E3007 auth token rejected req=r869167\n2026-11-26T10:50:30Z INFO  retrying upstream req=r973457\n2026-11-26T10:51:35Z ERROR E3007 auth token rejected req=r513012\n2026-11-26T10:52:39Z WARN  retrying upstream req=r253703\n"
+  },
+  {
+   "name": "db-11_2026-09-07.log",
+   "text": "# log excerpt host=db-11 service=ledger build=439\n2026-09-07T15:45:45Z INFO  cache refreshed req=r436262\n2026-09-07T15:46:20Z WARN  config reloaded req=r763491\n2026-09-07T15:47:07Z ERROR E3007 auth token rejected req=r686078\n2026-09-07T15:47:13Z INFO  cache refreshed req=r766772\n2026-09-07T15:48:36Z INFO  request completed status=200 req=r857770\n2026-09-07T15:49:08Z INFO  health check ok req=r516598\n2026-09-07T15:50:00Z WARN  cache refreshed req=r604796\n2026-09-07T15:50:54Z ERROR E3007 auth token rejected req=r111917\n"
+  },
+  {
+   "name": "web-12_2026-02-11.log",
+   "text": "# log excerpt host=web-12 service=ledger build=421\n2026-02-11T06:01:24Z INFO  cache refreshed req=r660132\n2026-02-11T06:02:30Z INFO  request completed status=200 req=r854844\n2026-02-11T06:02:57Z INFO  request completed status=200 req=r492772\n2026-02-11T06:03:17Z INFO  config reloaded req=r590856\n2026-02-11T06:04:11Z ERROR E4180 connection pool exhausted req=r872181\n2026-02-11T06:04:30Z INFO  cache refreshed req=r773957\n2026-02-11T06:05:11Z INFO  request completed status=200 req=r743736\n"
+  },
+  {
+   "name": "worker-13_2026-11-01.log",
+   "text": "# log excerpt host=worker-13 service=ledger build=468\n2026-11-01T09:10:18Z INFO  config reloaded req=r391615\n2026-11-01T09:11:08Z WARN  cache refreshed req=r292045\n2026-11-01T09:11:56Z INFO  slow query 812ms req=r189722\n2026-11-01T09:12:48Z INFO  request completed status=200 req=r274960\n2026-11-01T09:13:27Z ERROR E3007 auth token rejected req=r169462\n2026-11-01T09:13:48Z INFO  config reloaded req=r694555\n2026-11-01T09:15:02Z ERROR E4180 connection pool exhausted req=r684924\n2026-11-01T09:15:14Z INFO  retrying upstream req=r383336\n2026-11-01T09:16:11Z WARN  health check ok req=r452923\n"
+  },
+  {
+   "name": "api-14_2026-05-01.log",
+   "text": "# log excerpt host=api-14 service=ledger build=833\n2026-05-01T06:18:22Z INFO  request completed status=200 req=r224354\n2026-05-01T06:18:26Z DEBUG cache refreshed req=r155548\n2026-05-01T06:19:46Z INFO  slow query 812ms req=r460536\n2026-05-01T06:19:55Z DEBUG retrying upstream req=r326219\n2026-05-01T06:20:23Z INFO  config reloaded req=r732977\n2026-05-01T06:21:04Z INFO  request completed status=200 req=r117475\n2026-05-01T06:21:56Z ERROR E5012 payload too large req=r868400\n2026-05-01T06:22:38Z INFO  cache refreshed req=r675581\n2026-05-01T06:23:12Z INFO  health check ok req=r346303\n2026-05-01T06:23:30Z INFO  request completed status=200 req=r847596\n2026-05-01T06:24:03Z INFO  slow query 812ms req=r285424\n2026-05-01T06:25:31Z ERROR E5012 payload too large req=r887627\n2026-05-01T06:26:57Z WARN  retrying upstream req=r633058\n"
+  },
+  {
+   "name": "db-15_2026-09-09.log",
+   "text": "# log excerpt host=db-15 service=ledger build=409\n2026-09-09T13:37:22Z INFO  health check ok req=r684621\n2026-09-09T13:37:48Z INFO  slow query 812ms req=r663947\n2026-09-09T13:39:05Z INFO  slow query 812ms req=r111349\n2026-09-09T13:40:34Z DEBUG request completed status=200 req=r452508\n2026-09-09T13:41:38Z DEBUG slow query 812ms req=r502810\n2026-09-09T13:42:01Z ERROR E3007 auth token rejected req=r845675\n2026-09-09T13:43:16Z WARN  slow query 812ms req=r720004\n2026-09-09T13:44:12Z DEBUG cache refreshed req=r780653\n2026-09-09T13:44:31Z WARN  request completed status=200 req=r799827\n2026-09-09T13:45:20Z DEBUG request completed status=200 req=r241172\n"
+  },
+  {
+   "name": "web-16_2026-09-18.log",
+   "text": "# log excerpt host=web-16 service=ledger build=479\n2026-09-18T09:20:39Z INFO  config reloaded req=r164529\n2026-09-18T09:20:42Z INFO  retrying upstream req=r800616\n2026-09-18T09:21:12Z ERROR E2210 disk quota exceeded req=r742272\n2026-09-18T09:22:39Z DEBUG health check ok req=r970600\n2026-09-18T09:23:43Z ERROR E2210 disk quota exceeded req=r552460\n2026-09-18T09:23:58Z DEBUG retrying upstream req=r297507\n2026-09-18T09:25:24Z INFO  health check ok req=r742747\n"
+  },
+  {
+   "name": "api-17_2026-11-27.log",
+   "text": "# log excerpt host=api-17 service=ledger build=895\n2026-11-27T18:31:34Z INFO  request completed status=200 req=r440328\n2026-11-27T18:32:05Z INFO  request completed status=200 req=r814698\n2026-11-27T18:32:06Z INFO  cache refreshed req=r338271\n2026-11-27T18:33:18Z INFO  cache refreshed req=r742238\n2026-11-27T18:34:08Z INFO  retrying upstream req=r714694\n2026-11-27T18:34:21+02:00 ERROR E4180 connection pool exhausted req=r174954\n2026-11-27T18:35:17Z WARN  slow query 812ms req=r370921\n2026-11-27T18:36:21Z INFO  slow query 812ms req=r918716\n2026-11-27T18:37:35Z WARN  slow query 812ms req=r658987\n"
+  },
+  {
+   "name": "web-18_2026-01-05.log",
+   "text": "# log excerpt host=web-18 service=ledger build=575\n2026-01-05T04:23:57Z INFO  retrying upstream req=r139568\n2026-01-05T04:24:09Z INFO  health check ok req=r702890\n2026-01-05T04:24:53Z INFO  config reloaded req=r409583\n2026-01-05T04:25:28Z INFO  retrying upstream req=r590676\n2026-01-05T04:25:37Z INFO  retrying upstream req=r606876\n2026-01-05T04:26:03Z ERROR E3007 auth token rejected req=r894722\n2026-01-05T04:27:16Z INFO  slow query 812ms req=r869223\n2026-01-05T04:27:40Z INFO  slow query 812ms req=r672875\n2026-01-05T04:28:48Z WARN  request completed status=200 req=r821209\n2026-01-05T04:30:13Z DEBUG health check ok req=r328593\n2026-01-05T04:30:21Z WARN  health check ok req=r365059\n"
+  },
+  {
+   "name": "db-19_2026-08-30.log",
+   "text": "# log excerpt host=db-19 service=ledger build=738\n2026-08-30T01:14:05Z INFO  cache refreshed req=r319044\n2026-08-30T01:14:49Z INFO  retrying upstream req=r711793\n2026-08-30T01:15:35Z INFO  retrying upstream req=r393686\n2026-08-30T01:15:48Z WARN  cache refreshed req=r661655\n2026-08-30T01:17:10Z WARN  cache refreshed req=r867276\n2026-08-30T01:18:06Z INFO  request completed status=200 req=r304606\n2026-08-30T01:19:29Z ERROR E3007 auth token rejected req=r258797\n2026-08-30T01:20:00Z WARN  slow query 812ms req=r350486\n2026-08-30T01:20:24Z INFO  cache refreshed req=r585852\n2026-08-30T01:20:54Z WARN  request completed status=200 req=r702342\n2026-08-30T01:21:09Z INFO  config reloaded req=r624122\n2026-08-30T01:21:52Z WARN  retrying upstream req=r609831\n"
+  },
+  {
+   "name": "worker-20_2026-06-22.log",
+   "text": "# log excerpt host=worker-20 service=ledger build=820\n2026-06-22T17:44:37Z WARN  health check ok req=r979381\n2026-06-22T17:45:29Z INFO  slow query 812ms req=r882789\n2026-06-22T17:46:24Z DEBUG health check ok req=r232863\n2026-06-22T17:47:46Z INFO  slow query 812ms req=r534530\n2026-06-22T17:49:00Z INFO  retrying upstream req=r939094\n2026-06-22T17:49:13Z ERROR E2210 disk quota exceeded req=r798146\n2026-06-22T17:50:06Z INFO  slow query 812ms req=r209138\n2026-06-22T17:50:30Z ERROR E2210 disk quota exceeded req=r688220\n2026-06-22T17:50:43Z WARN  retrying upstream req=r659760\n"
+  }
+ ],
+ "columns": [
+  {
+   "header": "Host",
+   "values": [
+    "worker-01",
+    "api-02",
+    "web-03",
+    "web-04",
+    "api-05",
+    "web-06",
+    "worker-07",
+    "web-08",
+    "db-09",
+    "db-10",
+    "db-11",
+    "web-12",
+    "worker-13",
+    "api-14",
+    "db-15",
+    "web-16",
+    "api-17",
+    "web-18",
+    "db-19",
+    "worker-20"
+   ]
+  },
+  {
+   "header": "First error at",
+   "values": [
+    "02:08:03",
+    "09:45:31",
+    "10:38:11",
+    "08:25:06",
+    "09:34:27",
+    "03:52:58",
+    "02:59:38",
+    null,
+    "12:21:32",
+    "10:50:08",
+    "15:47:07",
+    "06:04:11",
+    "09:13:27",
+    "06:21:56",
+    "13:42:01",
+    "09:21:12",
+    "18:34:21",
+    "04:26:03",
+    "01:19:29",
+    "17:49:13"
+   ]
+  },
+  {
+   "header": "Error code",
+   "values": [
+    "E1042",
+    "E3007",
+    "E1042",
+    "E4180",
+    "E2210",
+    "E4180",
+    "E3007",
+    null,
+    "E5012",
+    "E3007",
+    "E3007",
+    "E4180",
+    "E3007",
+    "E5012",
+    "E3007",
+    "E2210",
+    "E4180",
+    "E3007",
+    "E3007",
+    "E2210"
+   ]
+  },
+  {
+   "header": "Request",
+   "values": [
+    "r967990",
+    "r624977",
+    "r998810",
+    "r701280",
+    "r474691",
+    "r768633",
+    "r509057",
+    null,
+    "r438006",
+    "r869167",
+    "r686078",
+    "r872181",
+    "r169462",
+    "r868400",
+    "r845675",
+    "r742272",
+    "r174954",
+    "r894722",
+    "r258797",
+    "r798146"
+   ]
+  }
+ ],
+ "unsafe": [
+  {
+   "document": 7,
+   "column": 1,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 7,
+   "column": 2,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 7,
+   "column": 3,
+   "why": "the document has no such value"
+  },
+  {
+   "document": 12,
+   "column": 2,
+   "why": "two different error codes in the file"
+  },
+  {
+   "document": 16,
+   "column": 1,
+   "why": "timestamp in a different time zone"
+  }
+ ]
+}
