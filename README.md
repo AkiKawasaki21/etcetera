@@ -97,4 +97,6 @@ The picture at the top is made from the app's own views with `./scripts/make_dem
 
 Inspired by [Skyfall](https://github.com/PycKamil/skyfall), a local computer-use agent for the Mac. No code is shared.
 
+Made by [Aleksa Vujosevic](https://aleksav.tech). More of his apps are in the [corner store](https://aleksav.tech/apps).
+
 [MIT license](LICENSE)
